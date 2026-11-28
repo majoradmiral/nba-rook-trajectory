@@ -63,6 +63,7 @@ pip install -r requirements.txt
 python -m src.update_sl
 python -m src.season_tracker   # pull every completed game so far
 python -m src.timeline          # rebuild shot charts + README leaderboard
+python -m src.injury_tracker    # rebuild the injury tab (ESPN feed + absences)
 ```
 
 `src.season_tracker` refreshes `data/processed/nba_season.db` from ESPN's
@@ -103,8 +104,8 @@ a court fixture.
   (cumulative regular season + playoffs once the season starts).
 - Every card carries the player's shot chart (made = green, missed = red X),
   rim / mid-range / three splits, and their week and season lines.
-- Recent games panel with the latest completed NBA matches and tracked rookies'
-  box-score lines.
+- Recent games panel with the latest completed NBA matches and box-score lines
+  for every rookie who logged minutes (veterans and DNPs stay out).
 - The page polls `site/data/timeline.json` every minute, so it updates itself
   without a reload; arrow keys step through the weeks and the play button
   auto-advances week by week.
@@ -157,6 +158,42 @@ python -m http.server 8777 --directory site   # then open http://localhost:8777/
 filters the shots down to rookies (`is_rookie = 1`), and ships a player index,
 a game index and one row per attempt.
 
+## Injury Tracker
+
+`site/injuries.html` is the mini tab in the site nav for injury type, absence
+timelines and the efficiency swing when a tracked rookie sits out.
+
+- ESPN's public NBA injuries feed supplies status (`Out`, `Day-To-Day`), body
+  part, side, report date and estimated return. Reports are grouped into
+  readable types — lower body, upper body, core/hip, head, illness, rest — with
+  ESPN's own body part shown on every card.
+- The recent-game window defaults to 21 days ending at the last completed game.
+  Every team game in that window is compared with local box scores: zero minutes
+  or a missing row counts as an absence. Consecutive absences become dated
+  streaks, attributed to an injury only when an ESPN report was active then;
+  otherwise they are labelled an unreported absence.
+- The effect column is **team EFF without the player minus team EFF with them**
+  (EFF = `PTS + REB + AST + STL + BLK − missed FG − missed FT − TOV`). Negative
+  means the team was worse in their absences; positive means it was better.
+  Player EFF, minutes and plus/minus come from the games they actually played.
+- Cards carry a recent-games strip (played = green, missed = hollow red), and
+  selecting a rookie opens their report timeline, EFF comparison and a game log
+  with opponent, availability, minutes and plus/minus.
+- Type filters, shareable `?player=<id>` links and a one-minute poll mirror the
+  other pages. The page falls back to `site/data/injuries.js` when opened from
+  disk.
+
+```bash
+python -m src.injury_tracker        # fetch ESPN reports + build the payload
+python -m src.injury_tracker --days 30 --limit 20
+python -m src.injury_tracker --no-fetch  # rebuild from box scores only
+python -m http.server 8777 --directory site   # then open /injuries.html
+```
+
+If ESPN is unavailable, the tab still builds from the local season database and
+shows absences without an injury label; the panel note says the feed was
+unavailable.
+
 ## Project Structure
 
 ```
@@ -171,19 +208,23 @@ src/
 ├── season_tracker.py         # Full-season games, box scores and shot charts
 ├── timeline.py               # Weekly top-3 timeline builder for the site
 ├── shot_map.py               # All-rookie shot map builder for the site
+├── injury_tracker.py         # ESPN injuries + absences / EFF-swing payload
 ├── readme_leaderboard.py     # Auto-injects the unofficial ROTY race into README
 ├── summer_league_scraper.py  # Multi-source SL scraper
 └── update_sl.py              # Automated daily updater
 site/
 ├── index.html                # Weekly shot timeline page
 ├── shots.html                # All-rookie shot map page
+├── injuries.html             # Injury tracker mini tab
 ├── app.js                    # Timeline, court renderer, auto-refresh
 ├── shots.js                  # Shot map: colours, isolation, scopes
+├── injuries.js               # Injury tracker: types, streaks, game log
 ├── court.js                  # Shared half-court fixture + shot renderer
 ├── styles.css
 └── data/                     # Generated payloads the pages read
     ├── timeline.json
-    └── shots.json
+    ├── shots.json
+    └── injuries.json
 data/
 ├── raw/                      # Raw parquet + HTML
 └── processed/                # Training + inference frames, season database

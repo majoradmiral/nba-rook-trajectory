@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rookie Injury Tracker — NBA 2026-27</title>
+  <meta name="description" content="Injury type, absence timeline and the efficiency swing when tracked rookies miss games." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <div>
+        <h1 id="season-title">Rookie Injury Tracker</h1>
+        <p class="brand-sub">
+          Injury type, absence timeline &amp; the EFF swing &mdash;
+          <span id="window-note">loading&hellip;</span>
+        </p>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <div class="status" id="status-pill">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span id="status-text">loading&hellip;</span>
+      </div>
+      <nav class="site-nav" aria-label="Site sections">
+        <a class="chip-btn" href="index.html">Weekly timeline</a>
+        <a class="chip-btn" href="shots.html">All shots</a>
+        <a class="chip-btn is-active" href="injuries.html" aria-current="page">Injuries</a>
+      </nav>
+      <button type="button" class="icon-btn" id="refresh-btn" title="Refresh now" aria-label="Refresh now">&#8635;</button>
+    </div>
+  </header>
+
+  <main class="injury-page">
+    <section class="injury-summary" id="injury-summary" aria-label="Injury summary"></section>
+
+    <section class="panel injury-panel">
+      <div class="panel-head">
+        <h3>Injury watch <span class="race-label">rookies</span></h3>
+        <span class="panel-note" id="injury-note">&mdash;</span>
+      </div>
+      <div class="injury-filters" id="injury-filters" role="group" aria-label="Filter by injury type"></div>
+      <div class="injury-layout">
+        <div class="injury-list" id="injury-list" aria-label="Tracked rookies"></div>
+        <aside class="injury-detail" id="injury-detail" aria-live="polite"></aside>
+      </div>
+    </section>
+
+    <section class="panel injury-method">
+      <div class="panel-head">
+        <h3>Reading the numbers</h3>
+        <span class="panel-note">ESPN injury feed &times; local box scores</span>
+      </div>
+      <p id="method-note">&mdash;</p>
+      <p class="method-foot">
+        DNP rows and missing box-score rows count as absences. A streak is only
+        attributed to an injury when an ESPN report was active in that window;
+        everything else is shown as an unreported absence.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span id="footer-stats">&mdash;</span>
+    <span class="footer-sep">&middot;</span>
+    <span>Injuries: ESPN reports &middot; games: local season database</span>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/injuries.js"></script>
+  <script src="injuries.js"></script>
+</body>
+</html>

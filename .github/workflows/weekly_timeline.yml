@@ -30,6 +30,8 @@ jobs:
         run: python -m src.timeline
       - name: Build the all-rookie shot map
         run: python -m src.shot_map
+      - name: Build the rookie injury tracker
+        run: python -m src.injury_tracker
       - name: Save season database
         if: success()
         uses: actions/cache/save@v4
@@ -39,4 +41,4 @@ jobs:
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "auto: refresh NBA timeline and recent games"
-          file_pattern: README.md site/data/timeline.json site/data/timeline.js site/data/shots.json site/data/shots.js
+          file_pattern: README.md site/data/timeline.json site/data/timeline.js site/data/shots.json site/data/shots.js site/data/injuries.json site/data/injuries.js

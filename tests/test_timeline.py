@@ -230,6 +230,31 @@ def test_build_timeline_adds_limited_sample():
     assert payload["limited_note"] == "under 3 GP or under 10 MPG"
 
 
+def test_recent_games_include_every_rookie_who_played():
+    games = pd.DataFrame([_game_row("g1", "2026-10-20")])
+    stats = pd.DataFrame([
+        _stats_row("g1", "2026-10-20", "p1", "Qualified Starter", minutes=30.0, points=8),
+        _stats_row("g1", "2026-10-20", "p2", "Deep Bench", minutes=4.0, points=12),
+        _stats_row("g1", "2026-10-20", "p3", "Did Not Play", minutes=0.0, points=0),
+        _stats_row("g1", "2026-10-20", "p4", "Veteran", minutes=30.0, is_rookie=0),
+    ])
+    shots = pd.DataFrame(
+        columns=[
+            "game_id", "season_year", "season_type", "game_date", "player_id",
+            "player_name", "team_abbr", "court_x", "court_y", "made", "is_three",
+            "distance", "shot_type", "period", "clock", "description",
+        ]
+    )
+
+    payload = timeline.build_timeline(games, stats, shots)
+
+    # "Deep Bench" is outside the main leaderboard, but still played, so the
+    # recent-games panel should show them. DNPs and veterans stay out.
+    lines = payload["recent_games"][0]["lines"]
+    assert [line["name"] for line in lines] == ["Deep Bench", "Qualified Starter"]
+    assert [line["efficiency"] for line in lines] == [11, 7]
+
+
 def test_build_timeline_handles_empty_input():
     payload = timeline.build_timeline(pd.DataFrame(), pd.DataFrame(), pd.DataFrame())
     assert payload["weeks"] == []

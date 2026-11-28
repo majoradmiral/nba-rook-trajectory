@@ -518,12 +518,24 @@ def build_timeline(
         limited_agg = limited_agg[limited_agg["is_rookie"] == 1]
     payload["limited_sample"] = _limited_rows(limited_agg, leaderboard_rows)
 
-    tracked_ids = {row["player_id"] for row in leaderboard_rows}
+    # The recent-games panel is about who actually suited up, not just the ten
+    # names at the top of the leaderboard. Most games have no leaderboard rookie,
+    # so show every rookie with real minutes (and the tracked players when the
+    # timeline is built with --all-players).
+    if rookies_only and "is_rookie" in stats.columns:
+        recent_ids = set(stats.loc[stats["is_rookie"] == 1, "player_id"].astype(str))
+    else:
+        recent_ids = {
+            row["player_id"] for row in leaderboard_rows + payload["limited_sample"]
+        }
+
     recent_payload = []
     for game in games.tail(recent_games).iloc[::-1].itertuples(index=False):
         lines = []
         game_stats = stats[
-            (stats["game_id"] == game.game_id) & (stats["player_id"].isin(tracked_ids))
+            (stats["game_id"] == game.game_id)
+            & (stats["player_id"].astype(str).isin(recent_ids))
+            & (stats["minutes"] > 0)
         ]
         for line_row in game_stats.itertuples(index=False):
             lines.append(
@@ -548,6 +560,7 @@ def build_timeline(
                     ),
                 }
             )
+        lines.sort(key=lambda line: line["efficiency"], reverse=True)
         recent_payload.append(
             {
                 "game_id": game.game_id,
