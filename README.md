@@ -16,7 +16,7 @@ shot charts spotlight the same rookie class.
 Auto-refreshed on every `python -m src.timeline` run — no manual editing.
 
 <!-- TOP_PERFORMERS:START -->
-_Updated 2026-11-28 · unofficial ROTY candidate ranking · 2026-27 regular season through 2026-11-27 · ranked by impact score · min 10 MPG_
+_Updated 2026-11-29 · unofficial ROTY candidate ranking · 2026-27 regular season through 2026-11-28 · ranked by impact score · min 10 MPG_
 
 | Rank | Rookie | Team | GP | MPG | PPG | RPG | APG | SPG | BPG | EFF | FG% | 3P% | Impact |
 |------|--------|------|----|-----|-----|-----|-----|-----|-----|-----|-----|-----|--------|
@@ -24,12 +24,12 @@ _Updated 2026-11-28 · unofficial ROTY candidate ranking · 2026-27 regular seas
 | 2 | Cameron Boozer | MEM | 16 | 30.8 | 16.6 | 9.2 | 5.3 | 0.8 | 0.8 | 21.4 | 41.7% | 32.2% | 35.6 |
 | 3 | Yaxel Lendeborg | GS | 19 | 31.6 | 18.9 | 7.4 | 3.5 | 1.1 | 0.8 | 19.5 | 45.1% | 35.1% | 33.9 |
 | 4 | Caleb Wilson | CHI | 10 | 30.7 | 18.9 | 6.2 | 1.9 | 1.8 | 0.9 | 16.5 | 42.0% | 32.4% | 31.9 |
-| 5 | AJ Dybantsa | WSH | 15 | 34.3 | 16.7 | 7.2 | 3.1 | 1.2 | 0.3 | 16.4 | 42.0% | 24.6% | 30.7 |
+| 5 | AJ Dybantsa | WSH | 16 | 34.4 | 16.7 | 7.1 | 3.1 | 1.2 | 0.4 | 16.4 | 41.3% | 26.7% | 30.8 |
 | 6 | Darryn Peterson | UTAH | 20 | 30.4 | 16.1 | 4.5 | 4.0 | 1.1 | 0.7 | 15.4 | 40.4% | 30.3% | 29.1 |
-| 7 | Brayden Burries | MIL | 20 | 23.2 | 11.6 | 5.6 | 2.5 | 0.8 | 0.2 | 13.4 | 45.3% | 30.3% | 22.5 |
-| 8 | Mikel Brown Jr. | BKN | 14 | 23.5 | 12.6 | 2.0 | 3.5 | 0.7 | 0.1 | 9.6 | 37.8% | 36.6% | 19.6 |
-| 9 | Aday Mara | OKC | 19 | 18.9 | 8.4 | 5.9 | 1.6 | 0.1 | 1.4 | 13.4 | 64.9% | 100.0% | 19.4 |
-| 10 | Keaton Wagler | LAC | 18 | 21.3 | 10.9 | 3.4 | 2.6 | 0.7 | 0.1 | 9.9 | 32.7% | 30.8% | 18.9 |
+| 7 | Brayden Burries | MIL | 21 | 23.9 | 12.0 | 5.7 | 2.6 | 0.9 | 0.2 | 13.9 | 44.8% | 30.0% | 23.3 |
+| 8 | Mikel Brown Jr. | BKN | 15 | 23.7 | 12.3 | 1.9 | 3.6 | 0.7 | 0.1 | 9.2 | 37.7% | 35.2% | 19.4 |
+| 9 | Keaton Wagler | LAC | 18 | 21.3 | 10.9 | 3.4 | 2.6 | 0.7 | 0.1 | 9.9 | 32.7% | 30.8% | 18.9 |
+| 10 | Aday Mara | OKC | 20 | 17.9 | 8.0 | 5.7 | 1.5 | 0.1 | 1.4 | 12.7 | 64.9% | 100.0% | 18.5 |
 <!-- TOP_PERFORMERS:END -->
 
 ## Limited Sample
@@ -40,7 +40,7 @@ deep-bench minutes the main ranking can't judge yet. Players already shown
 above are skipped, and the table refreshes with the same command.
 
 <!-- LIMITED_SAMPLE:START -->
-_Updated 2026-11-28 · 2026-27 regular season through 2026-11-27 · small sample · under 3 GP or under 10 MPG_
+_Updated 2026-11-29 · 2026-27 regular season through 2026-11-28 · small sample · under 3 GP or under 10 MPG_
 
 | Rank | Rookie | Team | GP | MPG | PPG | RPG | APG | SPG | BPG | EFF | FG% | 3P% | Impact |
 |------|--------|------|----|-----|-----|-----|-----|-----|-----|-----|-----|-----|--------|
@@ -49,9 +49,9 @@ _Updated 2026-11-28 · 2026-27 regular season through 2026-11-27 · small sample
 | 3 | Zuby Ejiofor | ATL | 17 | 8.8 | 3.1 | 2.0 | 0.8 | 0.2 | 0.2 | 4.3 | 47.7% | 36.8% | 7.2 |
 | 4 | Jaylin Sellers | CHI | 10 | 6.9 | 3.5 | 0.6 | 1.2 | 0.4 | 0.1 | 3.7 | 42.9% | 42.1% | 6.6 |
 | 5 | Baba Miller | LAC | 18 | 6.2 | 3.1 | 1.4 | 0.6 | 0.3 | 0.4 | 4.3 | 57.1% | 37.5% | 6.5 |
-| 6 | Tobe Awaka | CHI | 9 | 4.4 | 0.9 | 2.3 | 0.3 | 0.1 | 0.3 | 3.2 | 75.0% | — | 4.9 |
-| 7 | Bryce Hopkins | DEN | 13 | 8.0 | 2.9 | 1.2 | 0.2 | 0.2 | 0.0 | 3.1 | 58.3% | 40.0% | 4.6 |
-| 8 | Hannes Steinbach | CHA | 14 | 5.4 | 1.4 | 1.8 | 0.2 | 0.1 | 0.2 | 2.5 | 47.4% | — | 4.2 |
+| 6 | Hannes Steinbach | CHA | 15 | 6.1 | 2.0 | 2.3 | 0.3 | 0.1 | 0.2 | 3.7 | 52.0% | — | 5.6 |
+| 7 | Tobe Awaka | CHI | 9 | 4.4 | 0.9 | 2.3 | 0.3 | 0.1 | 0.3 | 3.2 | 75.0% | — | 4.9 |
+| 8 | Bryce Hopkins | DEN | 13 | 8.0 | 2.9 | 1.2 | 0.2 | 0.2 | 0.0 | 3.1 | 58.3% | 40.0% | 4.6 |
 | 9 | Ja'Kobi Gillespie | SA | 5 | 5.2 | 1.6 | 0.6 | 0.8 | 0.2 | 0.0 | 2.0 | 33.3% | 28.6% | 3.9 |
 | 10 | Tarris Reed Jr. | SA | 20 | 3.8 | 1.2 | 1.9 | 0.2 | 0.1 | 0.2 | 2.6 | 56.2% | 0.0% | 3.9 |
 <!-- LIMITED_SAMPLE:END -->
