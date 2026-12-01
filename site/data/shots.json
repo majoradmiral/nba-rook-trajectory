@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-01T02:49:58+00:00",
+  "generated_at": "2026-12-01T10:32:35+00:00",
   "season_year": 2027,
   "season_label": "2026-27",
   "scope": "rookies",
   "totals": {
-    "games": 366,
-    "games_with_shots": 328,
-    "players": 73,
-    "players_with_shots": 67,
-    "shots": 5512,
-    "made": 2390,
+    "games": 350,
+    "games_with_shots": 315,
+    "players": 74,
+    "players_with_shots": 68,
+    "shots": 5333,
+    "made": 2324,
     "weeks": 10
   },
   "weeks": [
@@ -34,8 +34,8 @@
         "preseason"
       ],
       "games": 33,
-      "shots": 744,
-      "players": 59
+      "shots": 756,
+      "players": 60
     },
     {
       "index": 3,
@@ -46,8 +46,8 @@
         "preseason"
       ],
       "games": 31,
-      "shots": 684,
-      "players": 57
+      "shots": 702,
+      "players": 58
     },
     {
       "index": 4,
@@ -57,9 +57,9 @@
       "season_types": [
         "regular"
       ],
-      "games": 43,
-      "shots": 507,
-      "players": 37
+      "games": 38,
+      "shots": 434,
+      "players": 33
     },
     {
       "index": 5,
@@ -82,8 +82,8 @@
         "regular"
       ],
       "games": 54,
-      "shots": 797,
-      "players": 39
+      "shots": 775,
+      "players": 38
     },
     {
       "index": 7,
@@ -105,9 +105,9 @@
       "season_types": [
         "regular"
       ],
-      "games": 51,
-      "shots": 723,
-      "players": 40
+      "games": 46,
+      "shots": 690,
+      "players": 39
     },
     {
       "index": 9,
@@ -117,9 +117,9 @@
       "season_types": [
         "regular"
       ],
-      "games": 48,
-      "shots": 563,
-      "players": 36
+      "games": 38,
+      "shots": 441,
+      "players": 31
     },
     {
       "index": 10,
@@ -129,9 +129,9 @@
       "season_types": [
         "regular"
       ],
-      "games": 3,
-      "shots": 56,
-      "players": 7
+      "games": 7,
+      "shots": 97,
+      "players": 13
     }
   ],
   "games": [
@@ -267,8 +267,8 @@
         "abbr": "OKC",
         "score": 110
       },
-      "shots": 25,
-      "players": 4
+      "shots": 34,
+      "players": 5
     },
     {
       "game_id": "401898390",
@@ -342,8 +342,8 @@
         "abbr": "OKC",
         "score": 126
       },
-      "shots": 46,
-      "players": 5
+      "shots": 49,
+      "players": 6
     },
     {
       "game_id": "401908939",
@@ -687,8 +687,8 @@
         "abbr": "ATL",
         "score": 113
       },
-      "shots": 61,
-      "players": 5
+      "shots": 74,
+      "players": 6
     },
     {
       "game_id": "401898721",
@@ -807,8 +807,8 @@
         "abbr": "OKC",
         "score": 114
       },
-      "shots": 23,
-      "players": 4
+      "shots": 28,
+      "players": 5
     },
     {
       "game_id": "401908944",
@@ -1201,21 +1201,6 @@
       "players": 1
     },
     {
-      "game_id": "401909092",
-      "date": "2026-10-21",
-      "season_type": "regular",
-      "away": {
-        "abbr": "GS",
-        "score": 105
-      },
-      "home": {
-        "abbr": "LAL",
-        "score": 127
-      },
-      "shots": 14,
-      "players": 2
-    },
-    {
       "game_id": "401909834",
       "date": "2026-10-21",
       "season_type": "regular",
@@ -1319,66 +1304,6 @@
       },
       "shots": 7,
       "players": 3
-    },
-    {
-      "game_id": "401909841",
-      "date": "2026-10-21",
-      "season_type": "regular",
-      "away": {
-        "abbr": "PHX",
-        "score": 83
-      },
-      "home": {
-        "abbr": "POR",
-        "score": 124
-      },
-      "shots": 4,
-      "players": 1
-    },
-    {
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "season_type": "regular",
-      "away": {
-        "abbr": "SAC",
-        "score": 96
-      },
-      "home": {
-        "abbr": "LAC",
-        "score": 121
-      },
-      "shots": 41,
-      "players": 5
-    },
-    {
-      "game_id": "401909093",
-      "date": "2026-10-22",
-      "season_type": "regular",
-      "away": {
-        "abbr": "CLE",
-        "score": 106
-      },
-      "home": {
-        "abbr": "PHI",
-        "score": 114
-      },
-      "shots": 0,
-      "players": 0
-    },
-    {
-      "game_id": "401909094",
-      "date": "2026-10-22",
-      "season_type": "regular",
-      "away": {
-        "abbr": "DEN",
-        "score": 84
-      },
-      "home": {
-        "abbr": "OKC",
-        "score": 96
-      },
-      "shots": 14,
-      "players": 4
     },
     {
       "game_id": "401909095",
@@ -2817,8 +2742,8 @@
         "abbr": "NY",
         "score": 135
       },
-      "shots": 22,
-      "players": 3
+      "shots": 0,
+      "players": 0
     },
     {
       "game_id": "401909927",
@@ -4216,81 +4141,6 @@
       "players": 2
     },
     {
-      "game_id": "401910002",
-      "date": "2026-11-17",
-      "season_type": "regular",
-      "away": {
-        "abbr": "NY",
-        "score": 111
-      },
-      "home": {
-        "abbr": "TOR",
-        "score": 102
-      },
-      "shots": 3,
-      "players": 1
-    },
-    {
-      "game_id": "401910003",
-      "date": "2026-11-17",
-      "season_type": "regular",
-      "away": {
-        "abbr": "POR",
-        "score": 105
-      },
-      "home": {
-        "abbr": "MIN",
-        "score": 106
-      },
-      "shots": 0,
-      "players": 0
-    },
-    {
-      "game_id": "401910004",
-      "date": "2026-11-17",
-      "season_type": "regular",
-      "away": {
-        "abbr": "DET",
-        "score": 105
-      },
-      "home": {
-        "abbr": "SA",
-        "score": 93
-      },
-      "shots": 0,
-      "players": 0
-    },
-    {
-      "game_id": "401910005",
-      "date": "2026-11-17",
-      "season_type": "regular",
-      "away": {
-        "abbr": "CHA",
-        "score": 114
-      },
-      "home": {
-        "abbr": "LAL",
-        "score": 118
-      },
-      "shots": 8,
-      "players": 2
-    },
-    {
-      "game_id": "401910006",
-      "date": "2026-11-17",
-      "season_type": "regular",
-      "away": {
-        "abbr": "UTAH",
-        "score": 132
-      },
-      "home": {
-        "abbr": "LAC",
-        "score": 107
-      },
-      "shots": 22,
-      "players": 3
-    },
-    {
       "game_id": "401910007",
       "date": "2026-11-18",
       "season_type": "regular",
@@ -4906,156 +4756,6 @@
       "players": 3
     },
     {
-      "game_id": "401910039",
-      "date": "2026-11-23",
-      "season_type": "regular",
-      "away": {
-        "abbr": "MIL",
-        "score": 116
-      },
-      "home": {
-        "abbr": "TOR",
-        "score": 111
-      },
-      "shots": 17,
-      "players": 3
-    },
-    {
-      "game_id": "401910040",
-      "date": "2026-11-23",
-      "season_type": "regular",
-      "away": {
-        "abbr": "BKN",
-        "score": 116
-      },
-      "home": {
-        "abbr": "MIN",
-        "score": 142
-      },
-      "shots": 14,
-      "players": 2
-    },
-    {
-      "game_id": "401910041",
-      "date": "2026-11-23",
-      "season_type": "regular",
-      "away": {
-        "abbr": "CLE",
-        "score": 108
-      },
-      "home": {
-        "abbr": "CHI",
-        "score": 122
-      },
-      "shots": 18,
-      "players": 3
-    },
-    {
-      "game_id": "401910042",
-      "date": "2026-11-23",
-      "season_type": "regular",
-      "away": {
-        "abbr": "PHX",
-        "score": 123
-      },
-      "home": {
-        "abbr": "NO",
-        "score": 119
-      },
-      "shots": 0,
-      "players": 0
-    },
-    {
-      "game_id": "401910043",
-      "date": "2026-11-23",
-      "season_type": "regular",
-      "away": {
-        "abbr": "LAC",
-        "score": 104
-      },
-      "home": {
-        "abbr": "HOU",
-        "score": 116
-      },
-      "shots": 5,
-      "players": 1
-    },
-    {
-      "game_id": "401910044",
-      "date": "2026-11-23",
-      "season_type": "regular",
-      "away": {
-        "abbr": "UTAH",
-        "score": 94
-      },
-      "home": {
-        "abbr": "LAL",
-        "score": 109
-      },
-      "shots": 19,
-      "players": 2
-    },
-    {
-      "game_id": "401910045",
-      "date": "2026-11-23",
-      "season_type": "regular",
-      "away": {
-        "abbr": "SA",
-        "score": 123
-      },
-      "home": {
-        "abbr": "SAC",
-        "score": 107
-      },
-      "shots": 22,
-      "players": 4
-    },
-    {
-      "game_id": "401909314",
-      "date": "2026-11-24",
-      "season_type": "regular",
-      "away": {
-        "abbr": "DET",
-        "score": 104
-      },
-      "home": {
-        "abbr": "ORL",
-        "score": 86
-      },
-      "shots": 0,
-      "players": 0
-    },
-    {
-      "game_id": "401909315",
-      "date": "2026-11-24",
-      "season_type": "regular",
-      "away": {
-        "abbr": "BOS",
-        "score": 131
-      },
-      "home": {
-        "abbr": "WSH",
-        "score": 116
-      },
-      "shots": 19,
-      "players": 2
-    },
-    {
-      "game_id": "401909316",
-      "date": "2026-11-24",
-      "season_type": "regular",
-      "away": {
-        "abbr": "DAL",
-        "score": 120
-      },
-      "home": {
-        "abbr": "DEN",
-        "score": 101
-      },
-      "shots": 8,
-      "players": 2
-    },
-    {
       "game_id": "401909317",
       "date": "2026-11-25",
       "season_type": "regular",
@@ -5624,6 +5324,66 @@
       },
       "shots": 19,
       "players": 2
+    },
+    {
+      "game_id": "401910064",
+      "date": "2026-11-30",
+      "season_type": "regular",
+      "away": {
+        "abbr": "LAL",
+        "score": 105
+      },
+      "home": {
+        "abbr": "HOU",
+        "score": 110
+      },
+      "shots": 0,
+      "players": 0
+    },
+    {
+      "game_id": "401910065",
+      "date": "2026-11-30",
+      "season_type": "regular",
+      "away": {
+        "abbr": "BOS",
+        "score": 125
+      },
+      "home": {
+        "abbr": "DAL",
+        "score": 101
+      },
+      "shots": 6,
+      "players": 1
+    },
+    {
+      "game_id": "401910066",
+      "date": "2026-11-30",
+      "season_type": "regular",
+      "away": {
+        "abbr": "SA",
+        "score": 125
+      },
+      "home": {
+        "abbr": "MIL",
+        "score": 132
+      },
+      "shots": 7,
+      "players": 3
+    },
+    {
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "season_type": "regular",
+      "away": {
+        "abbr": "NO",
+        "score": 113
+      },
+      "home": {
+        "abbr": "SAC",
+        "score": 105
+      },
+      "shots": 28,
+      "players": 2
     }
   ],
   "players": [
@@ -5634,29 +5394,29 @@
       "position": "G",
       "is_rookie": 1,
       "rank": 1,
-      "games": 23,
-      "minutes": 34.48,
-      "points": 23.48,
-      "rebounds": 3.26,
-      "assists": 6.57,
-      "plus_minus": -10.65,
-      "shots": 485,
-      "made": 197,
+      "games": 22,
+      "minutes": 34.77,
+      "points": 24.91,
+      "rebounds": 3.32,
+      "assists": 6.86,
+      "plus_minus": -9.95,
+      "shots": 472,
+      "made": 201,
       "zones": {
         "rim": {
-          "made": 82,
-          "attempts": 162,
-          "pct": 0.5062
+          "made": 81,
+          "attempts": 158,
+          "pct": 0.5127
         },
         "mid": {
-          "made": 51,
-          "attempts": 129,
-          "pct": 0.3953
+          "made": 54,
+          "attempts": 124,
+          "pct": 0.4355
         },
         "three": {
-          "made": 64,
-          "attempts": 194,
-          "pct": 0.3299
+          "made": 66,
+          "attempts": 190,
+          "pct": 0.3474
         }
       }
     },
@@ -5667,29 +5427,29 @@
       "position": "F",
       "is_rookie": 1,
       "rank": 2,
-      "games": 25,
-      "minutes": 30.16,
-      "points": 18.56,
-      "rebounds": 7.4,
-      "assists": 3.68,
-      "plus_minus": -3.08,
-      "shots": 345,
-      "made": 162,
+      "games": 24,
+      "minutes": 30.21,
+      "points": 18.83,
+      "rebounds": 7.58,
+      "assists": 3.75,
+      "plus_minus": -2.33,
+      "shots": 334,
+      "made": 157,
       "zones": {
         "rim": {
-          "made": 104,
-          "attempts": 172,
-          "pct": 0.6047
+          "made": 101,
+          "attempts": 167,
+          "pct": 0.6048
         },
         "mid": {
           "made": 12,
-          "attempts": 48,
-          "pct": 0.25
+          "attempts": 47,
+          "pct": 0.2553
         },
         "three": {
-          "made": 46,
-          "attempts": 125,
-          "pct": 0.368
+          "made": 44,
+          "attempts": 120,
+          "pct": 0.3667
         }
       }
     },
@@ -5733,29 +5493,29 @@
       "position": "F",
       "is_rookie": 1,
       "rank": 4,
-      "games": 15,
-      "minutes": 29.33,
-      "points": 17.87,
-      "rebounds": 5.6,
-      "assists": 2.2,
-      "plus_minus": -6.07,
-      "shots": 231,
-      "made": 98,
+      "games": 14,
+      "minutes": 29.86,
+      "points": 18.79,
+      "rebounds": 5.64,
+      "assists": 2.36,
+      "plus_minus": -4.93,
+      "shots": 219,
+      "made": 96,
       "zones": {
         "rim": {
-          "made": 54,
-          "attempts": 84,
-          "pct": 0.6429
+          "made": 53,
+          "attempts": 81,
+          "pct": 0.6543
         },
         "mid": {
           "made": 12,
-          "attempts": 46,
-          "pct": 0.2609
+          "attempts": 44,
+          "pct": 0.2727
         },
         "three": {
-          "made": 32,
-          "attempts": 101,
-          "pct": 0.3168
+          "made": 31,
+          "attempts": 94,
+          "pct": 0.3298
         }
       }
     },
@@ -5766,29 +5526,29 @@
       "position": "F",
       "is_rookie": 1,
       "rank": 5,
-      "games": 21,
-      "minutes": 31.9,
-      "points": 15.95,
-      "rebounds": 6.43,
-      "assists": 2.86,
-      "plus_minus": -4.57,
-      "shots": 290,
-      "made": 121,
+      "games": 20,
+      "minutes": 31.45,
+      "points": 15.75,
+      "rebounds": 6.2,
+      "assists": 2.65,
+      "plus_minus": -4.0,
+      "shots": 272,
+      "made": 114,
       "zones": {
         "rim": {
-          "made": 77,
-          "attempts": 147,
-          "pct": 0.5238
+          "made": 74,
+          "attempts": 140,
+          "pct": 0.5286
         },
         "mid": {
-          "made": 24,
-          "attempts": 68,
-          "pct": 0.3529
+          "made": 22,
+          "attempts": 63,
+          "pct": 0.3492
         },
         "three": {
-          "made": 20,
-          "attempts": 75,
-          "pct": 0.2667
+          "made": 18,
+          "attempts": 69,
+          "pct": 0.2609
         }
       }
     },
@@ -5799,29 +5559,29 @@
       "position": "G",
       "is_rookie": 1,
       "rank": 6,
-      "games": 25,
-      "minutes": 29.76,
-      "points": 15.8,
-      "rebounds": 4.4,
-      "assists": 3.92,
-      "plus_minus": -4.92,
-      "shots": 346,
-      "made": 140,
+      "games": 23,
+      "minutes": 29.74,
+      "points": 16.04,
+      "rebounds": 4.3,
+      "assists": 3.96,
+      "plus_minus": -5.26,
+      "shots": 323,
+      "made": 131,
       "zones": {
         "rim": {
-          "made": 55,
-          "attempts": 101,
-          "pct": 0.5446
+          "made": 50,
+          "attempts": 89,
+          "pct": 0.5618
         },
         "mid": {
-          "made": 44,
-          "attempts": 104,
-          "pct": 0.4231
+          "made": 42,
+          "attempts": 101,
+          "pct": 0.4158
         },
         "three": {
-          "made": 41,
-          "attempts": 141,
-          "pct": 0.2908
+          "made": 39,
+          "attempts": 133,
+          "pct": 0.2932
         }
       }
     },
@@ -5833,28 +5593,28 @@
       "is_rookie": 1,
       "rank": 7,
       "games": 25,
-      "minutes": 23.76,
-      "points": 12.32,
-      "rebounds": 5.52,
-      "assists": 2.72,
-      "plus_minus": -5.56,
-      "shots": 242,
-      "made": 106,
+      "minutes": 23.2,
+      "points": 12.04,
+      "rebounds": 5.32,
+      "assists": 2.68,
+      "plus_minus": -6.2,
+      "shots": 240,
+      "made": 105,
       "zones": {
         "rim": {
-          "made": 58,
+          "made": 59,
           "attempts": 93,
-          "pct": 0.6237
+          "pct": 0.6344
         },
         "mid": {
-          "made": 21,
+          "made": 20,
           "attempts": 47,
-          "pct": 0.4468
+          "pct": 0.4255
         },
         "three": {
-          "made": 27,
-          "attempts": 102,
-          "pct": 0.2647
+          "made": 26,
+          "attempts": 100,
+          "pct": 0.26
         }
       }
     },
@@ -5865,19 +5625,19 @@
       "position": "C",
       "is_rookie": 1,
       "rank": 8,
-      "games": 26,
-      "minutes": 18.27,
-      "points": 8.73,
-      "rebounds": 5.81,
-      "assists": 1.69,
-      "plus_minus": 2.23,
-      "shots": 145,
-      "made": 98,
+      "games": 25,
+      "minutes": 18.48,
+      "points": 9.0,
+      "rebounds": 5.92,
+      "assists": 1.76,
+      "plus_minus": 2.64,
+      "shots": 142,
+      "made": 97,
       "zones": {
         "rim": {
-          "made": 86,
-          "attempts": 118,
-          "pct": 0.7288
+          "made": 85,
+          "attempts": 115,
+          "pct": 0.7391
         },
         "mid": {
           "made": 11,
@@ -5898,29 +5658,29 @@
       "position": "G",
       "is_rookie": 1,
       "rank": 9,
-      "games": 17,
-      "minutes": 23.76,
-      "points": 12.29,
-      "rebounds": 1.94,
-      "assists": 3.71,
-      "plus_minus": -6.18,
-      "shots": 180,
-      "made": 68,
+      "games": 16,
+      "minutes": 23.44,
+      "points": 12.0,
+      "rebounds": 1.75,
+      "assists": 3.5,
+      "plus_minus": -5.81,
+      "shots": 168,
+      "made": 62,
       "zones": {
         "rim": {
-          "made": 20,
-          "attempts": 48,
-          "pct": 0.4167
+          "made": 19,
+          "attempts": 45,
+          "pct": 0.4222
         },
         "mid": {
-          "made": 14,
-          "attempts": 31,
-          "pct": 0.4516
+          "made": 13,
+          "attempts": 28,
+          "pct": 0.4643
         },
         "three": {
-          "made": 34,
-          "attempts": 101,
-          "pct": 0.3366
+          "made": 30,
+          "attempts": 95,
+          "pct": 0.3158
         }
       }
     },
@@ -5931,29 +5691,29 @@
       "position": "G",
       "is_rookie": 1,
       "rank": 10,
-      "games": 22,
-      "minutes": 22.0,
-      "points": 10.73,
-      "rebounds": 3.45,
-      "assists": 2.73,
-      "plus_minus": -2.64,
-      "shots": 186,
-      "made": 59,
+      "games": 19,
+      "minutes": 22.11,
+      "points": 10.74,
+      "rebounds": 3.58,
+      "assists": 2.79,
+      "plus_minus": -2.89,
+      "shots": 163,
+      "made": 49,
       "zones": {
         "rim": {
-          "made": 18,
-          "attempts": 44,
-          "pct": 0.4091
+          "made": 13,
+          "attempts": 37,
+          "pct": 0.3514
         },
         "mid": {
-          "made": 11,
-          "attempts": 35,
-          "pct": 0.3143
+          "made": 10,
+          "attempts": 30,
+          "pct": 0.3333
         },
         "three": {
-          "made": 30,
-          "attempts": 107,
-          "pct": 0.2804
+          "made": 26,
+          "attempts": 96,
+          "pct": 0.2708
         }
       }
     },
@@ -5964,29 +5724,29 @@
       "position": "G",
       "is_rookie": 1,
       "rank": 11,
-      "games": 22,
-      "minutes": 20.23,
-      "points": 11.27,
-      "rebounds": 2.32,
-      "assists": 1.55,
-      "plus_minus": 0.68,
-      "shots": 204,
-      "made": 98,
+      "games": 20,
+      "minutes": 21.2,
+      "points": 11.75,
+      "rebounds": 2.4,
+      "assists": 1.6,
+      "plus_minus": 1.0,
+      "shots": 194,
+      "made": 92,
       "zones": {
         "rim": {
-          "made": 39,
-          "attempts": 67,
-          "pct": 0.5821
+          "made": 35,
+          "attempts": 63,
+          "pct": 0.5556
         },
         "mid": {
-          "made": 16,
-          "attempts": 31,
-          "pct": 0.5161
+          "made": 15,
+          "attempts": 30,
+          "pct": 0.5
         },
         "three": {
-          "made": 43,
-          "attempts": 106,
-          "pct": 0.4057
+          "made": 42,
+          "attempts": 101,
+          "pct": 0.4158
         }
       }
     },
@@ -5997,13 +5757,13 @@
       "position": "G",
       "is_rookie": 1,
       "rank": 12,
-      "games": 26,
-      "minutes": 21.15,
-      "points": 9.38,
-      "rebounds": 2.0,
-      "assists": 1.85,
-      "plus_minus": -0.19,
-      "shots": 175,
+      "games": 25,
+      "minutes": 21.92,
+      "points": 9.76,
+      "rebounds": 2.08,
+      "assists": 1.92,
+      "plus_minus": 0.0,
+      "shots": 174,
       "made": 84,
       "zones": {
         "rim": {
@@ -6018,8 +5778,8 @@
         },
         "three": {
           "made": 54,
-          "attempts": 116,
-          "pct": 0.4655
+          "attempts": 115,
+          "pct": 0.4696
         }
       }
     },
@@ -6129,19 +5889,19 @@
       "position": "F",
       "is_rookie": 1,
       "rank": 16,
-      "games": 24,
-      "minutes": 17.58,
-      "points": 6.42,
-      "rebounds": 4.62,
-      "assists": 0.29,
-      "plus_minus": -1.54,
-      "shots": 103,
-      "made": 62,
+      "games": 22,
+      "minutes": 17.82,
+      "points": 6.82,
+      "rebounds": 4.36,
+      "assists": 0.32,
+      "plus_minus": -1.45,
+      "shots": 97,
+      "made": 61,
       "zones": {
         "rim": {
-          "made": 44,
-          "attempts": 56,
-          "pct": 0.7857
+          "made": 43,
+          "attempts": 54,
+          "pct": 0.7963
         },
         "mid": {
           "made": 0,
@@ -6150,41 +5910,8 @@
         },
         "three": {
           "made": 18,
-          "attempts": 43,
-          "pct": 0.4186
-        }
-      }
-    },
-    {
-      "player_id": "4873153",
-      "name": "Morez Johnson Jr.",
-      "team": "DAL",
-      "position": "F",
-      "is_rookie": 1,
-      "rank": 17,
-      "games": 21,
-      "minutes": 16.57,
-      "points": 5.81,
-      "rebounds": 4.67,
-      "assists": 1.43,
-      "plus_minus": -1.0,
-      "shots": 111,
-      "made": 47,
-      "zones": {
-        "rim": {
-          "made": 35,
-          "attempts": 67,
-          "pct": 0.5224
-        },
-        "mid": {
-          "made": 6,
-          "attempts": 18,
-          "pct": 0.3333
-        },
-        "three": {
-          "made": 6,
-          "attempts": 26,
-          "pct": 0.2308
+          "attempts": 39,
+          "pct": 0.4615
         }
       }
     },
@@ -6194,7 +5921,7 @@
       "team": "MIA",
       "position": "G",
       "is_rookie": 1,
-      "rank": 18,
+      "rank": 17,
       "games": 24,
       "minutes": 18.12,
       "points": 7.92,
@@ -6222,35 +5949,35 @@
       }
     },
     {
-      "player_id": "5060701",
-      "name": "Christian Anderson",
-      "team": "CHA",
-      "position": "G",
+      "player_id": "4873153",
+      "name": "Morez Johnson Jr.",
+      "team": "DAL",
+      "position": "F",
       "is_rookie": 1,
-      "rank": 19,
+      "rank": 18,
       "games": 21,
-      "minutes": 15.76,
-      "points": 7.1,
-      "rebounds": 1.52,
-      "assists": 2.62,
-      "plus_minus": -0.48,
-      "shots": 118,
-      "made": 52,
+      "minutes": 16.76,
+      "points": 5.76,
+      "rebounds": 4.38,
+      "assists": 1.48,
+      "plus_minus": -2.1,
+      "shots": 110,
+      "made": 47,
       "zones": {
         "rim": {
-          "made": 11,
-          "attempts": 18,
-          "pct": 0.6111
+          "made": 36,
+          "attempts": 69,
+          "pct": 0.5217
         },
         "mid": {
-          "made": 14,
-          "attempts": 27,
-          "pct": 0.5185
+          "made": 6,
+          "attempts": 18,
+          "pct": 0.3333
         },
         "three": {
-          "made": 27,
-          "attempts": 73,
-          "pct": 0.3699
+          "made": 5,
+          "attempts": 23,
+          "pct": 0.2174
         }
       }
     },
@@ -6260,15 +5987,15 @@
       "team": "TOR",
       "position": "F",
       "is_rookie": 1,
-      "rank": 20,
-      "games": 22,
-      "minutes": 17.32,
-      "points": 5.73,
-      "rebounds": 3.5,
-      "assists": 0.77,
-      "plus_minus": 3.5,
-      "shots": 108,
-      "made": 44,
+      "rank": 19,
+      "games": 20,
+      "minutes": 16.85,
+      "points": 5.8,
+      "rebounds": 3.65,
+      "assists": 0.8,
+      "plus_minus": 3.05,
+      "shots": 100,
+      "made": 41,
       "zones": {
         "rim": {
           "made": 25,
@@ -6281,42 +6008,42 @@
           "pct": 0.1667
         },
         "three": {
-          "made": 18,
-          "attempts": 62,
-          "pct": 0.2903
+          "made": 15,
+          "attempts": 54,
+          "pct": 0.2778
         }
       }
     },
     {
-      "player_id": "5107968",
-      "name": "Ja'Kobi Gillespie",
-      "team": "SA",
+      "player_id": "5060701",
+      "name": "Christian Anderson",
+      "team": "CHA",
       "position": "G",
       "is_rookie": 1,
-      "rank": 21,
-      "games": 10,
-      "minutes": 9.6,
-      "points": 6.8,
-      "rebounds": 1.0,
-      "assists": 1.6,
-      "plus_minus": 0.7,
-      "shots": 50,
-      "made": 23,
+      "rank": 20,
+      "games": 20,
+      "minutes": 15.85,
+      "points": 7.2,
+      "rebounds": 1.55,
+      "assists": 2.55,
+      "plus_minus": -1.0,
+      "shots": 111,
+      "made": 50,
       "zones": {
         "rim": {
-          "made": 8,
+          "made": 10,
           "attempts": 16,
-          "pct": 0.5
+          "pct": 0.625
         },
         "mid": {
-          "made": 1,
-          "attempts": 3,
-          "pct": 0.3333
+          "made": 14,
+          "attempts": 27,
+          "pct": 0.5185
         },
         "three": {
-          "made": 14,
-          "attempts": 31,
-          "pct": 0.4516
+          "made": 26,
+          "attempts": 68,
+          "pct": 0.3824
         }
       }
     },
@@ -6326,63 +6053,63 @@
       "team": "SAC",
       "position": "G",
       "is_rookie": 1,
-      "rank": 22,
-      "games": 24,
-      "minutes": 18.88,
-      "points": 5.58,
-      "rebounds": 1.42,
-      "assists": 1.08,
-      "plus_minus": -1.33,
-      "shots": 140,
-      "made": 46,
+      "rank": 21,
+      "games": 23,
+      "minutes": 18.91,
+      "points": 5.74,
+      "rebounds": 1.39,
+      "assists": 1.04,
+      "plus_minus": -0.61,
+      "shots": 133,
+      "made": 45,
       "zones": {
         "rim": {
-          "made": 9,
-          "attempts": 20,
-          "pct": 0.45
+          "made": 8,
+          "attempts": 19,
+          "pct": 0.4211
         },
         "mid": {
           "made": 8,
-          "attempts": 23,
-          "pct": 0.3478
+          "attempts": 22,
+          "pct": 0.3636
         },
         "three": {
           "made": 29,
-          "attempts": 97,
-          "pct": 0.299
+          "attempts": 92,
+          "pct": 0.3152
         }
       }
     },
     {
-      "player_id": "5164559",
-      "name": "Nate Ament",
-      "team": "MIL",
-      "position": "F",
+      "player_id": "5106270",
+      "name": "Otega Oweh",
+      "team": "OKC",
+      "position": "G",
       "is_rookie": 1,
-      "rank": 23,
-      "games": 24,
-      "minutes": 15.83,
-      "points": 5.96,
-      "rebounds": 2.88,
-      "assists": 0.5,
-      "plus_minus": -4.42,
-      "shots": 122,
-      "made": 49,
+      "rank": 22,
+      "games": 6,
+      "minutes": 15.67,
+      "points": 4.5,
+      "rebounds": 3.33,
+      "assists": 0.33,
+      "plus_minus": -2.83,
+      "shots": 30,
+      "made": 12,
       "zones": {
         "rim": {
-          "made": 31,
-          "attempts": 59,
-          "pct": 0.5254
+          "made": 11,
+          "attempts": 18,
+          "pct": 0.6111
         },
         "mid": {
-          "made": 0,
+          "made": 1,
           "attempts": 7,
-          "pct": 0.0
+          "pct": 0.1429
         },
         "three": {
-          "made": 18,
-          "attempts": 56,
-          "pct": 0.3214
+          "made": 0,
+          "attempts": 5,
+          "pct": 0.0
         }
       }
     },
@@ -6392,7 +6119,7 @@
       "team": "IND",
       "position": "G",
       "is_rookie": 1,
-      "rank": 24,
+      "rank": 23,
       "games": 20,
       "minutes": 13.05,
       "points": 3.45,
@@ -6420,35 +6147,68 @@
       }
     },
     {
-      "player_id": "4703396",
-      "name": "Graham Ike",
-      "team": "GS",
+      "player_id": "5164559",
+      "name": "Nate Ament",
+      "team": "MIL",
       "position": "F",
       "is_rookie": 1,
-      "rank": 25,
-      "games": 21,
-      "minutes": 9.29,
-      "points": 4.43,
-      "rebounds": 2.52,
-      "assists": 1.0,
-      "plus_minus": 0.1,
-      "shots": 69,
-      "made": 31,
+      "rank": 24,
+      "games": 24,
+      "minutes": 15.46,
+      "points": 5.67,
+      "rebounds": 2.79,
+      "assists": 0.5,
+      "plus_minus": -4.33,
+      "shots": 118,
+      "made": 47,
       "zones": {
         "rim": {
-          "made": 18,
-          "attempts": 40,
-          "pct": 0.45
+          "made": 29,
+          "attempts": 55,
+          "pct": 0.5273
         },
         "mid": {
-          "made": 6,
-          "attempts": 12,
-          "pct": 0.5
+          "made": 0,
+          "attempts": 6,
+          "pct": 0.0
         },
         "three": {
-          "made": 7,
-          "attempts": 17,
-          "pct": 0.4118
+          "made": 18,
+          "attempts": 57,
+          "pct": 0.3158
+        }
+      }
+    },
+    {
+      "player_id": "5107968",
+      "name": "Ja'Kobi Gillespie",
+      "team": "SA",
+      "position": "G",
+      "is_rookie": 1,
+      "rank": 25,
+      "games": 10,
+      "minutes": 8.4,
+      "points": 6.5,
+      "rebounds": 0.8,
+      "assists": 1.2,
+      "plus_minus": -0.7,
+      "shots": 48,
+      "made": 22,
+      "zones": {
+        "rim": {
+          "made": 8,
+          "attempts": 16,
+          "pct": 0.5
+        },
+        "mid": {
+          "made": 1,
+          "attempts": 3,
+          "pct": 0.3333
+        },
+        "three": {
+          "made": 13,
+          "attempts": 29,
+          "pct": 0.4483
         }
       }
     },
@@ -6486,16 +6246,49 @@
       }
     },
     {
+      "player_id": "4703396",
+      "name": "Graham Ike",
+      "team": "GS",
+      "position": "F",
+      "is_rookie": 1,
+      "rank": 27,
+      "games": 20,
+      "minutes": 9.15,
+      "points": 4.25,
+      "rebounds": 2.55,
+      "assists": 1.0,
+      "plus_minus": -0.5,
+      "shots": 66,
+      "made": 29,
+      "zones": {
+        "rim": {
+          "made": 17,
+          "attempts": 39,
+          "pct": 0.4359
+        },
+        "mid": {
+          "made": 6,
+          "attempts": 11,
+          "pct": 0.5455
+        },
+        "three": {
+          "made": 6,
+          "attempts": 16,
+          "pct": 0.375
+        }
+      }
+    },
+    {
       "player_id": "4703115",
       "name": "Jaron Pierre Jr.",
       "team": "NO",
       "position": "G",
       "is_rookie": 1,
-      "rank": 27,
+      "rank": 28,
       "games": 12,
       "minutes": 12.08,
       "points": 5.83,
-      "rebounds": 2.0,
+      "rebounds": 2.08,
       "assists": 0.5,
       "plus_minus": -2.5,
       "shots": 64,
@@ -6524,20 +6317,20 @@
       "team": "LAC",
       "position": "F",
       "is_rookie": 1,
-      "rank": 28,
-      "games": 22,
-      "minutes": 7.68,
-      "points": 4.09,
-      "rebounds": 1.82,
-      "assists": 0.59,
-      "plus_minus": 0.86,
-      "shots": 46,
-      "made": 26,
+      "rank": 29,
+      "games": 19,
+      "minutes": 8.16,
+      "points": 4.37,
+      "rebounds": 1.95,
+      "assists": 0.63,
+      "plus_minus": 1.16,
+      "shots": 42,
+      "made": 23,
       "zones": {
         "rim": {
-          "made": 18,
-          "attempts": 30,
-          "pct": 0.6
+          "made": 16,
+          "attempts": 28,
+          "pct": 0.5714
         },
         "mid": {
           "made": 2,
@@ -6545,8 +6338,8 @@
           "pct": 0.5
         },
         "three": {
-          "made": 6,
-          "attempts": 12,
+          "made": 5,
+          "attempts": 10,
           "pct": 0.5
         }
       }
@@ -6557,20 +6350,20 @@
       "team": "CLE",
       "position": "C",
       "is_rookie": 1,
-      "rank": 29,
-      "games": 17,
-      "minutes": 7.82,
+      "rank": 30,
+      "games": 16,
+      "minutes": 7.81,
       "points": 2.0,
-      "rebounds": 2.94,
-      "assists": 1.0,
-      "plus_minus": 2.41,
-      "shots": 30,
-      "made": 13,
+      "rebounds": 2.88,
+      "assists": 0.94,
+      "plus_minus": 2.5,
+      "shots": 29,
+      "made": 12,
       "zones": {
         "rim": {
-          "made": 10,
-          "attempts": 22,
-          "pct": 0.4545
+          "made": 9,
+          "attempts": 21,
+          "pct": 0.4286
         },
         "mid": {
           "made": 1,
@@ -6590,7 +6383,7 @@
       "team": "CHA",
       "position": "F",
       "is_rookie": 1,
-      "rank": 30,
+      "rank": 31,
       "games": 20,
       "minutes": 7.6,
       "points": 3.3,
@@ -6623,7 +6416,7 @@
       "team": "BOS",
       "position": "F",
       "is_rookie": 1,
-      "rank": 31,
+      "rank": 32,
       "games": 9,
       "minutes": 7.44,
       "points": 2.56,
@@ -6647,39 +6440,6 @@
           "made": 1,
           "attempts": 3,
           "pct": 0.3333
-        }
-      }
-    },
-    {
-      "player_id": "5105809",
-      "name": "Tarris Reed Jr.",
-      "team": "SA",
-      "position": "C",
-      "is_rookie": 1,
-      "rank": 32,
-      "games": 26,
-      "minutes": 6.38,
-      "points": 1.81,
-      "rebounds": 3.23,
-      "assists": 0.35,
-      "plus_minus": -1.0,
-      "shots": 32,
-      "made": 16,
-      "zones": {
-        "rim": {
-          "made": 14,
-          "attempts": 25,
-          "pct": 0.56
-        },
-        "mid": {
-          "made": 2,
-          "attempts": 6,
-          "pct": 0.3333
-        },
-        "three": {
-          "made": 0,
-          "attempts": 1,
-          "pct": 0.0
         }
       }
     },
@@ -6717,35 +6477,101 @@
       }
     },
     {
-      "player_id": "4898010",
-      "name": "Jaylin Sellers",
+      "player_id": "5105555",
+      "name": "Tobe Awaka",
       "team": "CHI",
-      "position": "G",
+      "position": "F",
       "is_rookie": 1,
       "rank": 34,
-      "games": 15,
-      "minutes": 6.4,
-      "points": 3.4,
-      "rebounds": 0.67,
-      "assists": 1.0,
-      "plus_minus": 2.53,
-      "shots": 40,
-      "made": 19,
+      "games": 13,
+      "minutes": 6.54,
+      "points": 1.69,
+      "rebounds": 3.0,
+      "assists": 0.38,
+      "plus_minus": -1.31,
+      "shots": 14,
+      "made": 9,
       "zones": {
         "rim": {
           "made": 7,
-          "attempts": 12,
-          "pct": 0.5833
+          "attempts": 10,
+          "pct": 0.7
         },
         "mid": {
-          "made": 2,
+          "made": 1,
           "attempts": 3,
-          "pct": 0.6667
+          "pct": 0.3333
         },
         "three": {
+          "made": 1,
+          "attempts": 1,
+          "pct": 1.0
+        }
+      }
+    },
+    {
+      "player_id": "5105809",
+      "name": "Tarris Reed Jr.",
+      "team": "SA",
+      "position": "C",
+      "is_rookie": 1,
+      "rank": 35,
+      "games": 25,
+      "minutes": 6.4,
+      "points": 1.6,
+      "rebounds": 3.2,
+      "assists": 0.32,
+      "plus_minus": -1.84,
+      "shots": 31,
+      "made": 15,
+      "zones": {
+        "rim": {
+          "made": 14,
+          "attempts": 25,
+          "pct": 0.56
+        },
+        "mid": {
+          "made": 1,
+          "attempts": 5,
+          "pct": 0.2
+        },
+        "three": {
+          "made": 0,
+          "attempts": 1,
+          "pct": 0.0
+        }
+      }
+    },
+    {
+      "player_id": "4873090",
+      "name": "Labaron Philon Jr.",
+      "team": "PHI",
+      "position": "G",
+      "is_rookie": 1,
+      "rank": 36,
+      "games": 24,
+      "minutes": 8.71,
+      "points": 3.42,
+      "rebounds": 0.83,
+      "assists": 1.25,
+      "plus_minus": -3.29,
+      "shots": 83,
+      "made": 31,
+      "zones": {
+        "rim": {
+          "made": 9,
+          "attempts": 21,
+          "pct": 0.4286
+        },
+        "mid": {
           "made": 10,
           "attempts": 25,
           "pct": 0.4
+        },
+        "three": {
+          "made": 12,
+          "attempts": 37,
+          "pct": 0.3243
         }
       }
     },
@@ -6755,7 +6581,7 @@
       "team": "CHA",
       "position": "F",
       "is_rookie": 1,
-      "rank": 35,
+      "rank": 37,
       "games": 6,
       "minutes": 7.5,
       "points": 2.0,
@@ -6783,51 +6609,18 @@
       }
     },
     {
-      "player_id": "5142621",
-      "name": "Chris Cenac Jr.",
-      "team": "BOS",
-      "position": "F",
-      "is_rookie": 1,
-      "rank": 36,
-      "games": 22,
-      "minutes": 6.14,
-      "points": 2.36,
-      "rebounds": 2.23,
-      "assists": 0.27,
-      "plus_minus": -2.55,
-      "shots": 57,
-      "made": 23,
-      "zones": {
-        "rim": {
-          "made": 20,
-          "attempts": 29,
-          "pct": 0.6897
-        },
-        "mid": {
-          "made": 1,
-          "attempts": 9,
-          "pct": 0.1111
-        },
-        "three": {
-          "made": 2,
-          "attempts": 19,
-          "pct": 0.1053
-        }
-      }
-    },
-    {
       "player_id": "5105337",
       "name": "Maliq Brown",
       "team": "SA",
       "position": "F",
       "is_rookie": 1,
-      "rank": 37,
+      "rank": 38,
       "games": 6,
-      "minutes": 8.33,
+      "minutes": 8.17,
       "points": 3.83,
       "rebounds": 1.83,
       "assists": 0.33,
-      "plus_minus": 1.17,
+      "plus_minus": 0.67,
       "shots": 12,
       "made": 8,
       "zones": {
@@ -6849,68 +6642,68 @@
       }
     },
     {
-      "player_id": "4873090",
-      "name": "Labaron Philon Jr.",
-      "team": "PHI",
+      "player_id": "4848625",
+      "name": "Dailyn Swain",
+      "team": "CHI",
       "position": "G",
       "is_rookie": 1,
-      "rank": 38,
-      "games": 25,
-      "minutes": 8.36,
-      "points": 3.28,
-      "rebounds": 0.8,
-      "assists": 1.2,
-      "plus_minus": -3.16,
-      "shots": 83,
-      "made": 31,
+      "rank": 39,
+      "games": 14,
+      "minutes": 8.43,
+      "points": 2.71,
+      "rebounds": 1.0,
+      "assists": 1.21,
+      "plus_minus": -0.43,
+      "shots": 35,
+      "made": 14,
       "zones": {
         "rim": {
-          "made": 9,
-          "attempts": 21,
-          "pct": 0.4286
+          "made": 10,
+          "attempts": 16,
+          "pct": 0.625
         },
         "mid": {
-          "made": 10,
-          "attempts": 25,
-          "pct": 0.4
+          "made": 3,
+          "attempts": 5,
+          "pct": 0.6
         },
         "three": {
-          "made": 12,
-          "attempts": 37,
-          "pct": 0.3243
+          "made": 1,
+          "attempts": 14,
+          "pct": 0.0714
         }
       }
     },
     {
-      "player_id": "5105555",
-      "name": "Tobe Awaka",
-      "team": "CHI",
+      "player_id": "5142621",
+      "name": "Chris Cenac Jr.",
+      "team": "BOS",
       "position": "F",
       "is_rookie": 1,
-      "rank": 39,
-      "games": 14,
-      "minutes": 6.07,
-      "points": 1.57,
-      "rebounds": 2.79,
-      "assists": 0.36,
-      "plus_minus": -1.21,
-      "shots": 14,
-      "made": 9,
+      "rank": 40,
+      "games": 22,
+      "minutes": 5.86,
+      "points": 2.36,
+      "rebounds": 2.14,
+      "assists": 0.23,
+      "plus_minus": -2.09,
+      "shots": 56,
+      "made": 23,
       "zones": {
         "rim": {
-          "made": 7,
-          "attempts": 10,
-          "pct": 0.7
+          "made": 20,
+          "attempts": 28,
+          "pct": 0.7143
         },
         "mid": {
           "made": 1,
-          "attempts": 3,
-          "pct": 0.3333
+          "attempts": 9,
+          "pct": 0.1111
         },
         "three": {
-          "made": 1,
-          "attempts": 1,
-          "pct": 1.0
+          "made": 2,
+          "attempts": 19,
+          "pct": 0.1053
         }
       }
     },
@@ -6920,7 +6713,7 @@
       "team": "DET",
       "position": "G",
       "is_rookie": 1,
-      "rank": 40,
+      "rank": 41,
       "games": 14,
       "minutes": 5.29,
       "points": 3.71,
@@ -6948,51 +6741,18 @@
       }
     },
     {
-      "player_id": "4848625",
-      "name": "Dailyn Swain",
-      "team": "CHI",
-      "position": "G",
-      "is_rookie": 1,
-      "rank": 41,
-      "games": 16,
-      "minutes": 7.81,
-      "points": 2.56,
-      "rebounds": 0.94,
-      "assists": 1.12,
-      "plus_minus": -0.06,
-      "shots": 37,
-      "made": 15,
-      "zones": {
-        "rim": {
-          "made": 11,
-          "attempts": 17,
-          "pct": 0.6471
-        },
-        "mid": {
-          "made": 3,
-          "attempts": 5,
-          "pct": 0.6
-        },
-        "three": {
-          "made": 1,
-          "attempts": 15,
-          "pct": 0.0667
-        }
-      }
-    },
-    {
       "player_id": "4565698",
       "name": "Bryce Hopkins",
       "team": "DEN",
       "position": "F",
       "is_rookie": 1,
       "rank": 42,
-      "games": 19,
-      "minutes": 9.74,
-      "points": 3.16,
-      "rebounds": 1.42,
-      "assists": 0.42,
-      "plus_minus": -1.11,
+      "games": 18,
+      "minutes": 10.17,
+      "points": 3.33,
+      "rebounds": 1.39,
+      "assists": 0.44,
+      "plus_minus": -1.44,
       "shots": 41,
       "made": 20,
       "zones": {
@@ -7179,12 +6939,78 @@
       }
     },
     {
+      "player_id": "4684682",
+      "name": "Jonas Aidoo",
+      "team": "UTAH",
+      "position": "C",
+      "is_rookie": 1,
+      "rank": 48,
+      "games": 5,
+      "minutes": 3.6,
+      "points": 1.8,
+      "rebounds": 2.4,
+      "assists": 0.0,
+      "plus_minus": -1.8,
+      "shots": 8,
+      "made": 3,
+      "zones": {
+        "rim": {
+          "made": 3,
+          "attempts": 6,
+          "pct": 0.5
+        },
+        "mid": {
+          "made": 0,
+          "attempts": 1,
+          "pct": 0.0
+        },
+        "three": {
+          "made": 0,
+          "attempts": 1,
+          "pct": 0.0
+        }
+      }
+    },
+    {
+      "player_id": "5105832",
+      "name": "Nick Martinelli",
+      "team": "LAC",
+      "position": "F",
+      "is_rookie": 1,
+      "rank": 49,
+      "games": 12,
+      "minutes": 6.25,
+      "points": 3.25,
+      "rebounds": 1.08,
+      "assists": 0.33,
+      "plus_minus": -0.67,
+      "shots": 30,
+      "made": 15,
+      "zones": {
+        "rim": {
+          "made": 9,
+          "attempts": 14,
+          "pct": 0.6429
+        },
+        "mid": {
+          "made": 2,
+          "attempts": 5,
+          "pct": 0.4
+        },
+        "three": {
+          "made": 4,
+          "attempts": 11,
+          "pct": 0.3636
+        }
+      }
+    },
+    {
       "player_id": "4838721",
       "name": "Tyler Nickel",
       "team": "NY",
       "position": "F",
       "is_rookie": 1,
-      "rank": 48,
+      "rank": 50,
       "games": 8,
       "minutes": 6.12,
       "points": 2.62,
@@ -7217,7 +7043,7 @@
       "team": "HOU",
       "position": "G",
       "is_rookie": 1,
-      "rank": 49,
+      "rank": 51,
       "games": 3,
       "minutes": 9.0,
       "points": 2.0,
@@ -7245,84 +7071,18 @@
       }
     },
     {
-      "player_id": "5113969",
-      "name": "Cameron Carr",
-      "team": "LAL",
-      "position": "G",
-      "is_rookie": 1,
-      "rank": 50,
-      "games": 15,
-      "minutes": 5.47,
-      "points": 3.0,
-      "rebounds": 0.6,
-      "assists": 0.2,
-      "plus_minus": -1.33,
-      "shots": 36,
-      "made": 16,
-      "zones": {
-        "rim": {
-          "made": 7,
-          "attempts": 9,
-          "pct": 0.7778
-        },
-        "mid": {
-          "made": 2,
-          "attempts": 4,
-          "pct": 0.5
-        },
-        "three": {
-          "made": 7,
-          "attempts": 23,
-          "pct": 0.3043
-        }
-      }
-    },
-    {
-      "player_id": "5105832",
-      "name": "Nick Martinelli",
-      "team": "LAC",
-      "position": "F",
-      "is_rookie": 1,
-      "rank": 51,
-      "games": 14,
-      "minutes": 5.79,
-      "points": 2.79,
-      "rebounds": 1.07,
-      "assists": 0.36,
-      "plus_minus": -0.71,
-      "shots": 31,
-      "made": 15,
-      "zones": {
-        "rim": {
-          "made": 9,
-          "attempts": 15,
-          "pct": 0.6
-        },
-        "mid": {
-          "made": 2,
-          "attempts": 5,
-          "pct": 0.4
-        },
-        "three": {
-          "made": 4,
-          "attempts": 11,
-          "pct": 0.3636
-        }
-      }
-    },
-    {
       "player_id": "4432737",
       "name": "Jaden Bradley",
       "team": "TOR",
       "position": "G",
       "is_rookie": 1,
       "rank": 52,
-      "games": 23,
-      "minutes": 5.7,
-      "points": 1.96,
-      "rebounds": 0.78,
-      "assists": 0.74,
-      "plus_minus": 0.52,
+      "games": 21,
+      "minutes": 6.24,
+      "points": 2.14,
+      "rebounds": 0.86,
+      "assists": 0.81,
+      "plus_minus": 0.57,
       "shots": 26,
       "made": 13,
       "zones": {
@@ -7344,35 +7104,68 @@
       }
     },
     {
-      "player_id": "4065813",
-      "name": "Alpha Diallo",
-      "team": "DEN",
-      "position": "F",
+      "player_id": "4898010",
+      "name": "Jaylin Sellers",
+      "team": "CHI",
+      "position": "G",
       "is_rookie": 1,
       "rank": 53,
-      "games": 20,
-      "minutes": 6.4,
-      "points": 1.45,
-      "rebounds": 0.95,
-      "assists": 0.45,
-      "plus_minus": 0.2,
-      "shots": 29,
-      "made": 10,
+      "games": 13,
+      "minutes": 4.62,
+      "points": 2.15,
+      "rebounds": 0.38,
+      "assists": 0.77,
+      "plus_minus": 2.23,
+      "shots": 25,
+      "made": 11,
       "zones": {
         "rim": {
-          "made": 7,
-          "attempts": 12,
-          "pct": 0.5833
+          "made": 5,
+          "attempts": 9,
+          "pct": 0.5556
         },
         "mid": {
-          "made": 0,
-          "attempts": 4,
-          "pct": 0.0
+          "made": 1,
+          "attempts": 1,
+          "pct": 1.0
         },
         "three": {
-          "made": 3,
-          "attempts": 13,
-          "pct": 0.2308
+          "made": 5,
+          "attempts": 15,
+          "pct": 0.3333
+        }
+      }
+    },
+    {
+      "player_id": "5113969",
+      "name": "Cameron Carr",
+      "team": "LAL",
+      "position": "G",
+      "is_rookie": 1,
+      "rank": 54,
+      "games": 14,
+      "minutes": 5.14,
+      "points": 2.57,
+      "rebounds": 0.64,
+      "assists": 0.21,
+      "plus_minus": -1.43,
+      "shots": 30,
+      "made": 13,
+      "zones": {
+        "rim": {
+          "made": 5,
+          "attempts": 6,
+          "pct": 0.8333
+        },
+        "mid": {
+          "made": 2,
+          "attempts": 4,
+          "pct": 0.5
+        },
+        "three": {
+          "made": 6,
+          "attempts": 20,
+          "pct": 0.3
         }
       }
     },
@@ -7382,13 +7175,13 @@
       "team": "SAC",
       "position": "F",
       "is_rookie": 1,
-      "rank": 54,
-      "games": 23,
-      "minutes": 7.13,
-      "points": 1.17,
-      "rebounds": 1.13,
-      "assists": 0.48,
-      "plus_minus": -2.48,
+      "rank": 55,
+      "games": 22,
+      "minutes": 7.18,
+      "points": 1.18,
+      "rebounds": 1.14,
+      "assists": 0.5,
+      "plus_minus": -2.27,
       "shots": 26,
       "made": 9,
       "zones": {
@@ -7410,35 +7203,35 @@
       }
     },
     {
-      "player_id": "4684682",
-      "name": "Jonas Aidoo",
-      "team": "UTAH",
-      "position": "C",
+      "player_id": "4065813",
+      "name": "Alpha Diallo",
+      "team": "DEN",
+      "position": "F",
       "is_rookie": 1,
-      "rank": 55,
-      "games": 7,
-      "minutes": 2.71,
-      "points": 1.29,
-      "rebounds": 1.86,
-      "assists": 0.0,
-      "plus_minus": -1.0,
-      "shots": 8,
-      "made": 3,
+      "rank": 56,
+      "games": 18,
+      "minutes": 5.72,
+      "points": 1.28,
+      "rebounds": 0.89,
+      "assists": 0.33,
+      "plus_minus": 0.33,
+      "shots": 24,
+      "made": 7,
       "zones": {
         "rim": {
-          "made": 3,
-          "attempts": 6,
-          "pct": 0.5
+          "made": 4,
+          "attempts": 9,
+          "pct": 0.4444
         },
         "mid": {
           "made": 0,
-          "attempts": 1,
+          "attempts": 4,
           "pct": 0.0
         },
         "three": {
-          "made": 0,
-          "attempts": 1,
-          "pct": 0.0
+          "made": 3,
+          "attempts": 11,
+          "pct": 0.2727
         }
       }
     },
@@ -7448,25 +7241,25 @@
       "team": "PHX",
       "position": "F",
       "is_rookie": 1,
-      "rank": 56,
-      "games": 24,
-      "minutes": 3.83,
-      "points": 1.96,
-      "rebounds": 0.79,
-      "assists": 0.08,
-      "plus_minus": -0.71,
-      "shots": 37,
-      "made": 22,
+      "rank": 57,
+      "games": 22,
+      "minutes": 3.86,
+      "points": 1.95,
+      "rebounds": 0.82,
+      "assists": 0.09,
+      "plus_minus": -0.95,
+      "shots": 33,
+      "made": 20,
       "zones": {
         "rim": {
-          "made": 21,
-          "attempts": 32,
-          "pct": 0.6562
+          "made": 19,
+          "attempts": 29,
+          "pct": 0.6552
         },
         "mid": {
           "made": 1,
-          "attempts": 5,
-          "pct": 0.2
+          "attempts": 4,
+          "pct": 0.25
         },
         "three": {
           "made": 0,
@@ -7481,7 +7274,7 @@
       "team": "HOU",
       "position": "G",
       "is_rookie": 1,
-      "rank": 57,
+      "rank": 58,
       "games": 22,
       "minutes": 3.86,
       "points": 2.45,
@@ -7505,39 +7298,6 @@
           "made": 8,
           "attempts": 20,
           "pct": 0.4
-        }
-      }
-    },
-    {
-      "player_id": "5105817",
-      "name": "Carson Cooper",
-      "team": "LAL",
-      "position": "C",
-      "is_rookie": 1,
-      "rank": 58,
-      "games": 12,
-      "minutes": 3.92,
-      "points": 1.17,
-      "rebounds": 1.08,
-      "assists": 0.33,
-      "plus_minus": 0.92,
-      "shots": 6,
-      "made": 3,
-      "zones": {
-        "rim": {
-          "made": 2,
-          "attempts": 5,
-          "pct": 0.4
-        },
-        "mid": {
-          "made": 0,
-          "attempts": 0,
-          "pct": 0.0
-        },
-        "three": {
-          "made": 1,
-          "attempts": 1,
-          "pct": 1.0
         }
       }
     },
@@ -7575,12 +7335,45 @@
       }
     },
     {
+      "player_id": "5061585",
+      "name": "Isaiah Evans",
+      "team": "MIN",
+      "position": "F",
+      "is_rookie": 1,
+      "rank": 60,
+      "games": 25,
+      "minutes": 4.12,
+      "points": 1.6,
+      "rebounds": 0.48,
+      "assists": 0.28,
+      "plus_minus": -1.28,
+      "shots": 43,
+      "made": 12,
+      "zones": {
+        "rim": {
+          "made": 2,
+          "attempts": 8,
+          "pct": 0.25
+        },
+        "mid": {
+          "made": 1,
+          "attempts": 4,
+          "pct": 0.25
+        },
+        "three": {
+          "made": 9,
+          "attempts": 31,
+          "pct": 0.2903
+        }
+      }
+    },
+    {
       "player_id": "4683730",
       "name": "Jaden Akins",
       "team": "NY",
       "position": "G",
       "is_rookie": 1,
-      "rank": 60,
+      "rank": 61,
       "games": 11,
       "minutes": 2.73,
       "points": 1.09,
@@ -7613,7 +7406,7 @@
       "team": "LAL",
       "position": "F",
       "is_rookie": 1,
-      "rank": 61,
+      "rank": 62,
       "games": 8,
       "minutes": 3.25,
       "points": 0.88,
@@ -7637,39 +7430,6 @@
           "made": 0,
           "attempts": 1,
           "pct": 0.0
-        }
-      }
-    },
-    {
-      "player_id": "5061585",
-      "name": "Isaiah Evans",
-      "team": "MIN",
-      "position": "F",
-      "is_rookie": 1,
-      "rank": 62,
-      "games": 27,
-      "minutes": 3.89,
-      "points": 1.56,
-      "rebounds": 0.44,
-      "assists": 0.26,
-      "plus_minus": -1.04,
-      "shots": 45,
-      "made": 13,
-      "zones": {
-        "rim": {
-          "made": 3,
-          "attempts": 9,
-          "pct": 0.3333
-        },
-        "mid": {
-          "made": 1,
-          "attempts": 4,
-          "pct": 0.25
-        },
-        "three": {
-          "made": 9,
-          "attempts": 32,
-          "pct": 0.2812
         }
       }
     },
@@ -7740,12 +7500,78 @@
       }
     },
     {
+      "player_id": "5105817",
+      "name": "Carson Cooper",
+      "team": "LAL",
+      "position": "C",
+      "is_rookie": 1,
+      "rank": 65,
+      "games": 11,
+      "minutes": 2.64,
+      "points": 1.0,
+      "rebounds": 0.82,
+      "assists": 0.18,
+      "plus_minus": 0.45,
+      "shots": 5,
+      "made": 3,
+      "zones": {
+        "rim": {
+          "made": 2,
+          "attempts": 4,
+          "pct": 0.5
+        },
+        "mid": {
+          "made": 0,
+          "attempts": 0,
+          "pct": 0.0
+        },
+        "three": {
+          "made": 1,
+          "attempts": 1,
+          "pct": 1.0
+        }
+      }
+    },
+    {
+      "player_id": "4712862",
+      "name": "Malik Dia",
+      "team": "NO",
+      "position": "F",
+      "is_rookie": 1,
+      "rank": 66,
+      "games": 8,
+      "minutes": 2.62,
+      "points": 0.5,
+      "rebounds": 0.12,
+      "assists": 0.25,
+      "plus_minus": -3.5,
+      "shots": 10,
+      "made": 2,
+      "zones": {
+        "rim": {
+          "made": 1,
+          "attempts": 3,
+          "pct": 0.3333
+        },
+        "mid": {
+          "made": 1,
+          "attempts": 4,
+          "pct": 0.25
+        },
+        "three": {
+          "made": 0,
+          "attempts": 3,
+          "pct": 0.0
+        }
+      }
+    },
+    {
       "player_id": "5214989",
       "name": "Bogoljub Markovic",
       "team": "MIL",
       "position": "F",
       "is_rookie": 1,
-      "rank": 65,
+      "rank": 67,
       "games": 18,
       "minutes": 3.06,
       "points": 0.67,
@@ -7773,45 +7599,12 @@
       }
     },
     {
-      "player_id": "4712862",
-      "name": "Malik Dia",
-      "team": "NO",
-      "position": "F",
-      "is_rookie": 1,
-      "rank": 66,
-      "games": 9,
-      "minutes": 2.33,
-      "points": 0.44,
-      "rebounds": 0.11,
-      "assists": 0.11,
-      "plus_minus": -3.11,
-      "shots": 10,
-      "made": 2,
-      "zones": {
-        "rim": {
-          "made": 1,
-          "attempts": 3,
-          "pct": 0.3333
-        },
-        "mid": {
-          "made": 1,
-          "attempts": 4,
-          "pct": 0.25
-        },
-        "three": {
-          "made": 0,
-          "attempts": 3,
-          "pct": 0.0
-        }
-      }
-    },
-    {
       "player_id": "5037878",
       "name": "Ugonna Onyenso",
       "team": "DET",
       "position": "C",
       "is_rookie": 1,
-      "rank": 67,
+      "rank": 68,
       "games": 4,
       "minutes": 1.75,
       "points": 0.0,
@@ -7844,7 +7637,7 @@
       "team": "ATL",
       "position": "C",
       "is_rookie": 1,
-      "rank": 68,
+      "rank": 69,
       "games": 1,
       "minutes": 0.0,
       "points": 0.0,
@@ -7877,7 +7670,7 @@
       "team": "ORL",
       "position": "F",
       "is_rookie": 1,
-      "rank": 69,
+      "rank": 70,
       "games": 4,
       "minutes": 0.0,
       "points": 0.0,
@@ -7910,7 +7703,7 @@
       "team": "SA",
       "position": "F",
       "is_rookie": 1,
-      "rank": 70,
+      "rank": 71,
       "games": 1,
       "minutes": 0.0,
       "points": 0.0,
@@ -7943,7 +7736,7 @@
       "team": "CLE",
       "position": "C",
       "is_rookie": 1,
-      "rank": 71,
+      "rank": 72,
       "games": 7,
       "minutes": 0.0,
       "points": 0.0,
@@ -7976,7 +7769,7 @@
       "team": "TOR",
       "position": "C",
       "is_rookie": 1,
-      "rank": 72,
+      "rank": 73,
       "games": 2,
       "minutes": 0.0,
       "points": 0.0,
@@ -8009,7 +7802,7 @@
       "team": "BKN",
       "position": "F",
       "is_rookie": 1,
-      "rank": 73,
+      "rank": 74,
       "games": 3,
       "minutes": 1.33,
       "points": 0.0,
@@ -11077,6 +10870,132 @@
       "description": "Josh Dix misses 24-foot three point jumper"
     },
     {
+      "player_id": "5106270",
+      "game_id": "401898389",
+      "date": "2026-10-06",
+      "x": 22.0,
+      "y": 6.0,
+      "made": 0,
+      "three": 1,
+      "distance": 22.4,
+      "type": "jumper",
+      "period": 2,
+      "clock": "9:58",
+      "description": "Otega Oweh misses 23-foot three point jumper"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401898389",
+      "date": "2026-10-06",
+      "x": 6.0,
+      "y": 4.0,
+      "made": 1,
+      "three": 0,
+      "distance": 6.5,
+      "type": "layup",
+      "period": 2,
+      "clock": "8:51",
+      "description": "Otega Oweh makes running layup"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401898389",
+      "date": "2026-10-06",
+      "x": -1.0,
+      "y": 3.0,
+      "made": 1,
+      "three": 0,
+      "distance": 1.7,
+      "type": "shot",
+      "period": 3,
+      "clock": "11:15",
+      "description": "Otega Oweh makes 2-foot two point shot (Bennett Stirtz assists)"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401898389",
+      "date": "2026-10-06",
+      "x": -9.0,
+      "y": -1.0,
+      "made": 0,
+      "three": 0,
+      "distance": 9.4,
+      "type": "jump shot",
+      "period": 3,
+      "clock": "7:53",
+      "description": "Otega Oweh misses 9-foot turnaround jump shot"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401898389",
+      "date": "2026-10-06",
+      "x": -11.0,
+      "y": 9.0,
+      "made": 0,
+      "three": 0,
+      "distance": 13.3,
+      "type": "jump shot",
+      "period": 3,
+      "clock": "2:03",
+      "description": "Otega Oweh misses 14-foot fade away jump shot"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401898389",
+      "date": "2026-10-06",
+      "x": 0.0,
+      "y": 2.0,
+      "made": 0,
+      "three": 0,
+      "distance": 0.4,
+      "type": "layup",
+      "period": 3,
+      "clock": "1:52",
+      "description": "Otega Oweh misses driving layup"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401898389",
+      "date": "2026-10-06",
+      "x": -1.0,
+      "y": 2.0,
+      "made": 0,
+      "three": 0,
+      "distance": 1.1,
+      "type": "layup",
+      "period": 4,
+      "clock": "8:20",
+      "description": "Karlo Matkovic blocks Otega Oweh 's 2-foot running layup"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401898389",
+      "date": "2026-10-06",
+      "x": -2.0,
+      "y": 2.0,
+      "made": 1,
+      "three": 0,
+      "distance": 2.0,
+      "type": "layup",
+      "period": 4,
+      "clock": "7:26",
+      "description": "Otega Oweh makes 3-foot reverse layup (Brooks Barnhizer assists)"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401898389",
+      "date": "2026-10-06",
+      "x": -23.0,
+      "y": 7.0,
+      "made": 0,
+      "three": 1,
+      "distance": 23.6,
+      "type": "jumper",
+      "period": 4,
+      "clock": "27.9",
+      "description": "Otega Oweh misses 24-foot three point jumper"
+    },
+    {
       "player_id": "5114350",
       "game_id": "401898390",
       "date": "2026-10-06",
@@ -12643,6 +12562,48 @@
       "period": 2,
       "clock": "2:36",
       "description": "Nate Ament makes 1-foot dunk (Ousmane Dieng assists)"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401908620",
+      "date": "2026-10-07",
+      "x": -7.0,
+      "y": 21.0,
+      "made": 0,
+      "three": 0,
+      "distance": 20.6,
+      "type": "jump shot",
+      "period": 4,
+      "clock": "11:18",
+      "description": "Kasparas Jakucionis blocks Otega Oweh 's 22-foot pullup jump shot"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401908620",
+      "date": "2026-10-07",
+      "x": 10.0,
+      "y": 3.0,
+      "made": 0,
+      "three": 0,
+      "distance": 10.1,
+      "type": "shot",
+      "period": 4,
+      "clock": "47.7",
+      "description": "Otega Oweh misses 10-foot two point shot"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401908620",
+      "date": "2026-10-07",
+      "x": -5.0,
+      "y": 4.0,
+      "made": 1,
+      "three": 0,
+      "distance": 5.6,
+      "type": "floater",
+      "period": 4,
+      "clock": "5.0",
+      "description": "Otega Oweh makes 6-foot driving floating jump shot (Brooks Barnhizer assists)"
     },
     {
       "player_id": "5095151",
@@ -20191,6 +20152,188 @@
       "description": "Kingston Flemings misses running layup"
     },
     {
+      "player_id": "5106270",
+      "game_id": "401898402",
+      "date": "2026-10-12",
+      "x": 0.0,
+      "y": 1.0,
+      "made": 0,
+      "three": 0,
+      "distance": 0.6,
+      "type": "layup",
+      "period": 1,
+      "clock": "9:01",
+      "description": "Corey Kispert blocks Otega Oweh's layup"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401898402",
+      "date": "2026-10-12",
+      "x": 1.0,
+      "y": 1.0,
+      "made": 1,
+      "three": 0,
+      "distance": 1.1,
+      "type": "shot",
+      "period": 1,
+      "clock": "8:18",
+      "description": "Otega Oweh makes two point shot"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401898402",
+      "date": "2026-10-12",
+      "x": 0.0,
+      "y": 0.0,
+      "made": 0,
+      "three": 0,
+      "distance": 1.6,
+      "type": "layup",
+      "period": 1,
+      "clock": "7:55",
+      "description": "Jock Landale blocks Otega Oweh's driving layup"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401898402",
+      "date": "2026-10-12",
+      "x": 13.0,
+      "y": -1.0,
+      "made": 0,
+      "three": 0,
+      "distance": 13.2,
+      "type": "shot",
+      "period": 1,
+      "clock": "7:13",
+      "description": "Otega Oweh misses 12-foot step back jumpshot"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401898402",
+      "date": "2026-10-12",
+      "x": 2.0,
+      "y": 2.0,
+      "made": 1,
+      "three": 0,
+      "distance": 2.0,
+      "type": "layup",
+      "period": 1,
+      "clock": "5:31",
+      "description": "Otega Oweh makes driving layup"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401898402",
+      "date": "2026-10-12",
+      "x": -14.0,
+      "y": 22.0,
+      "made": 0,
+      "three": 0,
+      "distance": 24.8,
+      "type": "jump shot",
+      "period": 1,
+      "clock": "30.8",
+      "description": "Otega Oweh misses 25-foot running jump shot"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401898402",
+      "date": "2026-10-12",
+      "x": 14.0,
+      "y": 21.0,
+      "made": 0,
+      "three": 1,
+      "distance": 23.9,
+      "type": "jumper",
+      "period": 2,
+      "clock": "10:21",
+      "description": "Otega Oweh misses 25-foot three point jumper"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401898402",
+      "date": "2026-10-12",
+      "x": -24.0,
+      "y": 0.0,
+      "made": 0,
+      "three": 0,
+      "distance": 24.1,
+      "type": "jump shot",
+      "period": 2,
+      "clock": "9:14",
+      "description": "Otega Oweh misses 23-foot running jump shot"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401898402",
+      "date": "2026-10-12",
+      "x": 0.0,
+      "y": 1.0,
+      "made": 0,
+      "three": 0,
+      "distance": 0.6,
+      "type": "layup",
+      "period": 2,
+      "clock": "9:00",
+      "description": "Corey Kispert blocks Otega Oweh's running layup"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401898402",
+      "date": "2026-10-12",
+      "x": -1.0,
+      "y": 1.0,
+      "made": 1,
+      "three": 0,
+      "distance": 1.1,
+      "type": "layup",
+      "period": 2,
+      "clock": "1:39",
+      "description": "Otega Oweh makes running layup"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401898402",
+      "date": "2026-10-12",
+      "x": -11.0,
+      "y": 8.0,
+      "made": 0,
+      "three": 0,
+      "distance": 12.7,
+      "type": "jump shot",
+      "period": 3,
+      "clock": "8:09",
+      "description": "Otega Oweh misses 13-foot pullup jump shot"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401898402",
+      "date": "2026-10-12",
+      "x": 1.0,
+      "y": 1.0,
+      "made": 1,
+      "three": 0,
+      "distance": 1.1,
+      "type": "layup",
+      "period": 4,
+      "clock": "10:43",
+      "description": "Otega Oweh makes running layup (Josh Dix assists)"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401898402",
+      "date": "2026-10-12",
+      "x": -1.0,
+      "y": 0.0,
+      "made": 1,
+      "three": 0,
+      "distance": 1.9,
+      "type": "layup",
+      "period": 4,
+      "clock": "7:55",
+      "description": "Otega Oweh makes driving layup (Anthony Pritchard assists)"
+    },
+    {
       "player_id": "5106262",
       "game_id": "401898402",
       "date": "2026-10-12",
@@ -21981,6 +22124,76 @@
       "period": 4,
       "clock": "11:09",
       "description": "Josh Dix misses 27-foot three point pullup jump shot"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401908621",
+      "date": "2026-10-13",
+      "x": 1.0,
+      "y": 1.0,
+      "made": 1,
+      "three": 0,
+      "distance": 1.1,
+      "type": "layup",
+      "period": 3,
+      "clock": "1:55",
+      "description": "Otega Oweh makes driving layup"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401908621",
+      "date": "2026-10-13",
+      "x": 1.0,
+      "y": 1.0,
+      "made": 1,
+      "three": 0,
+      "distance": 1.1,
+      "type": "shot",
+      "period": 4,
+      "clock": "11:33",
+      "description": "Otega Oweh makes two point shot"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401908621",
+      "date": "2026-10-13",
+      "x": -3.0,
+      "y": 2.0,
+      "made": 0,
+      "three": 0,
+      "distance": 3.0,
+      "type": "layup",
+      "period": 4,
+      "clock": "6:19",
+      "description": "Otega Oweh misses running layup"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401908621",
+      "date": "2026-10-13",
+      "x": -9.0,
+      "y": 6.0,
+      "made": 1,
+      "three": 0,
+      "distance": 10.0,
+      "type": "shot",
+      "period": 5,
+      "clock": "4:48",
+      "description": "Otega Oweh makes 10-foot two point shot (Brooks Barnhizer assists)"
+    },
+    {
+      "player_id": "5106270",
+      "game_id": "401908621",
+      "date": "2026-10-13",
+      "x": 0.0,
+      "y": 3.0,
+      "made": 0,
+      "three": 0,
+      "distance": 1.4,
+      "type": "layup",
+      "period": 5,
+      "clock": "4:16",
+      "description": "Jalen Slawson blocks Otega Oweh's running layup"
     },
     {
       "player_id": "5149115",
@@ -29137,202 +29350,6 @@
       "description": "Ryan Conwell misses 24-foot three point jumper"
     },
     {
-      "player_id": "4703396",
-      "game_id": "401909092",
-      "date": "2026-10-21",
-      "x": 23.0,
-      "y": 14.0,
-      "made": 1,
-      "three": 1,
-      "distance": 26.1,
-      "type": "jumper",
-      "period": 4,
-      "clock": "8:21",
-      "description": "Graham Ike makes 26-foot three point jumper (LJ Cryer assists)"
-    },
-    {
-      "player_id": "4703396",
-      "game_id": "401909092",
-      "date": "2026-10-21",
-      "x": -10.0,
-      "y": 7.0,
-      "made": 0,
-      "three": 0,
-      "distance": 11.4,
-      "type": "jump shot",
-      "period": 4,
-      "clock": "5:52",
-      "description": "Graham Ike misses 12-foot turnaround jump shot"
-    },
-    {
-      "player_id": "4703396",
-      "game_id": "401909092",
-      "date": "2026-10-21",
-      "x": 0.0,
-      "y": 0.0,
-      "made": 1,
-      "three": 0,
-      "distance": 1.6,
-      "type": "tip-in",
-      "period": 4,
-      "clock": "3:35",
-      "description": "Graham Ike makes tip shot"
-    },
-    {
-      "player_id": "5175737",
-      "game_id": "401909092",
-      "date": "2026-10-21",
-      "x": -15.0,
-      "y": 20.0,
-      "made": 1,
-      "three": 1,
-      "distance": 23.8,
-      "type": "jumper",
-      "period": 1,
-      "clock": "10:32",
-      "description": "Yaxel Lendeborg makes 24-foot three point jumper (Draymond Green assists)"
-    },
-    {
-      "player_id": "5175737",
-      "game_id": "401909092",
-      "date": "2026-10-21",
-      "x": 0.0,
-      "y": 8.0,
-      "made": 0,
-      "three": 0,
-      "distance": 6.4,
-      "type": "jump shot",
-      "period": 1,
-      "clock": "3:06",
-      "description": "Yaxel Lendeborg misses running pullup jump shot"
-    },
-    {
-      "player_id": "5175737",
-      "game_id": "401909092",
-      "date": "2026-10-21",
-      "x": 20.0,
-      "y": 11.0,
-      "made": 1,
-      "three": 0,
-      "distance": 22.1,
-      "type": "jump shot",
-      "period": 2,
-      "clock": "7:41",
-      "description": "Yaxel Lendeborg makes 22-foot pullup jump shot"
-    },
-    {
-      "player_id": "5175737",
-      "game_id": "401909092",
-      "date": "2026-10-21",
-      "x": 17.0,
-      "y": 20.0,
-      "made": 0,
-      "three": 0,
-      "distance": 25.1,
-      "type": "jump shot",
-      "period": 2,
-      "clock": "6:02",
-      "description": "Yaxel Lendeborg misses running pullup jump shot"
-    },
-    {
-      "player_id": "5175737",
-      "game_id": "401909092",
-      "date": "2026-10-21",
-      "x": -6.0,
-      "y": 10.0,
-      "made": 0,
-      "three": 0,
-      "distance": 10.3,
-      "type": "floater",
-      "period": 2,
-      "clock": "4:53",
-      "description": "Yaxel Lendeborg misses driving floating jump shot"
-    },
-    {
-      "player_id": "5175737",
-      "game_id": "401909092",
-      "date": "2026-10-21",
-      "x": 0.0,
-      "y": 6.0,
-      "made": 1,
-      "three": 0,
-      "distance": 4.4,
-      "type": "shot",
-      "period": 3,
-      "clock": "11:10",
-      "description": "Yaxel Lendeborg makes 5-foot two point shot"
-    },
-    {
-      "player_id": "5175737",
-      "game_id": "401909092",
-      "date": "2026-10-21",
-      "x": 0.0,
-      "y": 5.0,
-      "made": 0,
-      "three": 0,
-      "distance": 3.4,
-      "type": "layup",
-      "period": 3,
-      "clock": "10:05",
-      "description": "Matisse Thybulle blocks Yaxel Lendeborg's layup"
-    },
-    {
-      "player_id": "5175737",
-      "game_id": "401909092",
-      "date": "2026-10-21",
-      "x": -1.0,
-      "y": 4.0,
-      "made": 1,
-      "three": 0,
-      "distance": 2.6,
-      "type": "layup",
-      "period": 3,
-      "clock": "6:54",
-      "description": "Yaxel Lendeborg makes driving layup (Draymond Green assists)"
-    },
-    {
-      "player_id": "5175737",
-      "game_id": "401909092",
-      "date": "2026-10-21",
-      "x": -16.0,
-      "y": 22.0,
-      "made": 0,
-      "three": 1,
-      "distance": 25.9,
-      "type": "jump shot",
-      "period": 3,
-      "clock": "31.5",
-      "description": "Yaxel Lendeborg misses 27-foot three point pullup jump shot"
-    },
-    {
-      "player_id": "5175737",
-      "game_id": "401909092",
-      "date": "2026-10-21",
-      "x": -1.0,
-      "y": 3.0,
-      "made": 1,
-      "three": 0,
-      "distance": 1.7,
-      "type": "layup",
-      "period": 3,
-      "clock": "20.0",
-      "description": "Yaxel Lendeborg makes layup (Brandon Williams assists)"
-    },
-    {
-      "player_id": "5175737",
-      "game_id": "401909092",
-      "date": "2026-10-21",
-      "x": -17.0,
-      "y": 20.0,
-      "made": 0,
-      "three": 1,
-      "distance": 25.1,
-      "type": "jump shot",
-      "period": 4,
-      "clock": "9:29",
-      "description": "Yaxel Lendeborg misses 26-foot three point pullup jump shot"
-    },
-    {
       "player_id": "5149077",
       "game_id": "401909834",
       "date": "2026-10-21",
@@ -30493,832 +30510,6 @@
       "period": 2,
       "clock": "6:24",
       "description": "Sergio de Larrea misses 25-foot three point pullup jump shot"
-    },
-    {
-      "player_id": "5041953",
-      "game_id": "401909841",
-      "date": "2026-10-21",
-      "x": 2.0,
-      "y": 2.0,
-      "made": 0,
-      "three": 0,
-      "distance": 2.0,
-      "type": "layup",
-      "period": 4,
-      "clock": "2:52",
-      "description": "Koa Peat misses running layup"
-    },
-    {
-      "player_id": "5041953",
-      "game_id": "401909841",
-      "date": "2026-10-21",
-      "x": 0.0,
-      "y": 0.0,
-      "made": 1,
-      "three": 0,
-      "distance": 1.6,
-      "type": "tip-in",
-      "period": 4,
-      "clock": "2:50",
-      "description": "Koa Peat makes tip shot"
-    },
-    {
-      "player_id": "5041953",
-      "game_id": "401909841",
-      "date": "2026-10-21",
-      "x": 1.0,
-      "y": 1.0,
-      "made": 1,
-      "three": 0,
-      "distance": 1.1,
-      "type": "layup",
-      "period": 4,
-      "clock": "1:18",
-      "description": "Koa Peat makes layup (Jamaree Bouyea assists)"
-    },
-    {
-      "player_id": "5041953",
-      "game_id": "401909841",
-      "date": "2026-10-21",
-      "x": 0.0,
-      "y": 10.0,
-      "made": 0,
-      "three": 0,
-      "distance": 8.4,
-      "type": "jump shot",
-      "period": 4,
-      "clock": "44.4",
-      "description": "Koa Peat misses 10-foot pullup jump shot"
-    },
-    {
-      "player_id": "5075626",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": 1.0,
-      "y": 1.0,
-      "made": 1,
-      "three": 0,
-      "distance": 1.1,
-      "type": "dunk",
-      "period": 4,
-      "clock": "7:11",
-      "description": "Baba Miller makes driving dunk (Darius Garland assists)"
-    },
-    {
-      "player_id": "5075626",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": 0.0,
-      "y": 0.0,
-      "made": 1,
-      "three": 0,
-      "distance": 1.6,
-      "type": "shot",
-      "period": 4,
-      "clock": "1:40",
-      "description": "Baba Miller makes two point shot"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": -1.0,
-      "y": 4.0,
-      "made": 0,
-      "three": 0,
-      "distance": 2.6,
-      "type": "layup",
-      "period": 1,
-      "clock": "10:46",
-      "description": "Darius Acuff Jr. misses driving layup"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": -7.0,
-      "y": 6.0,
-      "made": 0,
-      "three": 0,
-      "distance": 8.3,
-      "type": "shot",
-      "period": 1,
-      "clock": "8:30",
-      "description": "Darius Acuff Jr. misses two point shot"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": -10.0,
-      "y": 1.0,
-      "made": 0,
-      "three": 0,
-      "distance": 10.0,
-      "type": "floater",
-      "period": 1,
-      "clock": "6:19",
-      "description": "Darius Acuff Jr. misses driving floating jump shot"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": -1.0,
-      "y": 1.0,
-      "made": 1,
-      "three": 0,
-      "distance": 1.1,
-      "type": "layup",
-      "period": 1,
-      "clock": "5:33",
-      "description": "Darius Acuff Jr. makes running layup"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": 14.0,
-      "y": 24.0,
-      "made": 0,
-      "three": 1,
-      "distance": 26.4,
-      "type": "jumper",
-      "period": 1,
-      "clock": "5:03",
-      "description": "Darius Acuff Jr. misses 27-foot three point jumper"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": 17.0,
-      "y": 21.0,
-      "made": 0,
-      "three": 1,
-      "distance": 25.8,
-      "type": "jump shot",
-      "period": 1,
-      "clock": "3:26",
-      "description": "Darius Acuff Jr. misses 26-foot three point pullup jump shot"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": 6.0,
-      "y": 13.0,
-      "made": 0,
-      "three": 0,
-      "distance": 12.9,
-      "type": "shot",
-      "period": 2,
-      "clock": "11:33",
-      "description": "Darius Acuff Jr. misses 14-foot step back jumpshot"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": -2.0,
-      "y": 24.0,
-      "made": 0,
-      "three": 1,
-      "distance": 22.5,
-      "type": "jump shot",
-      "period": 2,
-      "clock": "11:05",
-      "description": "Darius Acuff Jr. misses 24-foot three point pullup jump shot"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": 3.0,
-      "y": 1.0,
-      "made": 0,
-      "three": 0,
-      "distance": 3.0,
-      "type": "layup",
-      "period": 2,
-      "clock": "10:05",
-      "description": "Darius Acuff Jr. misses driving layup"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": 10.0,
-      "y": 13.0,
-      "made": 0,
-      "three": 0,
-      "distance": 15.2,
-      "type": "jump shot",
-      "period": 2,
-      "clock": "5:58",
-      "description": "Darius Acuff Jr. misses 15-foot pullup jump shot"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": -2.0,
-      "y": 2.0,
-      "made": 0,
-      "three": 0,
-      "distance": 2.0,
-      "type": "layup",
-      "period": 2,
-      "clock": "3:22",
-      "description": "Kris Dunn blocks Darius Acuff Jr. 's 3-foot running layup"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": 4.0,
-      "y": 5.0,
-      "made": 1,
-      "three": 0,
-      "distance": 5.3,
-      "type": "floater",
-      "period": 2,
-      "clock": "1:58",
-      "description": "Darius Acuff Jr. makes 5-foot driving floating jump shot"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": 14.0,
-      "y": 7.0,
-      "made": 0,
-      "three": 0,
-      "distance": 15.0,
-      "type": "jump shot",
-      "period": 2,
-      "clock": "1:22",
-      "description": "Darius Acuff Jr. misses 15-foot fade away jump shot"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": 3.0,
-      "y": 2.0,
-      "made": 1,
-      "three": 0,
-      "distance": 3.0,
-      "type": "layup",
-      "period": 3,
-      "clock": "11:25",
-      "description": "Darius Acuff Jr. makes driving layup (Domantas Sabonis assists)"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": -1.0,
-      "y": 26.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.4,
-      "type": "jump shot",
-      "period": 3,
-      "clock": "10:27",
-      "description": "Darius Acuff Jr. misses 25-foot three point pullup jump shot"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": -22.0,
-      "y": 14.0,
-      "made": 0,
-      "three": 1,
-      "distance": 25.3,
-      "type": "jumper",
-      "period": 3,
-      "clock": "8:52",
-      "description": "Darius Acuff Jr. misses 26-foot three point jumper"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": 8.0,
-      "y": 11.0,
-      "made": 0,
-      "three": 0,
-      "distance": 12.4,
-      "type": "floater",
-      "period": 3,
-      "clock": "7:45",
-      "description": "Darius Acuff Jr. misses driving floating jump shot"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": -3.0,
-      "y": 3.0,
-      "made": 0,
-      "three": 0,
-      "distance": 3.3,
-      "type": "layup",
-      "period": 3,
-      "clock": "2:47",
-      "description": "Darius Acuff Jr. misses driving layup"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": -6.0,
-      "y": 12.0,
-      "made": 0,
-      "three": 0,
-      "distance": 12.0,
-      "type": "jump shot",
-      "period": 3,
-      "clock": "2:21",
-      "description": "Darius Acuff Jr. misses 13-foot pullup jump shot"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": 0.0,
-      "y": 0.0,
-      "made": 0,
-      "three": 0,
-      "distance": 1.6,
-      "type": "tip-in",
-      "period": 3,
-      "clock": "2:17",
-      "description": "Darius Acuff Jr. misses tip shot"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": -21.0,
-      "y": 17.0,
-      "made": 0,
-      "three": 1,
-      "distance": 26.1,
-      "type": "jumper",
-      "period": 3,
-      "clock": "14.3",
-      "description": "Darius Acuff Jr. misses 26-foot three point jumper"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": 2.0,
-      "y": 2.0,
-      "made": 1,
-      "three": 0,
-      "distance": 2.0,
-      "type": "layup",
-      "period": 4,
-      "clock": "11:33",
-      "description": "Darius Acuff Jr. makes driving layup"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": 3.0,
-      "y": 2.0,
-      "made": 1,
-      "three": 0,
-      "distance": 3.0,
-      "type": "layup",
-      "period": 4,
-      "clock": "10:59",
-      "description": "Darius Acuff Jr. makes running layup (De'Andre Hunter assists)"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": 7.0,
-      "y": 26.0,
-      "made": 0,
-      "three": 1,
-      "distance": 25.4,
-      "type": "jump shot",
-      "period": 4,
-      "clock": "10:33",
-      "description": "Darius Acuff Jr. misses 26-foot three point pullup jump shot"
-    },
-    {
-      "player_id": "5106058",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": 8.0,
-      "y": 23.0,
-      "made": 1,
-      "three": 1,
-      "distance": 22.9,
-      "type": "shot",
-      "period": 2,
-      "clock": "10:41",
-      "description": "Emanuel Sharp makes 24-foot three point step back jumpshot (Darius Acuff Jr. assists)"
-    },
-    {
-      "player_id": "5106058",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": -1.0,
-      "y": 2.0,
-      "made": 1,
-      "three": 0,
-      "distance": 1.1,
-      "type": "layup",
-      "period": 2,
-      "clock": "9:24",
-      "description": "Emanuel Sharp makes running layup"
-    },
-    {
-      "player_id": "5106058",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": 2.0,
-      "y": 28.0,
-      "made": 0,
-      "three": 1,
-      "distance": 26.5,
-      "type": "jumper",
-      "period": 3,
-      "clock": "5:44",
-      "description": "Emanuel Sharp misses 27-foot three point jumper"
-    },
-    {
-      "player_id": "5106058",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": 21.0,
-      "y": 16.0,
-      "made": 1,
-      "three": 1,
-      "distance": 25.5,
-      "type": "jumper",
-      "period": 3,
-      "clock": "3:21",
-      "description": "Emanuel Sharp makes 25-foot three point jumper (Nique Clifford assists)"
-    },
-    {
-      "player_id": "5106058",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": -7.0,
-      "y": 13.0,
-      "made": 0,
-      "three": 0,
-      "distance": 13.4,
-      "type": "jump shot",
-      "period": 3,
-      "clock": "54.0",
-      "description": "Kris Dunn blocks Emanuel Sharp 's 14-foot pullup jump shot"
-    },
-    {
-      "player_id": "5106058",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": -5.0,
-      "y": 29.0,
-      "made": 0,
-      "three": 1,
-      "distance": 27.9,
-      "type": "jumper",
-      "period": 4,
-      "clock": "1:23",
-      "description": "Emanuel Sharp misses 28-foot three point jumper"
-    },
-    {
-      "player_id": "5254165",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": 2.0,
-      "y": 3.0,
-      "made": 1,
-      "three": 0,
-      "distance": 2.5,
-      "type": "layup",
-      "period": 1,
-      "clock": "3:40",
-      "description": "Keaton Wagler makes driving layup (Kobe Sanders assists)"
-    },
-    {
-      "player_id": "5254165",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": -18.0,
-      "y": 20.0,
-      "made": 1,
-      "three": 0,
-      "distance": 25.8,
-      "type": "jump shot",
-      "period": 1,
-      "clock": "48.5",
-      "description": "Keaton Wagler makes 26-foot running pullup jump shot (Kobe Sanders assists)"
-    },
-    {
-      "player_id": "5254165",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": 11.0,
-      "y": 25.0,
-      "made": 0,
-      "three": 1,
-      "distance": 25.9,
-      "type": "shot",
-      "period": 1,
-      "clock": "2.6",
-      "description": "Keaton Wagler misses 26-foot three point step back jumpshot"
-    },
-    {
-      "player_id": "5254165",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": -4.0,
-      "y": 18.0,
-      "made": 0,
-      "three": 0,
-      "distance": 16.9,
-      "type": "shot",
-      "period": 2,
-      "clock": "32.9",
-      "description": "Keaton Wagler misses 18-foot step back jumpshot"
-    },
-    {
-      "player_id": "5254165",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": 6.0,
-      "y": 29.0,
-      "made": 0,
-      "three": 1,
-      "distance": 28.1,
-      "type": "jump shot",
-      "period": 4,
-      "clock": "9:26",
-      "description": "Keaton Wagler misses 29-foot three point pullup jump shot"
-    },
-    {
-      "player_id": "5254165",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": -23.0,
-      "y": 1.0,
-      "made": 1,
-      "three": 0,
-      "distance": 23.0,
-      "type": "jump shot",
-      "period": 4,
-      "clock": "6:47",
-      "description": "Keaton Wagler makes 22-foot running jump shot (Darius Garland assists)"
-    },
-    {
-      "player_id": "5254165",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": 18.0,
-      "y": 23.0,
-      "made": 0,
-      "three": 1,
-      "distance": 28.0,
-      "type": "jump shot",
-      "period": 4,
-      "clock": "4:58",
-      "description": "Keaton Wagler misses 28-foot three point pullup jump shot"
-    },
-    {
-      "player_id": "5254165",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": 2.0,
-      "y": 26.0,
-      "made": 1,
-      "three": 1,
-      "distance": 24.5,
-      "type": "jumper",
-      "period": 4,
-      "clock": "3:11",
-      "description": "Keaton Wagler makes 25-foot three point jumper (Kris Dunn assists)"
-    },
-    {
-      "player_id": "5105832",
-      "game_id": "401909842",
-      "date": "2026-10-21",
-      "x": -3.0,
-      "y": 7.0,
-      "made": 0,
-      "three": 0,
-      "distance": 6.2,
-      "type": "jump shot",
-      "period": 4,
-      "clock": "52.2",
-      "description": "Nick Martinelli misses running pullup jump shot"
-    },
-    {
-      "player_id": "5174983",
-      "game_id": "401909094",
-      "date": "2026-10-22",
-      "x": 1.0,
-      "y": 1.0,
-      "made": 1,
-      "three": 0,
-      "distance": 1.1,
-      "type": "dunk",
-      "period": 2,
-      "clock": "7:33",
-      "description": "Aday Mara makes 1-foot alley oop dunk (Jared McCain assists)"
-    },
-    {
-      "player_id": "5174983",
-      "game_id": "401909094",
-      "date": "2026-10-22",
-      "x": 3.0,
-      "y": 1.0,
-      "made": 0,
-      "three": 0,
-      "distance": 3.0,
-      "type": "layup",
-      "period": 2,
-      "clock": "5:50",
-      "description": "Aday Mara misses alley oop layup"
-    },
-    {
-      "player_id": "5174983",
-      "game_id": "401909094",
-      "date": "2026-10-22",
-      "x": 3.0,
-      "y": 1.0,
-      "made": 0,
-      "three": 0,
-      "distance": 3.0,
-      "type": "layup",
-      "period": 4,
-      "clock": "11:47",
-      "description": "Aday Mara misses alley oop layup"
-    },
-    {
-      "player_id": "4065813",
-      "game_id": "401909094",
-      "date": "2026-10-22",
-      "x": -1.0,
-      "y": 1.0,
-      "made": 1,
-      "three": 0,
-      "distance": 1.1,
-      "type": "shot",
-      "period": 1,
-      "clock": "22.4",
-      "description": "Alpha Diallo makes two point shot"
-    },
-    {
-      "player_id": "4065813",
-      "game_id": "401909094",
-      "date": "2026-10-22",
-      "x": 22.0,
-      "y": 12.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.4,
-      "type": "jumper",
-      "period": 3,
-      "clock": "9:30",
-      "description": "Alpha Diallo misses 25-foot three point jumper"
-    },
-    {
-      "player_id": "4065813",
-      "game_id": "401909094",
-      "date": "2026-10-22",
-      "x": 0.0,
-      "y": 1.0,
-      "made": 1,
-      "three": 0,
-      "distance": 0.6,
-      "type": "layup",
-      "period": 4,
-      "clock": "10:05",
-      "description": "Alpha Diallo makes layup (Marvin Bagley III assists)"
-    },
-    {
-      "player_id": "4065813",
-      "game_id": "401909094",
-      "date": "2026-10-22",
-      "x": 23.0,
-      "y": 1.0,
-      "made": 0,
-      "three": 1,
-      "distance": 23.0,
-      "type": "jumper",
-      "period": 4,
-      "clock": "9:28",
-      "description": "Alpha Diallo misses 23-foot three point jumper"
-    },
-    {
-      "player_id": "5241364",
-      "game_id": "401909094",
-      "date": "2026-10-22",
-      "x": 1.0,
-      "y": 26.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.4,
-      "type": "jumper",
-      "period": 4,
-      "clock": "1:04",
-      "description": "Bennett Stirtz misses 25-foot three point jumper"
-    },
-    {
-      "player_id": "4698719",
-      "game_id": "401909094",
-      "date": "2026-10-22",
-      "x": -1.0,
-      "y": 26.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.4,
-      "type": "jumper",
-      "period": 1,
-      "clock": "3:42",
-      "description": "Trevon Brazile misses 25-foot three point jumper"
-    },
-    {
-      "player_id": "4698719",
-      "game_id": "401909094",
-      "date": "2026-10-22",
-      "x": 0.0,
-      "y": 1.0,
-      "made": 0,
-      "three": 0,
-      "distance": 0.6,
-      "type": "layup",
-      "period": 1,
-      "clock": "24.8",
-      "description": "Alex Caruso blocks Trevon Brazile's layup"
-    },
-    {
-      "player_id": "4698719",
-      "game_id": "401909094",
-      "date": "2026-10-22",
-      "x": 24.0,
-      "y": 1.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.0,
-      "type": "jumper",
-      "period": 2,
-      "clock": "6:44",
-      "description": "Trevon Brazile misses 23-foot three point jumper"
-    },
-    {
-      "player_id": "4698719",
-      "game_id": "401909094",
-      "date": "2026-10-22",
-      "x": 24.0,
-      "y": -3.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.4,
-      "type": "jumper",
-      "period": 3,
-      "clock": "6:12",
-      "description": "Trevon Brazile misses 23-foot three point jumper"
-    },
-    {
-      "player_id": "4698719",
-      "game_id": "401909094",
-      "date": "2026-10-22",
-      "x": -2.0,
-      "y": 1.0,
-      "made": 1,
-      "three": 0,
-      "distance": 2.1,
-      "type": "layup",
-      "period": 3,
-      "clock": "3:21",
-      "description": "Trevon Brazile makes 1-foot reverse layup (Nikola Jokic assists)"
-    },
-    {
-      "player_id": "4698719",
-      "game_id": "401909094",
-      "date": "2026-10-22",
-      "x": -24.0,
-      "y": 8.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.9,
-      "type": "jumper",
-      "period": 4,
-      "clock": "13.9",
-      "description": "Trevon Brazile misses 24-foot three point jumper"
     },
     {
       "player_id": "5060701",
@@ -48749,314 +47940,6 @@
       "period": 4,
       "clock": "10:02",
       "description": "Mikel Brown Jr. makes 26-foot three point step back jumpshot (Julius Randle assists)"
-    },
-    {
-      "player_id": "5095151",
-      "game_id": "401909926",
-      "date": "2026-11-04",
-      "x": 15.0,
-      "y": 4.0,
-      "made": 0,
-      "three": 0,
-      "distance": 15.2,
-      "type": "jump shot",
-      "period": 1,
-      "clock": "8:01",
-      "description": "Caleb Wilson misses 15-foot fade away jump shot"
-    },
-    {
-      "player_id": "5095151",
-      "game_id": "401909926",
-      "date": "2026-11-04",
-      "x": 1.0,
-      "y": 26.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.4,
-      "type": "jumper",
-      "period": 1,
-      "clock": "7:25",
-      "description": "Caleb Wilson misses 26-foot three point jumper"
-    },
-    {
-      "player_id": "5095151",
-      "game_id": "401909926",
-      "date": "2026-11-04",
-      "x": -24.0,
-      "y": 6.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.4,
-      "type": "jump shot",
-      "period": 1,
-      "clock": "4:19",
-      "description": "Caleb Wilson misses 24-foot three point pullup jump shot"
-    },
-    {
-      "player_id": "5095151",
-      "game_id": "401909926",
-      "date": "2026-11-04",
-      "x": -5.0,
-      "y": 1.0,
-      "made": 0,
-      "three": 0,
-      "distance": 5.0,
-      "type": "layup",
-      "period": 1,
-      "clock": "3:49",
-      "description": "Mohamed Diawara blocks Caleb Wilson 's 5-foot driving layup"
-    },
-    {
-      "player_id": "5095151",
-      "game_id": "401909926",
-      "date": "2026-11-04",
-      "x": -24.0,
-      "y": 7.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.6,
-      "type": "jumper",
-      "period": 2,
-      "clock": "9:36",
-      "description": "Caleb Wilson misses 25-foot three point jumper"
-    },
-    {
-      "player_id": "5095151",
-      "game_id": "401909926",
-      "date": "2026-11-04",
-      "x": -1.0,
-      "y": 7.0,
-      "made": 0,
-      "three": 0,
-      "distance": 5.5,
-      "type": "jump shot",
-      "period": 2,
-      "clock": "9:31",
-      "description": "Caleb Wilson misses 7-foot pullup jump shot"
-    },
-    {
-      "player_id": "5095151",
-      "game_id": "401909926",
-      "date": "2026-11-04",
-      "x": 1.0,
-      "y": 1.0,
-      "made": 1,
-      "three": 0,
-      "distance": 1.1,
-      "type": "layup",
-      "period": 2,
-      "clock": "9:25",
-      "description": "Caleb Wilson makes driving layup"
-    },
-    {
-      "player_id": "5095151",
-      "game_id": "401909926",
-      "date": "2026-11-04",
-      "x": -17.0,
-      "y": 19.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.3,
-      "type": "jumper",
-      "period": 2,
-      "clock": "8:58",
-      "description": "Caleb Wilson misses 25-foot three point jumper"
-    },
-    {
-      "player_id": "5095151",
-      "game_id": "401909926",
-      "date": "2026-11-04",
-      "x": 1.0,
-      "y": 26.0,
-      "made": 1,
-      "three": 1,
-      "distance": 24.4,
-      "type": "jumper",
-      "period": 2,
-      "clock": "26.8",
-      "description": "Caleb Wilson makes 26-foot three point jumper (Matas Buzelis assists)"
-    },
-    {
-      "player_id": "5095151",
-      "game_id": "401909926",
-      "date": "2026-11-04",
-      "x": 23.0,
-      "y": 0.0,
-      "made": 0,
-      "three": 1,
-      "distance": 23.1,
-      "type": "jumper",
-      "period": 3,
-      "clock": "11:48",
-      "description": "Caleb Wilson misses 23-foot three point jumper"
-    },
-    {
-      "player_id": "5095151",
-      "game_id": "401909926",
-      "date": "2026-11-04",
-      "x": 24.0,
-      "y": 1.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.0,
-      "type": "shot",
-      "period": 3,
-      "clock": "9:47",
-      "description": "Caleb Wilson misses 24-foot three point step back jumpshot"
-    },
-    {
-      "player_id": "5095151",
-      "game_id": "401909926",
-      "date": "2026-11-04",
-      "x": 3.0,
-      "y": 20.0,
-      "made": 0,
-      "three": 0,
-      "distance": 18.7,
-      "type": "jump shot",
-      "period": 3,
-      "clock": "5:39",
-      "description": "Caleb Wilson misses 20-foot pullup jump shot"
-    },
-    {
-      "player_id": "4848625",
-      "game_id": "401909926",
-      "date": "2026-11-04",
-      "x": 0.0,
-      "y": 1.0,
-      "made": 1,
-      "three": 0,
-      "distance": 0.6,
-      "type": "dunk",
-      "period": 4,
-      "clock": "5:41",
-      "description": "Dailyn Swain makes dunk"
-    },
-    {
-      "player_id": "4848625",
-      "game_id": "401909926",
-      "date": "2026-11-04",
-      "x": 24.0,
-      "y": -2.0,
-      "made": 0,
-      "three": 0,
-      "distance": 24.3,
-      "type": "jump shot",
-      "period": 4,
-      "clock": "3:53",
-      "description": "Dailyn Swain misses 24-foot running jump shot"
-    },
-    {
-      "player_id": "4898010",
-      "game_id": "401909926",
-      "date": "2026-11-04",
-      "x": -23.0,
-      "y": 2.0,
-      "made": 0,
-      "three": 0,
-      "distance": 23.0,
-      "type": "jump shot",
-      "period": 2,
-      "clock": "4:15",
-      "description": "Jaylin Sellers misses 23-foot running jump shot"
-    },
-    {
-      "player_id": "4898010",
-      "game_id": "401909926",
-      "date": "2026-11-04",
-      "x": 16.0,
-      "y": 20.0,
-      "made": 1,
-      "three": 1,
-      "distance": 24.4,
-      "type": "jumper",
-      "period": 2,
-      "clock": "3:38",
-      "description": "Jaylin Sellers makes 25-foot three point jumper (Josh Giddey assists)"
-    },
-    {
-      "player_id": "4898010",
-      "game_id": "401909926",
-      "date": "2026-11-04",
-      "x": -25.0,
-      "y": 4.0,
-      "made": 0,
-      "three": 1,
-      "distance": 25.1,
-      "type": "jumper",
-      "period": 2,
-      "clock": "2:36",
-      "description": "Jaylin Sellers misses 24-foot three point jumper"
-    },
-    {
-      "player_id": "4898010",
-      "game_id": "401909926",
-      "date": "2026-11-04",
-      "x": 15.0,
-      "y": 20.0,
-      "made": 0,
-      "three": 0,
-      "distance": 23.8,
-      "type": "jump shot",
-      "period": 4,
-      "clock": "8:45",
-      "description": "Jaylin Sellers misses running pullup jump shot"
-    },
-    {
-      "player_id": "4898010",
-      "game_id": "401909926",
-      "date": "2026-11-04",
-      "x": -25.0,
-      "y": 0.0,
-      "made": 1,
-      "three": 1,
-      "distance": 25.1,
-      "type": "jumper",
-      "period": 4,
-      "clock": "8:13",
-      "description": "Jaylin Sellers makes 24-foot three point jumper (Leonard Miller assists)"
-    },
-    {
-      "player_id": "4898010",
-      "game_id": "401909926",
-      "date": "2026-11-04",
-      "x": -2.0,
-      "y": 15.0,
-      "made": 0,
-      "three": 0,
-      "distance": 13.6,
-      "type": "jump shot",
-      "period": 4,
-      "clock": "4:55",
-      "description": "Jaylin Sellers misses 15-foot pullup jump shot"
-    },
-    {
-      "player_id": "4898010",
-      "game_id": "401909926",
-      "date": "2026-11-04",
-      "x": -23.0,
-      "y": 1.0,
-      "made": 1,
-      "three": 1,
-      "distance": 23.0,
-      "type": "jumper",
-      "period": 4,
-      "clock": "4:26",
-      "description": "Jaylin Sellers makes 22-foot three point jumper (Leonard Miller assists)"
-    },
-    {
-      "player_id": "4898010",
-      "game_id": "401909926",
-      "date": "2026-11-04",
-      "x": 17.0,
-      "y": 20.0,
-      "made": 1,
-      "three": 1,
-      "distance": 25.1,
-      "type": "jumper",
-      "period": 4,
-      "clock": "46.6",
-      "description": "Jaylin Sellers makes 26-foot three point jumper (Dailyn Swain assists)"
     },
     {
       "player_id": "5105854",
@@ -68225,468 +67108,6 @@
       "description": "Trevon Brazile makes 23-foot three point jumper (Jamal Murray assists)"
     },
     {
-      "player_id": "5149115",
-      "game_id": "401910002",
-      "date": "2026-11-17",
-      "x": 24.0,
-      "y": 3.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.0,
-      "type": "jumper",
-      "period": 2,
-      "clock": "8:30",
-      "description": "Allen Graves misses 23-foot three point jumper"
-    },
-    {
-      "player_id": "5149115",
-      "game_id": "401910002",
-      "date": "2026-11-17",
-      "x": 23.0,
-      "y": 10.0,
-      "made": 1,
-      "three": 1,
-      "distance": 24.5,
-      "type": "jumper",
-      "period": 3,
-      "clock": "3:57",
-      "description": "Allen Graves makes 24-foot three point jumper (Jamal Shead assists)"
-    },
-    {
-      "player_id": "5149115",
-      "game_id": "401910002",
-      "date": "2026-11-17",
-      "x": -23.0,
-      "y": -1.0,
-      "made": 0,
-      "three": 1,
-      "distance": 23.1,
-      "type": "jumper",
-      "period": 3,
-      "clock": "58.8",
-      "description": "Allen Graves misses 23-foot three point jumper"
-    },
-    {
-      "player_id": "5105817",
-      "game_id": "401910005",
-      "date": "2026-11-17",
-      "x": 3.0,
-      "y": 2.0,
-      "made": 0,
-      "three": 0,
-      "distance": 3.0,
-      "type": "dunk",
-      "period": 4,
-      "clock": "8:25",
-      "description": "Brandon Miller blocks Carson Cooper 's 3-foot dunk"
-    },
-    {
-      "player_id": "5060701",
-      "game_id": "401910005",
-      "date": "2026-11-17",
-      "x": 17.0,
-      "y": 20.0,
-      "made": 0,
-      "three": 1,
-      "distance": 25.1,
-      "type": "jumper",
-      "period": 2,
-      "clock": "11:45",
-      "description": "Christian Anderson misses 26-foot three point jumper"
-    },
-    {
-      "player_id": "5060701",
-      "game_id": "401910005",
-      "date": "2026-11-17",
-      "x": 0.0,
-      "y": 0.0,
-      "made": 1,
-      "three": 0,
-      "distance": 1.6,
-      "type": "tip-in",
-      "period": 2,
-      "clock": "7:48",
-      "description": "Christian Anderson makes tip shot"
-    },
-    {
-      "player_id": "5060701",
-      "game_id": "401910005",
-      "date": "2026-11-17",
-      "x": -4.0,
-      "y": 29.0,
-      "made": 0,
-      "three": 1,
-      "distance": 27.7,
-      "type": "jumper",
-      "period": 2,
-      "clock": "53.2",
-      "description": "Christian Anderson misses 28-foot three point jumper"
-    },
-    {
-      "player_id": "5060701",
-      "game_id": "401910005",
-      "date": "2026-11-17",
-      "x": 3.0,
-      "y": 4.0,
-      "made": 0,
-      "three": 0,
-      "distance": 3.9,
-      "type": "layup",
-      "period": 3,
-      "clock": "5:11",
-      "description": "Christian Anderson misses driving layup"
-    },
-    {
-      "player_id": "5060701",
-      "game_id": "401910005",
-      "date": "2026-11-17",
-      "x": 24.0,
-      "y": 4.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.1,
-      "type": "jumper",
-      "period": 3,
-      "clock": "3:19",
-      "description": "Christian Anderson misses 24-foot three point jumper"
-    },
-    {
-      "player_id": "5060701",
-      "game_id": "401910005",
-      "date": "2026-11-17",
-      "x": 21.0,
-      "y": 16.0,
-      "made": 1,
-      "three": 1,
-      "distance": 25.5,
-      "type": "jumper",
-      "period": 3,
-      "clock": "3:08",
-      "description": "Christian Anderson makes 25-foot three point jumper (Sion James assists)"
-    },
-    {
-      "player_id": "5060701",
-      "game_id": "401910005",
-      "date": "2026-11-17",
-      "x": 21.0,
-      "y": 15.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.9,
-      "type": "jumper",
-      "period": 3,
-      "clock": "2:33",
-      "description": "Christian Anderson misses 25-foot three point jumper"
-    },
-    {
-      "player_id": "5075626",
-      "game_id": "401910006",
-      "date": "2026-11-17",
-      "x": -18.0,
-      "y": 20.0,
-      "made": 1,
-      "three": 1,
-      "distance": 25.8,
-      "type": "jumper",
-      "period": 4,
-      "clock": "3:17",
-      "description": "Baba Miller makes 26-foot three point jumper (Gradey Dick assists)"
-    },
-    {
-      "player_id": "5075626",
-      "game_id": "401910006",
-      "date": "2026-11-17",
-      "x": -14.0,
-      "y": 22.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.8,
-      "type": "jumper",
-      "period": 4,
-      "clock": "1:48",
-      "description": "Baba Miller misses 26-foot three point jumper"
-    },
-    {
-      "player_id": "5041955",
-      "game_id": "401910006",
-      "date": "2026-11-17",
-      "x": -5.0,
-      "y": 11.0,
-      "made": 1,
-      "three": 0,
-      "distance": 10.7,
-      "type": "jump shot",
-      "period": 1,
-      "clock": "10:41",
-      "description": "Darryn Peterson makes 11-foot pullup jump shot (Mo Bamba assists)"
-    },
-    {
-      "player_id": "5041955",
-      "game_id": "401910006",
-      "date": "2026-11-17",
-      "x": -4.0,
-      "y": 4.0,
-      "made": 0,
-      "three": 0,
-      "distance": 4.7,
-      "type": "floater",
-      "period": 1,
-      "clock": "9:09",
-      "description": "Darryn Peterson misses driving floating jump shot"
-    },
-    {
-      "player_id": "5041955",
-      "game_id": "401910006",
-      "date": "2026-11-17",
-      "x": -3.0,
-      "y": 8.0,
-      "made": 0,
-      "three": 0,
-      "distance": 7.1,
-      "type": "floater",
-      "period": 1,
-      "clock": "7:00",
-      "description": "Darryn Peterson misses driving floating jump shot"
-    },
-    {
-      "player_id": "5041955",
-      "game_id": "401910006",
-      "date": "2026-11-17",
-      "x": 2.0,
-      "y": 3.0,
-      "made": 0,
-      "three": 0,
-      "distance": 2.5,
-      "type": "layup",
-      "period": 2,
-      "clock": "9:55",
-      "description": "Darryn Peterson misses driving layup"
-    },
-    {
-      "player_id": "5041955",
-      "game_id": "401910006",
-      "date": "2026-11-17",
-      "x": 22.0,
-      "y": 1.0,
-      "made": 0,
-      "three": 1,
-      "distance": 22.0,
-      "type": "jumper",
-      "period": 2,
-      "clock": "8:52",
-      "description": "Darryn Peterson misses 22-foot three point jumper"
-    },
-    {
-      "player_id": "5041955",
-      "game_id": "401910006",
-      "date": "2026-11-17",
-      "x": -18.0,
-      "y": 19.0,
-      "made": 1,
-      "three": 1,
-      "distance": 25.1,
-      "type": "jumper",
-      "period": 2,
-      "clock": "6:53",
-      "description": "Darryn Peterson makes 26-foot three point jumper (Keyonte George assists)"
-    },
-    {
-      "player_id": "5041955",
-      "game_id": "401910006",
-      "date": "2026-11-17",
-      "x": -2.0,
-      "y": 4.0,
-      "made": 0,
-      "three": 0,
-      "distance": 3.1,
-      "type": "layup",
-      "period": 2,
-      "clock": "6:25",
-      "description": "Darryn Peterson misses running layup"
-    },
-    {
-      "player_id": "5041955",
-      "game_id": "401910006",
-      "date": "2026-11-17",
-      "x": 2.0,
-      "y": 27.0,
-      "made": 0,
-      "three": 1,
-      "distance": 25.5,
-      "type": "jump shot",
-      "period": 2,
-      "clock": "29.7",
-      "description": "Darryn Peterson misses 26-foot three point pullup jump shot"
-    },
-    {
-      "player_id": "5041955",
-      "game_id": "401910006",
-      "date": "2026-11-17",
-      "x": -23.0,
-      "y": 8.0,
-      "made": 1,
-      "three": 1,
-      "distance": 23.9,
-      "type": "jumper",
-      "period": 3,
-      "clock": "9:37",
-      "description": "Darryn Peterson makes 24-foot three point jumper (Keyonte George assists)"
-    },
-    {
-      "player_id": "5041955",
-      "game_id": "401910006",
-      "date": "2026-11-17",
-      "x": 7.0,
-      "y": 4.0,
-      "made": 0,
-      "three": 0,
-      "distance": 7.4,
-      "type": "shot",
-      "period": 4,
-      "clock": "7:08",
-      "description": "Darryn Peterson misses 7-foot two point shot"
-    },
-    {
-      "player_id": "5254165",
-      "game_id": "401910006",
-      "date": "2026-11-17",
-      "x": 7.0,
-      "y": 19.0,
-      "made": 1,
-      "three": 0,
-      "distance": 18.8,
-      "type": "jump shot",
-      "period": 1,
-      "clock": "3:15",
-      "description": "Keaton Wagler makes 20-foot pullup jump shot"
-    },
-    {
-      "player_id": "5254165",
-      "game_id": "401910006",
-      "date": "2026-11-17",
-      "x": -4.0,
-      "y": 25.0,
-      "made": 0,
-      "three": 1,
-      "distance": 23.8,
-      "type": "jumper",
-      "period": 1,
-      "clock": "2:06",
-      "description": "Keaton Wagler misses 25-foot three point jumper"
-    },
-    {
-      "player_id": "5254165",
-      "game_id": "401910006",
-      "date": "2026-11-17",
-      "x": 9.0,
-      "y": 72.0,
-      "made": 0,
-      "three": 0,
-      "distance": 71.0,
-      "type": "jump shot",
-      "period": 1,
-      "clock": "0.1",
-      "description": "Keaton Wagler misses heave jump shot"
-    },
-    {
-      "player_id": "5254165",
-      "game_id": "401910006",
-      "date": "2026-11-17",
-      "x": 1.0,
-      "y": 5.0,
-      "made": 1,
-      "three": 0,
-      "distance": 3.6,
-      "type": "shot",
-      "period": 2,
-      "clock": "7:52",
-      "description": "Keaton Wagler makes 5-foot two point shot"
-    },
-    {
-      "player_id": "5254165",
-      "game_id": "401910006",
-      "date": "2026-11-17",
-      "x": -6.0,
-      "y": 27.0,
-      "made": 1,
-      "three": 1,
-      "distance": 26.1,
-      "type": "jumper",
-      "period": 2,
-      "clock": "7:11",
-      "description": "Keaton Wagler makes 27-foot three point jumper (Kobe Sanders assists)"
-    },
-    {
-      "player_id": "5254165",
-      "game_id": "401910006",
-      "date": "2026-11-17",
-      "x": 8.0,
-      "y": 8.0,
-      "made": 0,
-      "three": 0,
-      "distance": 10.3,
-      "type": "jump shot",
-      "period": 3,
-      "clock": "2:58",
-      "description": "Keaton Wagler misses 11-foot pullup jump shot"
-    },
-    {
-      "player_id": "5254165",
-      "game_id": "401910006",
-      "date": "2026-11-17",
-      "x": 9.0,
-      "y": 15.0,
-      "made": 0,
-      "three": 0,
-      "distance": 16.2,
-      "type": "jump shot",
-      "period": 3,
-      "clock": "57.9",
-      "description": "Keaton Wagler misses 17-foot pullup jump shot"
-    },
-    {
-      "player_id": "5254165",
-      "game_id": "401910006",
-      "date": "2026-11-17",
-      "x": 1.0,
-      "y": 2.0,
-      "made": 1,
-      "three": 0,
-      "distance": 1.1,
-      "type": "layup",
-      "period": 4,
-      "clock": "11:47",
-      "description": "Keaton Wagler makes layup"
-    },
-    {
-      "player_id": "5254165",
-      "game_id": "401910006",
-      "date": "2026-11-17",
-      "x": -2.0,
-      "y": 1.0,
-      "made": 1,
-      "three": 0,
-      "distance": 2.1,
-      "type": "layup",
-      "period": 4,
-      "clock": "10:38",
-      "description": "Keaton Wagler makes driving layup"
-    },
-    {
-      "player_id": "5254165",
-      "game_id": "401910006",
-      "date": "2026-11-17",
-      "x": -19.0,
-      "y": 22.0,
-      "made": 0,
-      "three": 1,
-      "distance": 27.9,
-      "type": "jumper",
-      "period": 4,
-      "clock": "8:08",
-      "description": "Keaton Wagler misses 28-foot three point jumper"
-    },
-    {
       "player_id": "5041935",
       "game_id": "401910007",
       "date": "2026-11-18",
@@ -76975,1714 +75396,6 @@
       "description": "Kelly Oubre Jr. blocks Josh Dix's layup"
     },
     {
-      "player_id": "5149115",
-      "game_id": "401910039",
-      "date": "2026-11-23",
-      "x": -24.0,
-      "y": -2.0,
-      "made": 1,
-      "three": 1,
-      "distance": 24.3,
-      "type": "jumper",
-      "period": 1,
-      "clock": "10:57",
-      "description": "Allen Graves makes 24-foot three point jumper (Immanuel Quickley assists)"
-    },
-    {
-      "player_id": "5149115",
-      "game_id": "401910039",
-      "date": "2026-11-23",
-      "x": 6.0,
-      "y": 24.0,
-      "made": 0,
-      "three": 1,
-      "distance": 23.2,
-      "type": "jumper",
-      "period": 2,
-      "clock": "9:06",
-      "description": "Allen Graves misses 24-foot three point jumper"
-    },
-    {
-      "player_id": "5149115",
-      "game_id": "401910039",
-      "date": "2026-11-23",
-      "x": -24.0,
-      "y": -3.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.4,
-      "type": "jumper",
-      "period": 2,
-      "clock": "7:28",
-      "description": "Allen Graves misses 24-foot three point jumper"
-    },
-    {
-      "player_id": "5149115",
-      "game_id": "401910039",
-      "date": "2026-11-23",
-      "x": 23.0,
-      "y": 1.0,
-      "made": 0,
-      "three": 1,
-      "distance": 23.0,
-      "type": "jumper",
-      "period": 4,
-      "clock": "10:49",
-      "description": "Allen Graves misses 23-foot three point jumper"
-    },
-    {
-      "player_id": "5149115",
-      "game_id": "401910039",
-      "date": "2026-11-23",
-      "x": -20.0,
-      "y": 16.0,
-      "made": 1,
-      "three": 1,
-      "distance": 24.7,
-      "type": "jumper",
-      "period": 4,
-      "clock": "10:31",
-      "description": "Allen Graves makes 25-foot three point jumper (Jakob Poeltl assists)"
-    },
-    {
-      "player_id": "5082206",
-      "game_id": "401910039",
-      "date": "2026-11-23",
-      "x": 16.0,
-      "y": 3.0,
-      "made": 1,
-      "three": 0,
-      "distance": 16.1,
-      "type": "jump shot",
-      "period": 1,
-      "clock": "4:04",
-      "description": "Brayden Burries makes 16-foot pullup jump shot (Myles Turner assists)"
-    },
-    {
-      "player_id": "5082206",
-      "game_id": "401910039",
-      "date": "2026-11-23",
-      "x": -17.0,
-      "y": 19.0,
-      "made": 1,
-      "three": 1,
-      "distance": 24.3,
-      "type": "shot",
-      "period": 1,
-      "clock": "49.7",
-      "description": "Brayden Burries makes 25-foot three pointer"
-    },
-    {
-      "player_id": "5082206",
-      "game_id": "401910039",
-      "date": "2026-11-23",
-      "x": -18.0,
-      "y": 18.0,
-      "made": 0,
-      "three": 0,
-      "distance": 24.4,
-      "type": "jump shot",
-      "period": 2,
-      "clock": "7:20",
-      "description": "Brayden Burries misses 25-foot running jump shot"
-    },
-    {
-      "player_id": "5082206",
-      "game_id": "401910039",
-      "date": "2026-11-23",
-      "x": 5.0,
-      "y": 7.0,
-      "made": 0,
-      "three": 0,
-      "distance": 7.4,
-      "type": "shot",
-      "period": 3,
-      "clock": "5:55",
-      "description": "Brayden Burries misses two point shot"
-    },
-    {
-      "player_id": "5082206",
-      "game_id": "401910039",
-      "date": "2026-11-23",
-      "x": 0.0,
-      "y": -2.0,
-      "made": 1,
-      "three": 0,
-      "distance": 3.6,
-      "type": "shot",
-      "period": 3,
-      "clock": "2:17",
-      "description": "Brayden Burries makes two point shot"
-    },
-    {
-      "player_id": "5082206",
-      "game_id": "401910039",
-      "date": "2026-11-23",
-      "x": 1.0,
-      "y": -1.0,
-      "made": 1,
-      "three": 0,
-      "distance": 2.8,
-      "type": "shot",
-      "period": 4,
-      "clock": "2:46",
-      "description": "Brayden Burries makes 1-foot two point shot"
-    },
-    {
-      "player_id": "5082206",
-      "game_id": "401910039",
-      "date": "2026-11-23",
-      "x": -1.0,
-      "y": 0.0,
-      "made": 0,
-      "three": 0,
-      "distance": 1.9,
-      "type": "shot",
-      "period": 4,
-      "clock": "30.4",
-      "description": "Brayden Burries misses two point shot"
-    },
-    {
-      "player_id": "5164559",
-      "game_id": "401910039",
-      "date": "2026-11-23",
-      "x": 3.0,
-      "y": 6.0,
-      "made": 0,
-      "three": 0,
-      "distance": 5.3,
-      "type": "floater",
-      "period": 2,
-      "clock": "10:10",
-      "description": "Nate Ament misses driving floating jump shot"
-    },
-    {
-      "player_id": "5164559",
-      "game_id": "401910039",
-      "date": "2026-11-23",
-      "x": 3.0,
-      "y": 9.0,
-      "made": 0,
-      "three": 0,
-      "distance": 8.0,
-      "type": "shot",
-      "period": 3,
-      "clock": "7:46",
-      "description": "Jakob Poeltl blocks Nate Ament 's 10-foot two point shot"
-    },
-    {
-      "player_id": "5164559",
-      "game_id": "401910039",
-      "date": "2026-11-23",
-      "x": 0.0,
-      "y": -2.0,
-      "made": 1,
-      "three": 0,
-      "distance": 3.6,
-      "type": "layup",
-      "period": 3,
-      "clock": "2:39",
-      "description": "Nate Ament makes 2-foot layup (Kyle Kuzma assists)"
-    },
-    {
-      "player_id": "5164559",
-      "game_id": "401910039",
-      "date": "2026-11-23",
-      "x": -2.0,
-      "y": 0.0,
-      "made": 1,
-      "three": 0,
-      "distance": 2.5,
-      "type": "layup",
-      "period": 3,
-      "clock": "1:48",
-      "description": "Nate Ament makes driving layup"
-    },
-    {
-      "player_id": "5164559",
-      "game_id": "401910039",
-      "date": "2026-11-23",
-      "x": 5.0,
-      "y": 3.0,
-      "made": 0,
-      "three": 0,
-      "distance": 5.2,
-      "type": "shot",
-      "period": 4,
-      "clock": "2:08",
-      "description": "Nate Ament misses two point shot"
-    },
-    {
-      "player_id": "5061585",
-      "game_id": "401910040",
-      "date": "2026-11-23",
-      "x": 13.0,
-      "y": 23.0,
-      "made": 0,
-      "three": 1,
-      "distance": 25.1,
-      "type": "jumper",
-      "period": 4,
-      "clock": "1:31",
-      "description": "Isaiah Evans misses 26-foot three point jumper"
-    },
-    {
-      "player_id": "5061585",
-      "game_id": "401910040",
-      "date": "2026-11-23",
-      "x": -2.0,
-      "y": 1.0,
-      "made": 1,
-      "three": 0,
-      "distance": 2.1,
-      "type": "layup",
-      "period": 4,
-      "clock": "34.2",
-      "description": "Isaiah Evans makes driving layup (Zyon Pullin assists)"
-    },
-    {
-      "player_id": "5101761",
-      "game_id": "401910040",
-      "date": "2026-11-23",
-      "x": -1.0,
-      "y": 2.0,
-      "made": 1,
-      "three": 0,
-      "distance": 1.1,
-      "type": "shot",
-      "period": 1,
-      "clock": "11:16",
-      "description": "Mikel Brown Jr. makes 2-foot two point shot (Day'Ron Sharpe assists)"
-    },
-    {
-      "player_id": "5101761",
-      "game_id": "401910040",
-      "date": "2026-11-23",
-      "x": 12.0,
-      "y": 24.0,
-      "made": 1,
-      "three": 1,
-      "distance": 25.4,
-      "type": "jumper",
-      "period": 1,
-      "clock": "10:42",
-      "description": "Mikel Brown Jr. makes 26-foot three point jumper (Day'Ron Sharpe assists)"
-    },
-    {
-      "player_id": "5101761",
-      "game_id": "401910040",
-      "date": "2026-11-23",
-      "x": -3.0,
-      "y": 18.0,
-      "made": 0,
-      "three": 0,
-      "distance": 16.7,
-      "type": "floater",
-      "period": 1,
-      "clock": "6:00",
-      "description": "Mikel Brown Jr. misses driving floating jump shot"
-    },
-    {
-      "player_id": "5101761",
-      "game_id": "401910040",
-      "date": "2026-11-23",
-      "x": -14.0,
-      "y": 16.0,
-      "made": 0,
-      "three": 0,
-      "distance": 20.1,
-      "type": "shot",
-      "period": 1,
-      "clock": "5:27",
-      "description": "Mikel Brown Jr. misses 21-foot step back jumpshot"
-    },
-    {
-      "player_id": "5101761",
-      "game_id": "401910040",
-      "date": "2026-11-23",
-      "x": 12.0,
-      "y": 22.0,
-      "made": 1,
-      "three": 1,
-      "distance": 23.7,
-      "type": "jumper",
-      "period": 1,
-      "clock": "3:37",
-      "description": "Mikel Brown Jr. makes 25-foot three point jumper (Day'Ron Sharpe assists)"
-    },
-    {
-      "player_id": "5101761",
-      "game_id": "401910040",
-      "date": "2026-11-23",
-      "x": -9.0,
-      "y": 5.0,
-      "made": 1,
-      "three": 0,
-      "distance": 9.6,
-      "type": "shot",
-      "period": 2,
-      "clock": "5:57",
-      "description": "Mikel Brown Jr. makes 9-foot two point shot"
-    },
-    {
-      "player_id": "5101761",
-      "game_id": "401910040",
-      "date": "2026-11-23",
-      "x": -2.0,
-      "y": 25.0,
-      "made": 1,
-      "three": 1,
-      "distance": 23.5,
-      "type": "jumper",
-      "period": 2,
-      "clock": "5:14",
-      "description": "Mikel Brown Jr. makes 25-foot three point jumper (Day'Ron Sharpe assists)"
-    },
-    {
-      "player_id": "5101761",
-      "game_id": "401910040",
-      "date": "2026-11-23",
-      "x": -16.0,
-      "y": 22.0,
-      "made": 1,
-      "three": 1,
-      "distance": 25.9,
-      "type": "shot",
-      "period": 2,
-      "clock": "2:29",
-      "description": "Mikel Brown Jr. makes 27-foot three pointer"
-    },
-    {
-      "player_id": "5101761",
-      "game_id": "401910040",
-      "date": "2026-11-23",
-      "x": 14.0,
-      "y": 22.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.8,
-      "type": "jump shot",
-      "period": 2,
-      "clock": "32.1",
-      "description": "Mikel Brown Jr. misses 26-foot three point pullup jump shot"
-    },
-    {
-      "player_id": "5101761",
-      "game_id": "401910040",
-      "date": "2026-11-23",
-      "x": 0.0,
-      "y": 2.0,
-      "made": 0,
-      "three": 0,
-      "distance": 0.4,
-      "type": "layup",
-      "period": 3,
-      "clock": "4:33",
-      "description": "Mikel Brown Jr. misses driving layup"
-    },
-    {
-      "player_id": "5101761",
-      "game_id": "401910040",
-      "date": "2026-11-23",
-      "x": 0.0,
-      "y": 2.0,
-      "made": 0,
-      "three": 0,
-      "distance": 0.4,
-      "type": "layup",
-      "period": 4,
-      "clock": "10:30",
-      "description": "Mikel Brown Jr. misses driving layup"
-    },
-    {
-      "player_id": "5101761",
-      "game_id": "401910040",
-      "date": "2026-11-23",
-      "x": 19.0,
-      "y": 19.0,
-      "made": 0,
-      "three": 1,
-      "distance": 25.8,
-      "type": "jump shot",
-      "period": 4,
-      "clock": "7:48",
-      "description": "Mikel Brown Jr. misses 26-foot three point pullup jump shot"
-    },
-    {
-      "player_id": "4898010",
-      "game_id": "401910041",
-      "date": "2026-11-23",
-      "x": 8.0,
-      "y": 16.0,
-      "made": 1,
-      "three": 0,
-      "distance": 16.5,
-      "type": "jump shot",
-      "period": 1,
-      "clock": "1:07",
-      "description": "Jaylin Sellers makes 17-foot pullup jump shot (Tre Jones assists)"
-    },
-    {
-      "player_id": "4898010",
-      "game_id": "401910041",
-      "date": "2026-11-23",
-      "x": 1.0,
-      "y": 1.0,
-      "made": 1,
-      "three": 0,
-      "distance": 1.1,
-      "type": "layup",
-      "period": 2,
-      "clock": "11:15",
-      "description": "Jaylin Sellers makes 1-foot layup (Josh Giddey assists)"
-    },
-    {
-      "player_id": "4898010",
-      "game_id": "401910041",
-      "date": "2026-11-23",
-      "x": -1.0,
-      "y": 0.0,
-      "made": 1,
-      "three": 0,
-      "distance": 1.9,
-      "type": "layup",
-      "period": 2,
-      "clock": "7:18",
-      "description": "Jaylin Sellers makes driving layup (Patrick Williams assists)"
-    },
-    {
-      "player_id": "4898010",
-      "game_id": "401910041",
-      "date": "2026-11-23",
-      "x": -3.0,
-      "y": 27.0,
-      "made": 1,
-      "three": 1,
-      "distance": 25.6,
-      "type": "jumper",
-      "period": 2,
-      "clock": "6:49",
-      "description": "Jaylin Sellers makes 26-foot three point jumper (Tre Jones assists)"
-    },
-    {
-      "player_id": "4898010",
-      "game_id": "401910041",
-      "date": "2026-11-23",
-      "x": 17.0,
-      "y": 20.0,
-      "made": 0,
-      "three": 1,
-      "distance": 25.1,
-      "type": "jumper",
-      "period": 2,
-      "clock": "6:09",
-      "description": "Sam Merrill blocks Jaylin Sellers 's 26-foot three point jumper"
-    },
-    {
-      "player_id": "4898010",
-      "game_id": "401910041",
-      "date": "2026-11-23",
-      "x": -8.0,
-      "y": 80.0,
-      "made": 0,
-      "three": 0,
-      "distance": 78.8,
-      "type": "jump shot",
-      "period": 3,
-      "clock": "0.3",
-      "description": "Jaylin Sellers misses heave jump shot"
-    },
-    {
-      "player_id": "4898010",
-      "game_id": "401910041",
-      "date": "2026-11-23",
-      "x": -1.0,
-      "y": 9.0,
-      "made": 0,
-      "three": 0,
-      "distance": 7.5,
-      "type": "floater",
-      "period": 4,
-      "clock": "35.2",
-      "description": "Peyton Watson blocks Jaylin Sellers 's 9-foot driving floating jump shot"
-    },
-    {
-      "player_id": "5041951",
-      "game_id": "401910041",
-      "date": "2026-11-23",
-      "x": -7.0,
-      "y": 25.0,
-      "made": 1,
-      "three": 1,
-      "distance": 24.4,
-      "type": "shot",
-      "period": 1,
-      "clock": "1:17",
-      "description": "Meleek Thomas makes 25-foot three pointer"
-    },
-    {
-      "player_id": "5041951",
-      "game_id": "401910041",
-      "date": "2026-11-23",
-      "x": 11.0,
-      "y": 25.0,
-      "made": 0,
-      "three": 1,
-      "distance": 25.9,
-      "type": "jumper",
-      "period": 1,
-      "clock": "35.0",
-      "description": "Meleek Thomas misses 26-foot three point jumper"
-    },
-    {
-      "player_id": "5041951",
-      "game_id": "401910041",
-      "date": "2026-11-23",
-      "x": -2.0,
-      "y": 1.0,
-      "made": 1,
-      "three": 0,
-      "distance": 2.1,
-      "type": "layup",
-      "period": 2,
-      "clock": "21.9",
-      "description": "Meleek Thomas makes driving layup"
-    },
-    {
-      "player_id": "5041951",
-      "game_id": "401910041",
-      "date": "2026-11-23",
-      "x": 0.0,
-      "y": 7.0,
-      "made": 1,
-      "three": 0,
-      "distance": 5.4,
-      "type": "floater",
-      "period": 3,
-      "clock": "4:40",
-      "description": "Meleek Thomas makes 6-foot driving floating jump shot"
-    },
-    {
-      "player_id": "5041951",
-      "game_id": "401910041",
-      "date": "2026-11-23",
-      "x": 4.0,
-      "y": 25.0,
-      "made": 0,
-      "three": 1,
-      "distance": 23.8,
-      "type": "jumper",
-      "period": 3,
-      "clock": "3:09",
-      "description": "Meleek Thomas misses 25-foot three point jumper"
-    },
-    {
-      "player_id": "5041951",
-      "game_id": "401910041",
-      "date": "2026-11-23",
-      "x": 2.0,
-      "y": 0.0,
-      "made": 1,
-      "three": 0,
-      "distance": 2.5,
-      "type": "shot",
-      "period": 3,
-      "clock": "3:03",
-      "description": "Meleek Thomas makes 1-foot two point shot (Norchad Omier assists)"
-    },
-    {
-      "player_id": "5041951",
-      "game_id": "401910041",
-      "date": "2026-11-23",
-      "x": -16.0,
-      "y": 0.0,
-      "made": 1,
-      "three": 0,
-      "distance": 16.1,
-      "type": "jump shot",
-      "period": 3,
-      "clock": "1:19",
-      "description": "Meleek Thomas makes 15-foot pullup jump shot"
-    },
-    {
-      "player_id": "5041951",
-      "game_id": "401910041",
-      "date": "2026-11-23",
-      "x": -24.0,
-      "y": -3.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.4,
-      "type": "jumper",
-      "period": 3,
-      "clock": "1:01",
-      "description": "Meleek Thomas misses 24-foot three point jumper"
-    },
-    {
-      "player_id": "5041951",
-      "game_id": "401910041",
-      "date": "2026-11-23",
-      "x": 1.0,
-      "y": 2.0,
-      "made": 1,
-      "three": 0,
-      "distance": 1.1,
-      "type": "shot",
-      "period": 3,
-      "clock": "31.4",
-      "description": "Meleek Thomas makes two point shot (Tyrese Proctor assists)"
-    },
-    {
-      "player_id": "5041951",
-      "game_id": "401910041",
-      "date": "2026-11-23",
-      "x": 24.0,
-      "y": -2.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.3,
-      "type": "jumper",
-      "period": 4,
-      "clock": "7:18",
-      "description": "Meleek Thomas misses 23-foot three point jumper"
-    },
-    {
-      "player_id": "4702134",
-      "game_id": "401910041",
-      "date": "2026-11-23",
-      "x": 1.0,
-      "y": 1.0,
-      "made": 1,
-      "three": 0,
-      "distance": 1.1,
-      "type": "dunk",
-      "period": 3,
-      "clock": "3:55",
-      "description": "Norchad Omier makes 1-foot running dunk (James Harden assists)"
-    },
-    {
-      "player_id": "5254165",
-      "game_id": "401910043",
-      "date": "2026-11-23",
-      "x": 17.0,
-      "y": 19.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.3,
-      "type": "jump shot",
-      "period": 1,
-      "clock": "38.1",
-      "description": "Keaton Wagler misses 25-foot three point pullup jump shot"
-    },
-    {
-      "player_id": "5254165",
-      "game_id": "401910043",
-      "date": "2026-11-23",
-      "x": 6.0,
-      "y": 6.0,
-      "made": 0,
-      "three": 0,
-      "distance": 7.5,
-      "type": "shot",
-      "period": 2,
-      "clock": "11:09",
-      "description": "Keaton Wagler misses two point shot"
-    },
-    {
-      "player_id": "5254165",
-      "game_id": "401910043",
-      "date": "2026-11-23",
-      "x": 14.0,
-      "y": 6.0,
-      "made": 0,
-      "three": 0,
-      "distance": 14.7,
-      "type": "jump shot",
-      "period": 2,
-      "clock": "9:48",
-      "description": "Keaton Wagler misses 14-foot pullup jump shot"
-    },
-    {
-      "player_id": "5254165",
-      "game_id": "401910043",
-      "date": "2026-11-23",
-      "x": 3.0,
-      "y": 4.0,
-      "made": 1,
-      "three": 0,
-      "distance": 3.9,
-      "type": "shot",
-      "period": 2,
-      "clock": "7:06",
-      "description": "Keaton Wagler makes 4-foot two point shot"
-    },
-    {
-      "player_id": "5254165",
-      "game_id": "401910043",
-      "date": "2026-11-23",
-      "x": 3.0,
-      "y": 3.0,
-      "made": 0,
-      "three": 0,
-      "distance": 3.3,
-      "type": "shot",
-      "period": 3,
-      "clock": "1:39",
-      "description": "Alperen Sengun blocks Keaton Wagler 's 4-foot two point shot"
-    },
-    {
-      "player_id": "5113969",
-      "game_id": "401910044",
-      "date": "2026-11-23",
-      "x": 15.0,
-      "y": 22.0,
-      "made": 1,
-      "three": 1,
-      "distance": 25.3,
-      "type": "jumper",
-      "period": 1,
-      "clock": "2:11",
-      "description": "Cameron Carr makes 26-foot three point jumper (Luka Doncic assists)"
-    },
-    {
-      "player_id": "5113969",
-      "game_id": "401910044",
-      "date": "2026-11-23",
-      "x": -1.0,
-      "y": 2.0,
-      "made": 1,
-      "three": 0,
-      "distance": 1.1,
-      "type": "layup",
-      "period": 3,
-      "clock": "1:17",
-      "description": "Cameron Carr makes driving layup"
-    },
-    {
-      "player_id": "5113969",
-      "game_id": "401910044",
-      "date": "2026-11-23",
-      "x": 0.0,
-      "y": 0.0,
-      "made": 1,
-      "three": 0,
-      "distance": 1.6,
-      "type": "layup",
-      "period": 3,
-      "clock": "0.6",
-      "description": "Cameron Carr makes layup (Sandro Mamukelashvili assists)"
-    },
-    {
-      "player_id": "5113969",
-      "game_id": "401910044",
-      "date": "2026-11-23",
-      "x": 6.0,
-      "y": 0.0,
-      "made": 0,
-      "three": 0,
-      "distance": 6.2,
-      "type": "jump shot",
-      "period": 4,
-      "clock": "1:08",
-      "description": "Cameron Carr misses running pullup jump shot"
-    },
-    {
-      "player_id": "5113969",
-      "game_id": "401910044",
-      "date": "2026-11-23",
-      "x": 23.0,
-      "y": 7.0,
-      "made": 0,
-      "three": 1,
-      "distance": 23.6,
-      "type": "jumper",
-      "period": 4,
-      "clock": "35.3",
-      "description": "Cameron Carr misses 24-foot three point jumper"
-    },
-    {
-      "player_id": "5113969",
-      "game_id": "401910044",
-      "date": "2026-11-23",
-      "x": -23.0,
-      "y": 11.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.9,
-      "type": "shot",
-      "period": 4,
-      "clock": "29.0",
-      "description": "Cameron Carr misses 24-foot three point step back jumpshot"
-    },
-    {
-      "player_id": "5041955",
-      "game_id": "401910044",
-      "date": "2026-11-23",
-      "x": -2.0,
-      "y": 10.0,
-      "made": 1,
-      "three": 0,
-      "distance": 8.7,
-      "type": "floater",
-      "period": 1,
-      "clock": "11:25",
-      "description": "Darryn Peterson makes 9-foot driving floating jump shot"
-    },
-    {
-      "player_id": "5041955",
-      "game_id": "401910044",
-      "date": "2026-11-23",
-      "x": -2.0,
-      "y": 7.0,
-      "made": 0,
-      "three": 0,
-      "distance": 5.8,
-      "type": "shot",
-      "period": 1,
-      "clock": "7:42",
-      "description": "Darryn Peterson misses 6-foot two point shot"
-    },
-    {
-      "player_id": "5041955",
-      "game_id": "401910044",
-      "date": "2026-11-23",
-      "x": 0.0,
-      "y": 0.0,
-      "made": 1,
-      "three": 0,
-      "distance": 1.6,
-      "type": "tip-in",
-      "period": 1,
-      "clock": "5:23",
-      "description": "Darryn Peterson makes tip shot"
-    },
-    {
-      "player_id": "5041955",
-      "game_id": "401910044",
-      "date": "2026-11-23",
-      "x": 3.0,
-      "y": 4.0,
-      "made": 0,
-      "three": 0,
-      "distance": 3.9,
-      "type": "jump shot",
-      "period": 1,
-      "clock": "4:59",
-      "description": "Darryn Peterson misses running pullup jump shot"
-    },
-    {
-      "player_id": "5041955",
-      "game_id": "401910044",
-      "date": "2026-11-23",
-      "x": -16.0,
-      "y": 18.0,
-      "made": 0,
-      "three": 1,
-      "distance": 22.9,
-      "type": "jump shot",
-      "period": 2,
-      "clock": "6:01",
-      "description": "Darryn Peterson misses 24-foot three point pullup jump shot"
-    },
-    {
-      "player_id": "5041955",
-      "game_id": "401910044",
-      "date": "2026-11-23",
-      "x": 0.0,
-      "y": 0.0,
-      "made": 1,
-      "three": 0,
-      "distance": 1.6,
-      "type": "tip-in",
-      "period": 2,
-      "clock": "4:58",
-      "description": "Darryn Peterson makes tip shot"
-    },
-    {
-      "player_id": "5041955",
-      "game_id": "401910044",
-      "date": "2026-11-23",
-      "x": 3.0,
-      "y": 7.0,
-      "made": 1,
-      "three": 0,
-      "distance": 6.2,
-      "type": "floater",
-      "period": 2,
-      "clock": "1:54",
-      "description": "Darryn Peterson makes 6-foot driving floating jump shot"
-    },
-    {
-      "player_id": "5041955",
-      "game_id": "401910044",
-      "date": "2026-11-23",
-      "x": 1.0,
-      "y": 0.0,
-      "made": 1,
-      "three": 0,
-      "distance": 1.9,
-      "type": "dunk",
-      "period": 2,
-      "clock": "38.5",
-      "description": "Darryn Peterson makes dunk (Kyle Filipowski assists)"
-    },
-    {
-      "player_id": "5041955",
-      "game_id": "401910044",
-      "date": "2026-11-23",
-      "x": -6.0,
-      "y": 11.0,
-      "made": 0,
-      "three": 0,
-      "distance": 11.2,
-      "type": "jump shot",
-      "period": 2,
-      "clock": "13.2",
-      "description": "Darryn Peterson misses 12-foot pullup jump shot"
-    },
-    {
-      "player_id": "5041955",
-      "game_id": "401910044",
-      "date": "2026-11-23",
-      "x": -19.0,
-      "y": 21.0,
-      "made": 0,
-      "three": 1,
-      "distance": 27.2,
-      "type": "jump shot",
-      "period": 3,
-      "clock": "11:36",
-      "description": "Darryn Peterson misses 28-foot three point pullup jump shot"
-    },
-    {
-      "player_id": "5041955",
-      "game_id": "401910044",
-      "date": "2026-11-23",
-      "x": 0.0,
-      "y": 1.0,
-      "made": 1,
-      "three": 0,
-      "distance": 0.6,
-      "type": "layup",
-      "period": 3,
-      "clock": "7:21",
-      "description": "Darryn Peterson makes driving layup"
-    },
-    {
-      "player_id": "5041955",
-      "game_id": "401910044",
-      "date": "2026-11-23",
-      "x": 24.0,
-      "y": 2.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.0,
-      "type": "jumper",
-      "period": 3,
-      "clock": "5:57",
-      "description": "Darryn Peterson misses 24-foot three point jumper"
-    },
-    {
-      "player_id": "5041955",
-      "game_id": "401910044",
-      "date": "2026-11-23",
-      "x": -15.0,
-      "y": 22.0,
-      "made": 0,
-      "three": 1,
-      "distance": 25.3,
-      "type": "jumper",
-      "period": 4,
-      "clock": "4:09",
-      "description": "Darryn Peterson misses 26-foot three point jumper"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401910045",
-      "date": "2026-11-23",
-      "x": 12.0,
-      "y": 15.0,
-      "made": 0,
-      "three": 0,
-      "distance": 18.0,
-      "type": "shot",
-      "period": 2,
-      "clock": "11:08",
-      "description": "Darius Acuff Jr. misses 18-foot step back jumpshot"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401910045",
-      "date": "2026-11-23",
-      "x": 8.0,
-      "y": 12.0,
-      "made": 1,
-      "three": 0,
-      "distance": 13.1,
-      "type": "floater",
-      "period": 2,
-      "clock": "9:46",
-      "description": "Darius Acuff Jr. makes 13-foot driving floating jump shot"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401910045",
-      "date": "2026-11-23",
-      "x": 7.0,
-      "y": 3.0,
-      "made": 1,
-      "three": 0,
-      "distance": 7.1,
-      "type": "layup",
-      "period": 2,
-      "clock": "9:04",
-      "description": "Darius Acuff Jr. makes driving layup (Domantas Sabonis assists)"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401910045",
-      "date": "2026-11-23",
-      "x": 17.0,
-      "y": 25.0,
-      "made": 0,
-      "three": 1,
-      "distance": 28.9,
-      "type": "jumper",
-      "period": 2,
-      "clock": "4:57",
-      "description": "Darius Acuff Jr. misses 29-foot three point jumper"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401910045",
-      "date": "2026-11-23",
-      "x": -7.0,
-      "y": 11.0,
-      "made": 0,
-      "three": 0,
-      "distance": 11.7,
-      "type": "jump shot",
-      "period": 2,
-      "clock": "2:40",
-      "description": "Darius Acuff Jr. misses 13-foot pullup jump shot"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401910045",
-      "date": "2026-11-23",
-      "x": 5.0,
-      "y": 4.0,
-      "made": 1,
-      "three": 0,
-      "distance": 5.6,
-      "type": "layup",
-      "period": 2,
-      "clock": "1:15",
-      "description": "Darius Acuff Jr. makes driving layup"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401910045",
-      "date": "2026-11-23",
-      "x": -12.0,
-      "y": 12.0,
-      "made": 0,
-      "three": 0,
-      "distance": 15.9,
-      "type": "jump shot",
-      "period": 3,
-      "clock": "11:05",
-      "description": "Darius Acuff Jr. misses 16-foot pullup jump shot"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401910045",
-      "date": "2026-11-23",
-      "x": -10.0,
-      "y": 6.0,
-      "made": 0,
-      "three": 0,
-      "distance": 10.9,
-      "type": "floater",
-      "period": 3,
-      "clock": "8:35",
-      "description": "Darius Acuff Jr. misses driving floating jump shot"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401910045",
-      "date": "2026-11-23",
-      "x": -24.0,
-      "y": -1.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.1,
-      "type": "jumper",
-      "period": 3,
-      "clock": "8:14",
-      "description": "Darius Acuff Jr. misses 24-foot three point jumper"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401910045",
-      "date": "2026-11-23",
-      "x": 9.0,
-      "y": -5.0,
-      "made": 0,
-      "three": 0,
-      "distance": 11.2,
-      "type": "floater",
-      "period": 3,
-      "clock": "7:16",
-      "description": "Darius Acuff Jr. misses driving floating jump shot"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401910045",
-      "date": "2026-11-23",
-      "x": 9.0,
-      "y": 17.0,
-      "made": 1,
-      "three": 0,
-      "distance": 17.9,
-      "type": "jump shot",
-      "period": 4,
-      "clock": "10:30",
-      "description": "Darius Acuff Jr. makes 18-foot pullup jump shot (Domantas Sabonis assists)"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401910045",
-      "date": "2026-11-23",
-      "x": 4.0,
-      "y": 8.0,
-      "made": 1,
-      "three": 0,
-      "distance": 7.6,
-      "type": "shot",
-      "period": 4,
-      "clock": "9:35",
-      "description": "Darius Acuff Jr. makes 8-foot two point shot"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401910045",
-      "date": "2026-11-23",
-      "x": 13.0,
-      "y": 23.0,
-      "made": 0,
-      "three": 1,
-      "distance": 25.1,
-      "type": "jump shot",
-      "period": 4,
-      "clock": "5:37",
-      "description": "Darius Acuff Jr. misses 26-foot three point pullup jump shot"
-    },
-    {
-      "player_id": "5142620",
-      "game_id": "401910045",
-      "date": "2026-11-23",
-      "x": -13.0,
-      "y": 24.0,
-      "made": 0,
-      "three": 1,
-      "distance": 25.9,
-      "type": "jump shot",
-      "period": 4,
-      "clock": "3:38",
-      "description": "Darius Acuff Jr. misses 27-foot three point pullup jump shot"
-    },
-    {
-      "player_id": "5106058",
-      "game_id": "401910045",
-      "date": "2026-11-23",
-      "x": 23.0,
-      "y": 14.0,
-      "made": 0,
-      "three": 1,
-      "distance": 26.1,
-      "type": "jumper",
-      "period": 1,
-      "clock": "4:04",
-      "description": "Emanuel Sharp misses 26-foot three point jumper"
-    },
-    {
-      "player_id": "5106058",
-      "game_id": "401910045",
-      "date": "2026-11-23",
-      "x": 23.0,
-      "y": 13.0,
-      "made": 0,
-      "three": 1,
-      "distance": 25.7,
-      "type": "jumper",
-      "period": 1,
-      "clock": "3:46",
-      "description": "Emanuel Sharp misses 26-foot three point jumper"
-    },
-    {
-      "player_id": "5106058",
-      "game_id": "401910045",
-      "date": "2026-11-23",
-      "x": 23.0,
-      "y": 1.0,
-      "made": 0,
-      "three": 1,
-      "distance": 23.0,
-      "type": "jumper",
-      "period": 3,
-      "clock": "5:47",
-      "description": "Emanuel Sharp misses 22-foot three point jumper"
-    },
-    {
-      "player_id": "5106058",
-      "game_id": "401910045",
-      "date": "2026-11-23",
-      "x": -22.0,
-      "y": 19.0,
-      "made": 0,
-      "three": 1,
-      "distance": 28.1,
-      "type": "jumper",
-      "period": 3,
-      "clock": "4:51",
-      "description": "Emanuel Sharp misses 28-foot three point jumper"
-    },
-    {
-      "player_id": "5107968",
-      "game_id": "401910045",
-      "date": "2026-11-23",
-      "x": -15.0,
-      "y": 22.0,
-      "made": 1,
-      "three": 1,
-      "distance": 25.3,
-      "type": "jumper",
-      "period": 2,
-      "clock": "5:49",
-      "description": "Ja'Kobi Gillespie makes 26-foot three point jumper (Stephon Castle assists)"
-    },
-    {
-      "player_id": "5107968",
-      "game_id": "401910045",
-      "date": "2026-11-23",
-      "x": 24.0,
-      "y": 7.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.6,
-      "type": "jumper",
-      "period": 3,
-      "clock": "34.9",
-      "description": "Ja'Kobi Gillespie misses 24-foot three point jumper"
-    },
-    {
-      "player_id": "5107968",
-      "game_id": "401910045",
-      "date": "2026-11-23",
-      "x": -3.0,
-      "y": 27.0,
-      "made": 0,
-      "three": 1,
-      "distance": 25.6,
-      "type": "jumper",
-      "period": 4,
-      "clock": "11:45",
-      "description": "Ja'Kobi Gillespie misses 26-foot three point jumper"
-    },
-    {
-      "player_id": "5105809",
-      "game_id": "401910045",
-      "date": "2026-11-23",
-      "x": 2.0,
-      "y": 10.0,
-      "made": 1,
-      "three": 0,
-      "distance": 8.7,
-      "type": "floater",
-      "period": 4,
-      "clock": "23.0",
-      "description": "Tarris Reed Jr. makes 9-foot floating jump shot (Ja'Kobi Gillespie assists)"
-    },
-    {
-      "player_id": "5142718",
-      "game_id": "401909315",
-      "date": "2026-11-24",
-      "x": 6.0,
-      "y": 15.0,
-      "made": 1,
-      "three": 0,
-      "distance": 14.7,
-      "type": "jump shot",
-      "period": 1,
-      "clock": "11:44",
-      "description": "AJ Dybantsa makes 16-foot pullup jump shot"
-    },
-    {
-      "player_id": "5142718",
-      "game_id": "401909315",
-      "date": "2026-11-24",
-      "x": -4.0,
-      "y": 29.0,
-      "made": 0,
-      "three": 1,
-      "distance": 27.7,
-      "type": "jumper",
-      "period": 1,
-      "clock": "11:05",
-      "description": "AJ Dybantsa misses 28-foot three point jumper"
-    },
-    {
-      "player_id": "5142718",
-      "game_id": "401909315",
-      "date": "2026-11-24",
-      "x": -1.0,
-      "y": 15.0,
-      "made": 1,
-      "three": 0,
-      "distance": 13.5,
-      "type": "jump shot",
-      "period": 1,
-      "clock": "9:45",
-      "description": "AJ Dybantsa makes 14-foot pullup jump shot"
-    },
-    {
-      "player_id": "5142718",
-      "game_id": "401909315",
-      "date": "2026-11-24",
-      "x": 0.0,
-      "y": 0.0,
-      "made": 0,
-      "three": 0,
-      "distance": 1.6,
-      "type": "tip-in",
-      "period": 1,
-      "clock": "8:07",
-      "description": "AJ Dybantsa misses tip shot"
-    },
-    {
-      "player_id": "5142718",
-      "game_id": "401909315",
-      "date": "2026-11-24",
-      "x": -8.0,
-      "y": 3.0,
-      "made": 0,
-      "three": 0,
-      "distance": 8.1,
-      "type": "layup",
-      "period": 1,
-      "clock": "3:25",
-      "description": "AJ Dybantsa misses running layup"
-    },
-    {
-      "player_id": "5142718",
-      "game_id": "401909315",
-      "date": "2026-11-24",
-      "x": 12.0,
-      "y": 3.0,
-      "made": 0,
-      "three": 0,
-      "distance": 12.1,
-      "type": "shot",
-      "period": 1,
-      "clock": "2:44",
-      "description": "AJ Dybantsa misses 12-foot two point shot"
-    },
-    {
-      "player_id": "5142718",
-      "game_id": "401909315",
-      "date": "2026-11-24",
-      "x": -3.0,
-      "y": 8.0,
-      "made": 0,
-      "three": 0,
-      "distance": 7.1,
-      "type": "jump shot",
-      "period": 2,
-      "clock": "8:32",
-      "description": "AJ Dybantsa misses running pullup jump shot"
-    },
-    {
-      "player_id": "5142718",
-      "game_id": "401909315",
-      "date": "2026-11-24",
-      "x": -25.0,
-      "y": 1.0,
-      "made": 0,
-      "three": 1,
-      "distance": 25.0,
-      "type": "jumper",
-      "period": 2,
-      "clock": "5:53",
-      "description": "AJ Dybantsa misses 24-foot three point jumper"
-    },
-    {
-      "player_id": "5142718",
-      "game_id": "401909315",
-      "date": "2026-11-24",
-      "x": -3.0,
-      "y": 1.0,
-      "made": 1,
-      "three": 0,
-      "distance": 3.0,
-      "type": "dunk",
-      "period": 2,
-      "clock": "2:07",
-      "description": "AJ Dybantsa makes 2-foot driving dunk"
-    },
-    {
-      "player_id": "5142718",
-      "game_id": "401909315",
-      "date": "2026-11-24",
-      "x": -17.0,
-      "y": 21.0,
-      "made": 1,
-      "three": 1,
-      "distance": 25.8,
-      "type": "shot",
-      "period": 2,
-      "clock": "1:38",
-      "description": "AJ Dybantsa makes 27-foot three point step back jumpshot (Trae Young assists)"
-    },
-    {
-      "player_id": "5142718",
-      "game_id": "401909315",
-      "date": "2026-11-24",
-      "x": -5.0,
-      "y": 2.0,
-      "made": 1,
-      "three": 0,
-      "distance": 5.0,
-      "type": "dunk",
-      "period": 3,
-      "clock": "7:52",
-      "description": "AJ Dybantsa makes 5-foot driving dunk"
-    },
-    {
-      "player_id": "5142718",
-      "game_id": "401909315",
-      "date": "2026-11-24",
-      "x": 13.0,
-      "y": 21.0,
-      "made": 0,
-      "three": 1,
-      "distance": 23.4,
-      "type": "shot",
-      "period": 3,
-      "clock": "3:47",
-      "description": "AJ Dybantsa misses 24-foot three point step back jumpshot"
-    },
-    {
-      "player_id": "5142718",
-      "game_id": "401909315",
-      "date": "2026-11-24",
-      "x": 8.0,
-      "y": 14.0,
-      "made": 0,
-      "three": 0,
-      "distance": 14.8,
-      "type": "jump shot",
-      "period": 3,
-      "clock": "2:10",
-      "description": "Hugo Gonzalez blocks AJ Dybantsa 's 16-foot pullup jump shot"
-    },
-    {
-      "player_id": "5142718",
-      "game_id": "401909315",
-      "date": "2026-11-24",
-      "x": 19.0,
-      "y": 23.0,
-      "made": 1,
-      "three": 1,
-      "distance": 28.6,
-      "type": "jumper",
-      "period": 4,
-      "clock": "10:34",
-      "description": "AJ Dybantsa makes 29-foot three point jumper (Bilal Coulibaly assists)"
-    },
-    {
-      "player_id": "5142718",
-      "game_id": "401909315",
-      "date": "2026-11-24",
-      "x": 6.0,
-      "y": 6.0,
-      "made": 0,
-      "three": 0,
-      "distance": 7.5,
-      "type": "layup",
-      "period": 4,
-      "clock": "5:43",
-      "description": "Sam Hauser blocks AJ Dybantsa 's 8-foot driving layup"
-    },
-    {
-      "player_id": "5142718",
-      "game_id": "401909315",
-      "date": "2026-11-24",
-      "x": 7.0,
-      "y": 3.0,
-      "made": 0,
-      "three": 0,
-      "distance": 7.1,
-      "type": "layup",
-      "period": 4,
-      "clock": "4:34",
-      "description": "Neemias Queta blocks AJ Dybantsa 's 8-foot driving layup"
-    },
-    {
-      "player_id": "5142718",
-      "game_id": "401909315",
-      "date": "2026-11-24",
-      "x": 6.0,
-      "y": 3.0,
-      "made": 1,
-      "three": 0,
-      "distance": 6.2,
-      "type": "shot",
-      "period": 4,
-      "clock": "3:19",
-      "description": "AJ Dybantsa makes 6-foot two point shot"
-    },
-    {
-      "player_id": "5142718",
-      "game_id": "401909315",
-      "date": "2026-11-24",
-      "x": 25.0,
-      "y": 13.0,
-      "made": 0,
-      "three": 1,
-      "distance": 27.5,
-      "type": "jumper",
-      "period": 4,
-      "clock": "58.0",
-      "description": "AJ Dybantsa misses 28-foot three point jumper"
-    },
-    {
-      "player_id": "5142621",
-      "game_id": "401909315",
-      "date": "2026-11-24",
-      "x": -2.0,
-      "y": 2.0,
-      "made": 0,
-      "three": 0,
-      "distance": 2.0,
-      "type": "layup",
-      "period": 1,
-      "clock": "2:37",
-      "description": "Chris Cenac Jr. misses running layup"
-    },
-    {
-      "player_id": "4065813",
-      "game_id": "401909316",
-      "date": "2026-11-24",
-      "x": -2.0,
-      "y": 2.0,
-      "made": 1,
-      "three": 0,
-      "distance": 2.0,
-      "type": "shot",
-      "period": 4,
-      "clock": "14.4",
-      "description": "Alpha Diallo makes 2-foot two point shot"
-    },
-    {
-      "player_id": "4873153",
-      "game_id": "401909316",
-      "date": "2026-11-24",
-      "x": 0.0,
-      "y": 0.0,
-      "made": 1,
-      "three": 0,
-      "distance": 1.6,
-      "type": "tip-in",
-      "period": 1,
-      "clock": "6:48",
-      "description": "Morez Johnson Jr. makes tip shot"
-    },
-    {
-      "player_id": "4873153",
-      "game_id": "401909316",
-      "date": "2026-11-24",
-      "x": -13.0,
-      "y": 22.0,
-      "made": 0,
-      "three": 1,
-      "distance": 24.2,
-      "type": "jumper",
-      "period": 1,
-      "clock": "2:08",
-      "description": "Morez Johnson Jr. misses 25-foot three point jumper"
-    },
-    {
-      "player_id": "4873153",
-      "game_id": "401909316",
-      "date": "2026-11-24",
-      "x": -14.0,
-      "y": 20.0,
-      "made": 0,
-      "three": 1,
-      "distance": 23.1,
-      "type": "jumper",
-      "period": 1,
-      "clock": "1:49",
-      "description": "Morez Johnson Jr. misses 24-foot three point jumper"
-    },
-    {
-      "player_id": "4873153",
-      "game_id": "401909316",
-      "date": "2026-11-24",
-      "x": 0.0,
-      "y": 0.0,
-      "made": 1,
-      "three": 0,
-      "distance": 1.6,
-      "type": "shot",
-      "period": 2,
-      "clock": "1:48",
-      "description": "Morez Johnson Jr. makes two point shot"
-    },
-    {
-      "player_id": "4873153",
-      "game_id": "401909316",
-      "date": "2026-11-24",
-      "x": -11.0,
-      "y": 24.0,
-      "made": 1,
-      "three": 0,
-      "distance": 25.0,
-      "type": "bank shot",
-      "period": 3,
-      "clock": "2:43",
-      "description": "Morez Johnson Jr. makes 26-foot jump bank shot (Cooper Flagg assists)"
-    },
-    {
-      "player_id": "4873153",
-      "game_id": "401909316",
-      "date": "2026-11-24",
-      "x": 0.0,
-      "y": 1.0,
-      "made": 1,
-      "three": 0,
-      "distance": 0.6,
-      "type": "dunk",
-      "period": 3,
-      "clock": "17.5",
-      "description": "Morez Johnson Jr. makes running dunk (Walter Clayton Jr. assists)"
-    },
-    {
-      "player_id": "4873153",
-      "game_id": "401909316",
-      "date": "2026-11-24",
-      "x": -25.0,
-      "y": 7.0,
-      "made": 0,
-      "three": 1,
-      "distance": 25.6,
-      "type": "jumper",
-      "period": 4,
-      "clock": "57.0",
-      "description": "Morez Johnson Jr. misses 25-foot three point jumper"
-    },
-    {
       "player_id": "5107157",
       "game_id": "401909317",
       "date": "2026-11-25",
@@ -85199,12 +81912,586 @@
       "x": -24.0,
       "y": 2.0,
       "made": 0,
-      "three": 1,
+      "three": 0,
       "distance": 24.0,
-      "type": "jumper",
+      "type": "jump shot",
       "period": 4,
       "clock": "34.2",
-      "description": "Mikel Brown Jr. misses 23-foot three point jumper"
+      "description": "Mikel Brown Jr. misses 23-foot fade away jump shot"
+    },
+    {
+      "player_id": "4873153",
+      "game_id": "401910065",
+      "date": "2026-11-30",
+      "x": 1.0,
+      "y": 0.0,
+      "made": 1,
+      "three": 0,
+      "distance": 1.9,
+      "type": "layup",
+      "period": 1,
+      "clock": "5:40",
+      "description": "Morez Johnson Jr. makes layup (Kyrie Irving assists)"
+    },
+    {
+      "player_id": "4873153",
+      "game_id": "401910065",
+      "date": "2026-11-30",
+      "x": -1.0,
+      "y": 1.0,
+      "made": 0,
+      "three": 0,
+      "distance": 1.1,
+      "type": "layup",
+      "period": 1,
+      "clock": "4:27",
+      "description": "Morez Johnson Jr. misses driving layup"
+    },
+    {
+      "player_id": "4873153",
+      "game_id": "401910065",
+      "date": "2026-11-30",
+      "x": 16.0,
+      "y": 19.0,
+      "made": 0,
+      "three": 1,
+      "distance": 23.7,
+      "type": "jumper",
+      "period": 2,
+      "clock": "2:11",
+      "description": "Morez Johnson Jr. misses 24-foot three point jumper"
+    },
+    {
+      "player_id": "4873153",
+      "game_id": "401910065",
+      "date": "2026-11-30",
+      "x": 1.0,
+      "y": 1.0,
+      "made": 1,
+      "three": 0,
+      "distance": 1.1,
+      "type": "layup",
+      "period": 4,
+      "clock": "5:30",
+      "description": "Morez Johnson Jr. makes 1-foot reverse layup (Zaccharie Risacher assists)"
+    },
+    {
+      "player_id": "4873153",
+      "game_id": "401910065",
+      "date": "2026-11-30",
+      "x": -2.0,
+      "y": 1.0,
+      "made": 1,
+      "three": 0,
+      "distance": 2.1,
+      "type": "layup",
+      "period": 4,
+      "clock": "3:36",
+      "description": "Morez Johnson Jr. makes driving layup"
+    },
+    {
+      "player_id": "4873153",
+      "game_id": "401910065",
+      "date": "2026-11-30",
+      "x": -1.0,
+      "y": 1.0,
+      "made": 1,
+      "three": 0,
+      "distance": 1.1,
+      "type": "layup",
+      "period": 4,
+      "clock": "1:43",
+      "description": "Morez Johnson Jr. makes driving layup"
+    },
+    {
+      "player_id": "5082206",
+      "game_id": "401910066",
+      "date": "2026-11-30",
+      "x": -3.0,
+      "y": 0.0,
+      "made": 1,
+      "three": 0,
+      "distance": 3.4,
+      "type": "shot",
+      "period": 2,
+      "clock": "10:23",
+      "description": "Brayden Burries makes 3-foot two point shot (Ousmane Dieng assists)"
+    },
+    {
+      "player_id": "5082206",
+      "game_id": "401910066",
+      "date": "2026-11-30",
+      "x": 2.0,
+      "y": 2.0,
+      "made": 1,
+      "three": 0,
+      "distance": 2.0,
+      "type": "layup",
+      "period": 2,
+      "clock": "8:45",
+      "description": "Brayden Burries makes 2-foot layup (Ousmane Dieng assists)"
+    },
+    {
+      "player_id": "5082206",
+      "game_id": "401910066",
+      "date": "2026-11-30",
+      "x": -1.0,
+      "y": 7.0,
+      "made": 0,
+      "three": 0,
+      "distance": 5.5,
+      "type": "floater",
+      "period": 2,
+      "clock": "5:38",
+      "description": "Brayden Burries misses driving floating jump shot"
+    },
+    {
+      "player_id": "5082206",
+      "game_id": "401910066",
+      "date": "2026-11-30",
+      "x": 2.0,
+      "y": 2.0,
+      "made": 1,
+      "three": 0,
+      "distance": 2.0,
+      "type": "shot",
+      "period": 3,
+      "clock": "1:55",
+      "description": "Brayden Burries makes two point shot (Tyler Herro assists)"
+    },
+    {
+      "player_id": "5082206",
+      "game_id": "401910066",
+      "date": "2026-11-30",
+      "x": -3.0,
+      "y": 10.0,
+      "made": 0,
+      "three": 0,
+      "distance": 8.9,
+      "type": "floater",
+      "period": 4,
+      "clock": "11:09",
+      "description": "Devin Vassell blocks Brayden Burries 's 10-foot driving floating jump shot"
+    },
+    {
+      "player_id": "5107968",
+      "game_id": "401910066",
+      "date": "2026-11-30",
+      "x": 23.0,
+      "y": 16.0,
+      "made": 0,
+      "three": 1,
+      "distance": 27.1,
+      "type": "jumper",
+      "period": 2,
+      "clock": "11:47",
+      "description": "Ja'Kobi Gillespie misses 27-foot three point jumper"
+    },
+    {
+      "player_id": "5164559",
+      "game_id": "401910066",
+      "date": "2026-11-30",
+      "x": -22.0,
+      "y": 16.0,
+      "made": 0,
+      "three": 1,
+      "distance": 26.3,
+      "type": "jumper",
+      "period": 3,
+      "clock": "6:25",
+      "description": "Nate Ament misses 26-foot three point jumper"
+    },
+    {
+      "player_id": "5142620",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": 6.0,
+      "y": 12.0,
+      "made": 1,
+      "three": 0,
+      "distance": 12.0,
+      "type": "jump shot",
+      "period": 1,
+      "clock": "10:22",
+      "description": "Darius Acuff Jr. makes 13-foot running pullup jump shot (Domantas Sabonis assists)"
+    },
+    {
+      "player_id": "5142620",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": 11.0,
+      "y": 2.0,
+      "made": 1,
+      "three": 0,
+      "distance": 11.0,
+      "type": "jump shot",
+      "period": 1,
+      "clock": "9:57",
+      "description": "Darius Acuff Jr. makes 11-foot running pullup jump shot"
+    },
+    {
+      "player_id": "5142620",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": 0.0,
+      "y": 9.0,
+      "made": 0,
+      "three": 0,
+      "distance": 7.4,
+      "type": "floater",
+      "period": 1,
+      "clock": "7:36",
+      "description": "Darius Acuff Jr. misses driving floating jump shot"
+    },
+    {
+      "player_id": "5142620",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": -9.0,
+      "y": 10.0,
+      "made": 0,
+      "three": 0,
+      "distance": 12.3,
+      "type": "floater",
+      "period": 1,
+      "clock": "6:36",
+      "description": "Darius Acuff Jr. misses driving floating jump shot"
+    },
+    {
+      "player_id": "5142620",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": -4.0,
+      "y": 9.0,
+      "made": 1,
+      "three": 0,
+      "distance": 8.4,
+      "type": "jump shot",
+      "period": 1,
+      "clock": "5:37",
+      "description": "Darius Acuff Jr. makes 9-foot pullup jump shot"
+    },
+    {
+      "player_id": "5142620",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": 11.0,
+      "y": 26.0,
+      "made": 1,
+      "three": 1,
+      "distance": 26.8,
+      "type": "shot",
+      "period": 1,
+      "clock": "4:30",
+      "description": "Darius Acuff Jr. makes 28-foot three pointer"
+    },
+    {
+      "player_id": "5142620",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": -12.0,
+      "y": 25.0,
+      "made": 0,
+      "three": 0,
+      "distance": 26.3,
+      "type": "jump shot",
+      "period": 1,
+      "clock": "3:36",
+      "description": "Darius Acuff Jr. misses running pullup jump shot"
+    },
+    {
+      "player_id": "5142620",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": 0.0,
+      "y": 1.0,
+      "made": 1,
+      "three": 0,
+      "distance": 0.6,
+      "type": "layup",
+      "period": 1,
+      "clock": "2:28",
+      "description": "Darius Acuff Jr. makes driving layup"
+    },
+    {
+      "player_id": "5142620",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": -10.0,
+      "y": 7.0,
+      "made": 0,
+      "three": 0,
+      "distance": 11.4,
+      "type": "jump shot",
+      "period": 1,
+      "clock": "1:08",
+      "description": "Darius Acuff Jr. misses 12-foot fade away jump shot"
+    },
+    {
+      "player_id": "5142620",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": -2.0,
+      "y": 0.0,
+      "made": 1,
+      "three": 0,
+      "distance": 2.5,
+      "type": "layup",
+      "period": 1,
+      "clock": "48.6",
+      "description": "Darius Acuff Jr. makes running layup (Leaky Black assists)"
+    },
+    {
+      "player_id": "5142620",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": 11.0,
+      "y": 27.0,
+      "made": 0,
+      "three": 1,
+      "distance": 27.7,
+      "type": "jumper",
+      "period": 2,
+      "clock": "6:18",
+      "description": "Darius Acuff Jr. misses 29-foot three point jumper"
+    },
+    {
+      "player_id": "5142620",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": -5.0,
+      "y": 26.0,
+      "made": 1,
+      "three": 1,
+      "distance": 24.9,
+      "type": "shot",
+      "period": 2,
+      "clock": "4:04",
+      "description": "Darius Acuff Jr. makes 26-foot three pointer (Keegan Murray assists)"
+    },
+    {
+      "player_id": "5142620",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": -6.0,
+      "y": 4.0,
+      "made": 1,
+      "three": 0,
+      "distance": 6.5,
+      "type": "jump shot",
+      "period": 2,
+      "clock": "3:34",
+      "description": "Darius Acuff Jr. makes 7-foot fade away jump shot"
+    },
+    {
+      "player_id": "5142620",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": 10.0,
+      "y": 13.0,
+      "made": 0,
+      "three": 0,
+      "distance": 15.2,
+      "type": "floater",
+      "period": 3,
+      "clock": "10:00",
+      "description": "Darius Acuff Jr. misses driving floating jump shot"
+    },
+    {
+      "player_id": "5142620",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": 6.0,
+      "y": 9.0,
+      "made": 1,
+      "three": 0,
+      "distance": 9.6,
+      "type": "jump shot",
+      "period": 3,
+      "clock": "8:45",
+      "description": "Darius Acuff Jr. makes 10-foot fade away jump shot"
+    },
+    {
+      "player_id": "5142620",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": 5.0,
+      "y": 5.0,
+      "made": 1,
+      "three": 0,
+      "distance": 6.1,
+      "type": "layup",
+      "period": 3,
+      "clock": "3:38",
+      "description": "Darius Acuff Jr. makes driving layup"
+    },
+    {
+      "player_id": "5142620",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": 0.0,
+      "y": 3.0,
+      "made": 1,
+      "three": 0,
+      "distance": 1.4,
+      "type": "layup",
+      "period": 3,
+      "clock": "3:00",
+      "description": "Darius Acuff Jr. makes running layup"
+    },
+    {
+      "player_id": "5142620",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": -7.0,
+      "y": 7.0,
+      "made": 1,
+      "three": 0,
+      "distance": 8.9,
+      "type": "floater",
+      "period": 3,
+      "clock": "1:15",
+      "description": "Darius Acuff Jr. makes 10-foot driving floating jump shot"
+    },
+    {
+      "player_id": "5142620",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": 0.0,
+      "y": 27.0,
+      "made": 0,
+      "three": 1,
+      "distance": 25.4,
+      "type": "jump shot",
+      "period": 3,
+      "clock": "32.4",
+      "description": "Darius Acuff Jr. misses 27-foot three point pullup jump shot"
+    },
+    {
+      "player_id": "5142620",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": -2.0,
+      "y": 5.0,
+      "made": 1,
+      "three": 0,
+      "distance": 4.0,
+      "type": "shot",
+      "period": 4,
+      "clock": "4:04",
+      "description": "Darius Acuff Jr. makes 5-foot two point shot"
+    },
+    {
+      "player_id": "5142620",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": -4.0,
+      "y": 2.0,
+      "made": 0,
+      "three": 0,
+      "distance": 4.0,
+      "type": "layup",
+      "period": 4,
+      "clock": "3:34",
+      "description": "Darius Acuff Jr. misses driving layup"
+    },
+    {
+      "player_id": "5142620",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": -1.0,
+      "y": 9.0,
+      "made": 1,
+      "three": 0,
+      "distance": 7.5,
+      "type": "floater",
+      "period": 4,
+      "clock": "1:53",
+      "description": "Darius Acuff Jr. makes 9-foot driving floating jump shot"
+    },
+    {
+      "player_id": "5142620",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": 6.0,
+      "y": 27.0,
+      "made": 0,
+      "three": 1,
+      "distance": 26.1,
+      "type": "shot",
+      "period": 4,
+      "clock": "1:24",
+      "description": "Darius Acuff Jr. misses 27-foot three point step back jumpshot"
+    },
+    {
+      "player_id": "5142620",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": 12.0,
+      "y": 3.0,
+      "made": 0,
+      "three": 0,
+      "distance": 12.1,
+      "type": "jump shot",
+      "period": 4,
+      "clock": "18.8",
+      "description": "Darius Acuff Jr. misses 12-foot fade away jump shot"
+    },
+    {
+      "player_id": "5142620",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": -20.0,
+      "y": 19.0,
+      "made": 0,
+      "three": 1,
+      "distance": 26.5,
+      "type": "shot",
+      "period": 4,
+      "clock": "11.7",
+      "description": "Darius Acuff Jr. misses 27-foot three point step back jumpshot"
+    },
+    {
+      "player_id": "5106058",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": 17.0,
+      "y": 23.0,
+      "made": 1,
+      "three": 1,
+      "distance": 27.4,
+      "type": "jumper",
+      "period": 3,
+      "clock": "56.9",
+      "description": "Emanuel Sharp makes 28-foot three point jumper (Darius Acuff Jr. assists)"
+    },
+    {
+      "player_id": "5106058",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": 21.0,
+      "y": 18.0,
+      "made": 1,
+      "three": 0,
+      "distance": 26.7,
+      "type": "jump shot",
+      "period": 4,
+      "clock": "8:30",
+      "description": "Emanuel Sharp makes 27-foot running jump shot (Precious Achiuwa assists)"
+    },
+    {
+      "player_id": "5106058",
+      "game_id": "401910067",
+      "date": "2026-11-30",
+      "x": 17.0,
+      "y": 22.0,
+      "made": 0,
+      "three": 1,
+      "distance": 26.6,
+      "type": "jumper",
+      "period": 4,
+      "clock": "7:59",
+      "description": "Emanuel Sharp misses 27-foot three point jumper"
     }
   ]
 }
