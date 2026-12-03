@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:03:29+00:00",
+  "generated_at": "2026-12-03T15:11:33+00:00",
   "season_year": 2027,
   "season_label": "2026-27",
   "featured_per_week": 3,
@@ -8,7 +8,7 @@
   "ranking_note": "unofficial ROTY candidate ranking \u00b7 impact score",
   "ranking_formula": "PTS + 1.2\u00d7REB + 1.5\u00d7AST + 2\u00d7STL + 2\u00d7BLK \u2212 TOV",
   "efficiency_formula": "PTS + REB + AST + STL + BLK \u2212 missed FG \u2212 missed FT \u2212 TOV",
-  "data_through": "2026-12-01",
+  "data_through": "2026-12-02",
   "leaderboard": [
     {
       "rank": 1,
@@ -17,18 +17,18 @@
       "team": "SAC",
       "position": "G",
       "is_rookie": 1,
-      "games": 20,
-      "minutes": 36.85,
-      "points": 25.15,
-      "rebounds": 3.5,
-      "assists": 7.15,
-      "steals": 0.8,
-      "blocks": 0.15,
-      "plus_minus": -9.35,
-      "efficiency": 19.15,
-      "fg_pct": 0.4124,
-      "three_pct": 0.3149,
-      "score": 38.33
+      "games": 21,
+      "minutes": 36.71,
+      "points": 25.05,
+      "rebounds": 3.48,
+      "assists": 7.0,
+      "steals": 0.81,
+      "blocks": 0.19,
+      "plus_minus": -9.67,
+      "efficiency": 19.1,
+      "fg_pct": 0.4101,
+      "three_pct": 0.3177,
+      "score": 38.25
     },
     {
       "rank": 2,
@@ -137,18 +137,18 @@
       "team": "MIL",
       "position": "G",
       "is_rookie": 1,
-      "games": 22,
-      "minutes": 23.5,
-      "points": 11.77,
-      "rebounds": 5.64,
-      "assists": 2.59,
-      "steals": 0.86,
-      "blocks": 0.18,
-      "plus_minus": -5.0,
-      "efficiency": 13.73,
-      "fg_pct": 0.4523,
-      "three_pct": 0.3,
-      "score": 23.0
+      "games": 23,
+      "minutes": 23.3,
+      "points": 11.7,
+      "rebounds": 5.78,
+      "assists": 2.52,
+      "steals": 0.87,
+      "blocks": 0.17,
+      "plus_minus": -4.74,
+      "efficiency": 14.0,
+      "fg_pct": 0.4608,
+      "three_pct": 0.3086,
+      "score": 23.07
     },
     {
       "rank": 8,
@@ -157,21 +157,41 @@
       "team": "BKN",
       "position": "G",
       "is_rookie": 1,
-      "games": 16,
-      "minutes": 24.12,
-      "points": 12.12,
-      "rebounds": 1.88,
-      "assists": 3.75,
-      "steals": 0.62,
-      "blocks": 0.06,
-      "plus_minus": -5.88,
-      "efficiency": 9.06,
-      "fg_pct": 0.3721,
-      "three_pct": 0.3368,
-      "score": 19.36
+      "games": 17,
+      "minutes": 24.41,
+      "points": 12.82,
+      "rebounds": 2.12,
+      "assists": 3.71,
+      "steals": 0.59,
+      "blocks": 0.12,
+      "plus_minus": -4.18,
+      "efficiency": 10.12,
+      "fg_pct": 0.3871,
+      "three_pct": 0.3627,
+      "score": 20.41
     },
     {
       "rank": 9,
+      "player_id": "5254165",
+      "name": "Keaton Wagler",
+      "team": "LAC",
+      "position": "G",
+      "is_rookie": 1,
+      "games": 21,
+      "minutes": 21.29,
+      "points": 11.33,
+      "rebounds": 3.29,
+      "assists": 2.67,
+      "steals": 0.62,
+      "blocks": 0.1,
+      "plus_minus": -2.86,
+      "efficiency": 10.33,
+      "fg_pct": 0.341,
+      "three_pct": 0.3258,
+      "score": 19.01
+    },
+    {
+      "rank": 10,
       "player_id": "5041951",
       "name": "Meleek Thomas",
       "team": "CLE",
@@ -189,26 +209,6 @@
       "fg_pct": 0.4811,
       "three_pct": 0.4388,
       "score": 18.32
-    },
-    {
-      "rank": 10,
-      "player_id": "5254165",
-      "name": "Keaton Wagler",
-      "team": "LAC",
-      "position": "G",
-      "is_rookie": 1,
-      "games": 20,
-      "minutes": 20.9,
-      "points": 10.45,
-      "rebounds": 3.3,
-      "assists": 2.6,
-      "steals": 0.65,
-      "blocks": 0.1,
-      "plus_minus": -2.9,
-      "efficiency": 9.6,
-      "fg_pct": 0.3269,
-      "three_pct": 0.3049,
-      "score": 18.11
     }
   ],
   "limited_sample": [
@@ -234,26 +234,6 @@
     },
     {
       "rank": 2,
-      "player_id": "5106262",
-      "name": "Zuby Ejiofor",
-      "team": "ATL",
-      "position": "F",
-      "is_rookie": 1,
-      "games": 19,
-      "minutes": 9.74,
-      "points": 3.63,
-      "rebounds": 2.32,
-      "assists": 0.84,
-      "steals": 0.32,
-      "blocks": 0.21,
-      "plus_minus": 2.74,
-      "efficiency": 5.26,
-      "fg_pct": 0.4906,
-      "three_pct": 0.3636,
-      "score": 8.31
-    },
-    {
-      "rank": 3,
       "player_id": "4702134",
       "name": "Norchad Omier",
       "team": "CLE",
@@ -273,7 +253,7 @@
       "score": 7.69
     },
     {
-      "rank": 4,
+      "rank": 3,
       "player_id": "4898010",
       "name": "Jaylin Sellers",
       "team": "CHI",
@@ -293,47 +273,47 @@
       "score": 6.62
     },
     {
-      "rank": 5,
+      "rank": 4,
       "player_id": "5075626",
       "name": "Baba Miller",
       "team": "LAC",
       "position": "F",
       "is_rookie": 1,
-      "games": 20,
-      "minutes": 6.2,
-      "points": 2.8,
-      "rebounds": 1.35,
-      "assists": 0.6,
-      "steals": 0.25,
-      "blocks": 0.45,
-      "plus_minus": 0.45,
-      "efficiency": 3.9,
-      "fg_pct": 0.5161,
-      "three_pct": 0.375,
-      "score": 6.17
+      "games": 21,
+      "minutes": 6.76,
+      "points": 2.86,
+      "rebounds": 1.57,
+      "assists": 0.67,
+      "steals": 0.29,
+      "blocks": 0.48,
+      "plus_minus": 0.33,
+      "efficiency": 4.14,
+      "fg_pct": 0.5152,
+      "three_pct": 0.4444,
+      "score": 6.62
     },
     {
-      "rank": 6,
+      "rank": 5,
       "player_id": "5281370",
       "name": "Hannes Steinbach",
       "team": "CHA",
       "position": "F",
       "is_rookie": 1,
-      "games": 16,
-      "minutes": 5.75,
-      "points": 1.88,
-      "rebounds": 2.19,
-      "assists": 0.31,
+      "games": 17,
+      "minutes": 5.41,
+      "points": 1.76,
+      "rebounds": 2.06,
+      "assists": 0.29,
       "steals": 0.06,
-      "blocks": 0.19,
-      "plus_minus": -4.0,
-      "efficiency": 3.44,
+      "blocks": 0.18,
+      "plus_minus": -3.76,
+      "efficiency": 3.24,
       "fg_pct": 0.52,
       "three_pct": 0.0,
-      "score": 5.22
+      "score": 4.91
     },
     {
-      "rank": 7,
+      "rank": 6,
       "player_id": "5105555",
       "name": "Tobe Awaka",
       "team": "CHI",
@@ -353,7 +333,7 @@
       "score": 4.84
     },
     {
-      "rank": 8,
+      "rank": 7,
       "player_id": "4565698",
       "name": "Bryce Hopkins",
       "team": "DEN",
@@ -373,44 +353,64 @@
       "score": 4.57
     },
     {
+      "rank": 8,
+      "player_id": "4873090",
+      "name": "Labaron Philon Jr.",
+      "team": "PHI",
+      "position": "G",
+      "is_rookie": 1,
+      "games": 23,
+      "minutes": 5.65,
+      "points": 2.22,
+      "rebounds": 0.65,
+      "assists": 0.65,
+      "steals": 0.09,
+      "blocks": 0.04,
+      "plus_minus": -1.39,
+      "efficiency": 1.87,
+      "fg_pct": 0.4118,
+      "three_pct": 0.3,
+      "score": 3.88
+    },
+    {
       "rank": 9,
       "player_id": "5105809",
       "name": "Tarris Reed Jr.",
       "team": "SA",
       "position": "C",
       "is_rookie": 1,
-      "games": 22,
-      "minutes": 4.09,
-      "points": 1.14,
-      "rebounds": 1.86,
-      "assists": 0.18,
+      "games": 23,
+      "minutes": 3.91,
+      "points": 1.09,
+      "rebounds": 1.78,
+      "assists": 0.17,
       "steals": 0.09,
-      "blocks": 0.18,
-      "plus_minus": -1.05,
-      "efficiency": 2.55,
+      "blocks": 0.17,
+      "plus_minus": -1.0,
+      "efficiency": 2.43,
       "fg_pct": 0.5294,
       "three_pct": 0.0,
-      "score": 3.77
+      "score": 3.61
     },
     {
       "rank": 10,
-      "player_id": "4873090",
-      "name": "Labaron Philon Jr.",
-      "team": "PHI",
-      "position": "G",
+      "player_id": "5142621",
+      "name": "Chris Cenac Jr.",
+      "team": "BOS",
+      "position": "F",
       "is_rookie": 1,
-      "games": 22,
-      "minutes": 5.23,
-      "points": 2.05,
-      "rebounds": 0.55,
-      "assists": 0.55,
-      "steals": 0.05,
+      "games": 20,
+      "minutes": 4.0,
+      "points": 1.3,
+      "rebounds": 1.3,
+      "assists": 0.2,
+      "steals": 0.1,
       "blocks": 0.05,
-      "plus_minus": -1.27,
-      "efficiency": 1.59,
-      "fg_pct": 0.4,
-      "three_pct": 0.3,
-      "score": 3.47
+      "plus_minus": -2.7,
+      "efficiency": 1.75,
+      "fg_pct": 0.4231,
+      "three_pct": 0.1818,
+      "score": 3.11
     }
   ],
   "limited_note": "under 3 GP or under 10 MPG",
@@ -13241,7 +13241,7 @@
       "season_types": [
         "regular"
       ],
-      "games": 15,
+      "games": 26,
       "featured": [
         {
           "rank": 1,
@@ -13253,52 +13253,52 @@
           "is_rookie": 1,
           "played": true,
           "week": {
-            "games": 1,
-            "minutes": 40.0,
-            "points": 32.0,
-            "rebounds": 2.0,
-            "assists": 7.0,
-            "steals": 2.0,
-            "blocks": 0.0,
-            "turnovers": 2.0,
-            "fg_pct": 0.56,
-            "three_pct": 0.2857,
+            "games": 2,
+            "minutes": 37.0,
+            "points": 27.5,
+            "rebounds": 2.5,
+            "assists": 5.5,
+            "steals": 1.5,
+            "blocks": 0.5,
+            "turnovers": 1.0,
+            "fg_pct": 0.4681,
+            "three_pct": 0.3333,
             "ft_pct": 1.0,
-            "plus_minus": -9.0,
-            "efficiency": 30.0,
-            "score": 46.9
+            "plus_minus": -12.5,
+            "efficiency": 24.0,
+            "score": 41.75
           },
           "season": {
-            "games": 20,
-            "minutes": 36.85,
-            "points": 25.15,
-            "rebounds": 3.5,
-            "assists": 7.15,
-            "steals": 0.8,
-            "blocks": 0.15,
-            "turnovers": 3.65,
-            "fg_pct": 0.4124,
-            "three_pct": 0.3149,
-            "ft_pct": 0.8409,
-            "plus_minus": -9.35,
-            "efficiency": 19.15,
-            "score": 38.33
+            "games": 21,
+            "minutes": 36.71,
+            "points": 25.05,
+            "rebounds": 3.48,
+            "assists": 7.0,
+            "steals": 0.81,
+            "blocks": 0.19,
+            "turnovers": 3.48,
+            "fg_pct": 0.4101,
+            "three_pct": 0.3177,
+            "ft_pct": 0.8462,
+            "plus_minus": -9.67,
+            "efficiency": 19.1,
+            "score": 38.25
           },
           "zones": {
             "rim": {
-              "made": 7,
-              "attempts": 9,
-              "pct": 0.7778
+              "made": 9,
+              "attempts": 13,
+              "pct": 0.6923
             },
             "mid": {
-              "made": 5,
-              "attempts": 9,
-              "pct": 0.5556
+              "made": 7,
+              "attempts": 16,
+              "pct": 0.4375
             },
             "three": {
-              "made": 2,
-              "attempts": 7,
-              "pct": 0.2857
+              "made": 6,
+              "attempts": 18,
+              "pct": 0.3333
             }
           },
           "shots": [
@@ -13551,11 +13551,231 @@
               "type": "shot",
               "game_id": "401910067",
               "date": "2026-11-30"
+            },
+            {
+              "x": 2.0,
+              "y": 11.0,
+              "made": 1,
+              "three": 0,
+              "distance": 9.6,
+              "type": "floater",
+              "game_id": "401910083",
+              "date": "2026-12-02"
+            },
+            {
+              "x": 13.0,
+              "y": 5.0,
+              "made": 0,
+              "three": 0,
+              "distance": 13.4,
+              "type": "shot",
+              "game_id": "401910083",
+              "date": "2026-12-02"
+            },
+            {
+              "x": -3.0,
+              "y": 13.0,
+              "made": 0,
+              "three": 0,
+              "distance": 11.8,
+              "type": "jump shot",
+              "game_id": "401910083",
+              "date": "2026-12-02"
+            },
+            {
+              "x": -5.0,
+              "y": 26.0,
+              "made": 0,
+              "three": 1,
+              "distance": 24.9,
+              "type": "jumper",
+              "game_id": "401910083",
+              "date": "2026-12-02"
+            },
+            {
+              "x": 6.0,
+              "y": 17.0,
+              "made": 1,
+              "three": 0,
+              "distance": 16.6,
+              "type": "jump shot",
+              "game_id": "401910083",
+              "date": "2026-12-02"
+            },
+            {
+              "x": -5.0,
+              "y": 7.0,
+              "made": 1,
+              "three": 0,
+              "distance": 7.4,
+              "type": "jump shot",
+              "game_id": "401910083",
+              "date": "2026-12-02"
+            },
+            {
+              "x": 12.0,
+              "y": 6.0,
+              "made": 0,
+              "three": 0,
+              "distance": 12.8,
+              "type": "shot",
+              "game_id": "401910083",
+              "date": "2026-12-02"
+            },
+            {
+              "x": 17.0,
+              "y": 23.0,
+              "made": 1,
+              "three": 0,
+              "distance": 27.4,
+              "type": "jump shot",
+              "game_id": "401910083",
+              "date": "2026-12-02"
+            },
+            {
+              "x": -9.0,
+              "y": 25.0,
+              "made": 0,
+              "three": 1,
+              "distance": 25.1,
+              "type": "jump shot",
+              "game_id": "401910083",
+              "date": "2026-12-02"
+            },
+            {
+              "x": 5.0,
+              "y": 2.0,
+              "made": 0,
+              "three": 0,
+              "distance": 5.0,
+              "type": "layup",
+              "game_id": "401910083",
+              "date": "2026-12-02"
+            },
+            {
+              "x": 9.0,
+              "y": 25.0,
+              "made": 0,
+              "three": 1,
+              "distance": 25.1,
+              "type": "jump shot",
+              "game_id": "401910083",
+              "date": "2026-12-02"
+            },
+            {
+              "x": 13.0,
+              "y": 0.0,
+              "made": 0,
+              "three": 0,
+              "distance": 13.1,
+              "type": "jump shot",
+              "game_id": "401910083",
+              "date": "2026-12-02"
+            },
+            {
+              "x": 12.0,
+              "y": 25.0,
+              "made": 1,
+              "three": 1,
+              "distance": 26.3,
+              "type": "jumper",
+              "game_id": "401910083",
+              "date": "2026-12-02"
+            },
+            {
+              "x": -7.0,
+              "y": 26.0,
+              "made": 0,
+              "three": 1,
+              "distance": 25.4,
+              "type": "jump shot",
+              "game_id": "401910083",
+              "date": "2026-12-02"
+            },
+            {
+              "x": 12.0,
+              "y": 22.0,
+              "made": 1,
+              "three": 1,
+              "distance": 23.7,
+              "type": "jumper",
+              "game_id": "401910083",
+              "date": "2026-12-02"
+            },
+            {
+              "x": 1.0,
+              "y": 8.0,
+              "made": 1,
+              "three": 0,
+              "distance": 6.5,
+              "type": "floater",
+              "game_id": "401910083",
+              "date": "2026-12-02"
+            },
+            {
+              "x": -10.0,
+              "y": 24.0,
+              "made": 0,
+              "three": 1,
+              "distance": 24.6,
+              "type": "jumper",
+              "game_id": "401910083",
+              "date": "2026-12-02"
+            },
+            {
+              "x": -21.0,
+              "y": 15.0,
+              "made": 1,
+              "three": 1,
+              "distance": 24.9,
+              "type": "jumper",
+              "game_id": "401910083",
+              "date": "2026-12-02"
+            },
+            {
+              "x": 1.0,
+              "y": 26.0,
+              "made": 0,
+              "three": 1,
+              "distance": 24.4,
+              "type": "jumper",
+              "game_id": "401910083",
+              "date": "2026-12-02"
+            },
+            {
+              "x": 3.0,
+              "y": 2.0,
+              "made": 0,
+              "three": 0,
+              "distance": 3.0,
+              "type": "layup",
+              "game_id": "401910083",
+              "date": "2026-12-02"
+            },
+            {
+              "x": 10.0,
+              "y": 11.0,
+              "made": 0,
+              "three": 0,
+              "distance": 13.7,
+              "type": "floater",
+              "game_id": "401910083",
+              "date": "2026-12-02"
+            },
+            {
+              "x": 15.0,
+              "y": 21.0,
+              "made": 0,
+              "three": 1,
+              "distance": 24.5,
+              "type": "jumper",
+              "game_id": "401910083",
+              "date": "2026-12-02"
             }
           ],
           "shot_totals": {
-            "made": 14,
-            "attempts": 25
+            "made": 22,
+            "attempts": 47
           }
         },
         {
@@ -13988,6 +14208,412 @@
   ],
   "recent_games": [
     {
+      "game_id": "401910088",
+      "date": "2026-12-02",
+      "season_type": "regular",
+      "away": {
+        "abbr": "TOR",
+        "score": 109
+      },
+      "home": {
+        "abbr": "SA",
+        "score": 120
+      },
+      "lines": [
+        {
+          "player_id": "5149115",
+          "name": "Allen Graves",
+          "team": "TOR",
+          "minutes": 37.0,
+          "points": 25,
+          "rebounds": 8,
+          "assists": 3,
+          "plus_minus": -4,
+          "efficiency": 30
+        },
+        {
+          "player_id": "4432737",
+          "name": "Jaden Bradley",
+          "team": "TOR",
+          "minutes": 13.0,
+          "points": 3,
+          "rebounds": 1,
+          "assists": 1,
+          "plus_minus": -9,
+          "efficiency": 1
+        },
+        {
+          "player_id": "4432586",
+          "name": "Nate Bittle",
+          "team": "TOR",
+          "minutes": 9.0,
+          "points": 0,
+          "rebounds": 0,
+          "assists": 0,
+          "plus_minus": -3,
+          "efficiency": -1
+        }
+      ]
+    },
+    {
+      "game_id": "401910080",
+      "date": "2026-12-02",
+      "season_type": "regular",
+      "away": {
+        "abbr": "NY",
+        "score": 103
+      },
+      "home": {
+        "abbr": "MIL",
+        "score": 114
+      },
+      "lines": [
+        {
+          "player_id": "5082206",
+          "name": "Brayden Burries",
+          "team": "MIL",
+          "minutes": 19.0,
+          "points": 10,
+          "rebounds": 9,
+          "assists": 1,
+          "plus_minus": 1,
+          "efficiency": 20
+        },
+        {
+          "player_id": "5164559",
+          "name": "Nate Ament",
+          "team": "MIL",
+          "minutes": 10.0,
+          "points": 0,
+          "rebounds": 1,
+          "assists": 0,
+          "plus_minus": -4,
+          "efficiency": -3
+        }
+      ]
+    },
+    {
+      "game_id": "401910076",
+      "date": "2026-12-02",
+      "season_type": "regular",
+      "away": {
+        "abbr": "MEM",
+        "score": 89
+      },
+      "home": {
+        "abbr": "DET",
+        "score": 97
+      },
+      "lines": [
+        {
+          "player_id": "4596528",
+          "name": "Lawson Lovering",
+          "team": "MEM",
+          "minutes": 3.0,
+          "points": 2,
+          "rebounds": 0,
+          "assists": 0,
+          "plus_minus": -5,
+          "efficiency": -1
+        }
+      ]
+    },
+    {
+      "game_id": "401910077",
+      "date": "2026-12-02",
+      "season_type": "regular",
+      "away": {
+        "abbr": "DEN",
+        "score": 103
+      },
+      "home": {
+        "abbr": "PHI",
+        "score": 119
+      },
+      "lines": [
+        {
+          "player_id": "4873090",
+          "name": "Labaron Philon Jr.",
+          "team": "PHI",
+          "minutes": 15.0,
+          "points": 6,
+          "rebounds": 3,
+          "assists": 3,
+          "plus_minus": -4,
+          "efficiency": 8
+        },
+        {
+          "player_id": "4698719",
+          "name": "Trevon Brazile",
+          "team": "DEN",
+          "minutes": 16.0,
+          "points": 5,
+          "rebounds": 2,
+          "assists": 0,
+          "plus_minus": -15,
+          "efficiency": 8
+        },
+        {
+          "player_id": "4065813",
+          "name": "Alpha Diallo",
+          "team": "DEN",
+          "minutes": 9.0,
+          "points": 2,
+          "rebounds": 2,
+          "assists": 1,
+          "plus_minus": 0,
+          "efficiency": 4
+        }
+      ]
+    },
+    {
+      "game_id": "401910078",
+      "date": "2026-12-02",
+      "season_type": "regular",
+      "away": {
+        "abbr": "CHA",
+        "score": 99
+      },
+      "home": {
+        "abbr": "BOS",
+        "score": 105
+      },
+      "lines": [
+        {
+          "player_id": "5060701",
+          "name": "Christian Anderson",
+          "team": "CHA",
+          "minutes": 22.0,
+          "points": 4,
+          "rebounds": 5,
+          "assists": 3,
+          "plus_minus": -6,
+          "efficiency": 8
+        }
+      ]
+    },
+    {
+      "game_id": "401910079",
+      "date": "2026-12-02",
+      "season_type": "regular",
+      "away": {
+        "abbr": "ORL",
+        "score": 104
+      },
+      "home": {
+        "abbr": "DAL",
+        "score": 96
+      },
+      "lines": [
+        {
+          "player_id": "4873153",
+          "name": "Morez Johnson Jr.",
+          "team": "DAL",
+          "minutes": 15.0,
+          "points": 10,
+          "rebounds": 3,
+          "assists": 1,
+          "plus_minus": -3,
+          "efficiency": 12
+        }
+      ]
+    },
+    {
+      "game_id": "401910085",
+      "date": "2026-12-02",
+      "season_type": "regular",
+      "away": {
+        "abbr": "IND",
+        "score": 127
+      },
+      "home": {
+        "abbr": "ATL",
+        "score": 119
+      },
+      "lines": [
+        {
+          "player_id": "5105854",
+          "name": "Braden Smith",
+          "team": "IND",
+          "minutes": 26.0,
+          "points": 8,
+          "rebounds": 4,
+          "assists": 11,
+          "plus_minus": -3,
+          "efficiency": 18
+        },
+        {
+          "player_id": "5149077",
+          "name": "Kingston Flemings",
+          "team": "ATL",
+          "minutes": 25.0,
+          "points": 11,
+          "rebounds": 5,
+          "assists": 4,
+          "plus_minus": -26,
+          "efficiency": 14
+        },
+        {
+          "player_id": "5106262",
+          "name": "Zuby Ejiofor",
+          "team": "ATL",
+          "minutes": 17.0,
+          "points": 7,
+          "rebounds": 5,
+          "assists": 4,
+          "plus_minus": 3,
+          "efficiency": 14
+        }
+      ]
+    },
+    {
+      "game_id": "401910081",
+      "date": "2026-12-02",
+      "season_type": "regular",
+      "away": {
+        "abbr": "LAL",
+        "score": 129
+      },
+      "home": {
+        "abbr": "NO",
+        "score": 123
+      },
+      "lines": []
+    },
+    {
+      "game_id": "401910083",
+      "date": "2026-12-02",
+      "season_type": "regular",
+      "away": {
+        "abbr": "SAC",
+        "score": 101
+      },
+      "home": {
+        "abbr": "PHX",
+        "score": 116
+      },
+      "lines": [
+        {
+          "player_id": "5106058",
+          "name": "Emanuel Sharp",
+          "team": "SAC",
+          "minutes": 29.0,
+          "points": 17,
+          "rebounds": 4,
+          "assists": 1,
+          "plus_minus": -3,
+          "efficiency": 19
+        },
+        {
+          "player_id": "5142620",
+          "name": "Darius Acuff Jr.",
+          "team": "SAC",
+          "minutes": 34.0,
+          "points": 23,
+          "rebounds": 3,
+          "assists": 4,
+          "plus_minus": -16,
+          "efficiency": 18
+        },
+        {
+          "player_id": "5041953",
+          "name": "Koa Peat",
+          "team": "PHX",
+          "minutes": 2.0,
+          "points": 0,
+          "rebounds": 1,
+          "assists": 0,
+          "plus_minus": -4,
+          "efficiency": 1
+        }
+      ]
+    },
+    {
+      "game_id": "401910084",
+      "date": "2026-12-02",
+      "season_type": "regular",
+      "away": {
+        "abbr": "MIN",
+        "score": 124
+      },
+      "home": {
+        "abbr": "LAC",
+        "score": 122
+      },
+      "lines": [
+        {
+          "player_id": "5254165",
+          "name": "Keaton Wagler",
+          "team": "LAC",
+          "minutes": 29.0,
+          "points": 29,
+          "rebounds": 3,
+          "assists": 4,
+          "plus_minus": -2,
+          "efficiency": 25
+        },
+        {
+          "player_id": "5075626",
+          "name": "Baba Miller",
+          "team": "LAC",
+          "minutes": 18.0,
+          "points": 4,
+          "rebounds": 6,
+          "assists": 2,
+          "plus_minus": -2,
+          "efficiency": 9
+        }
+      ]
+    },
+    {
+      "game_id": "401910082",
+      "date": "2026-12-02",
+      "season_type": "regular",
+      "away": {
+        "abbr": "BKN",
+        "score": 119
+      },
+      "home": {
+        "abbr": "OKC",
+        "score": 111
+      },
+      "lines": [
+        {
+          "player_id": "5101761",
+          "name": "Mikel Brown Jr.",
+          "team": "BKN",
+          "minutes": 29.0,
+          "points": 24,
+          "rebounds": 6,
+          "assists": 3,
+          "plus_minus": 23,
+          "efficiency": 27
+        },
+        {
+          "player_id": "5174983",
+          "name": "Aday Mara",
+          "team": "OKC",
+          "minutes": 21.0,
+          "points": 12,
+          "rebounds": 8,
+          "assists": 2,
+          "plus_minus": -4,
+          "efficiency": 16
+        },
+        {
+          "player_id": "5241364",
+          "name": "Bennett Stirtz",
+          "team": "OKC",
+          "minutes": 20.0,
+          "points": 6,
+          "rebounds": 2,
+          "assists": 1,
+          "plus_minus": 6,
+          "efficiency": 2
+        }
+      ]
+    },
+    {
       "game_id": "401910075",
       "date": "2026-12-01",
       "season_type": "regular",
@@ -14023,354 +14649,16 @@
           "efficiency": 18
         }
       ]
-    },
-    {
-      "game_id": "401910070",
-      "date": "2026-12-01",
-      "season_type": "regular",
-      "away": {
-        "abbr": "ATL",
-        "score": 100
-      },
-      "home": {
-        "abbr": "MIA",
-        "score": 105
-      },
-      "lines": [
-        {
-          "player_id": "5106262",
-          "name": "Zuby Ejiofor",
-          "team": "ATL",
-          "minutes": 14.0,
-          "points": 6,
-          "rebounds": 5,
-          "assists": 1,
-          "plus_minus": -1,
-          "efficiency": 10
-        },
-        {
-          "player_id": "5107157",
-          "name": "Ryan Conwell",
-          "team": "MIA",
-          "minutes": 23.0,
-          "points": 4,
-          "rebounds": 5,
-          "assists": 2,
-          "plus_minus": -14,
-          "efficiency": 5
-        },
-        {
-          "player_id": "5149077",
-          "name": "Kingston Flemings",
-          "team": "ATL",
-          "minutes": 21.0,
-          "points": 2,
-          "rebounds": 4,
-          "assists": 3,
-          "plus_minus": -9,
-          "efficiency": 1
-        }
-      ]
-    },
-    {
-      "game_id": "401910068",
-      "date": "2026-12-01",
-      "season_type": "regular",
-      "away": {
-        "abbr": "IND",
-        "score": 124
-      },
-      "home": {
-        "abbr": "CLE",
-        "score": 107
-      },
-      "lines": [
-        {
-          "player_id": "5041951",
-          "name": "Meleek Thomas",
-          "team": "CLE",
-          "minutes": 26.0,
-          "points": 11,
-          "rebounds": 2,
-          "assists": 4,
-          "plus_minus": 4,
-          "efficiency": 10
-        }
-      ]
-    },
-    {
-      "game_id": "401910069",
-      "date": "2026-12-01",
-      "season_type": "regular",
-      "away": {
-        "abbr": "MEM",
-        "score": 97
-      },
-      "home": {
-        "abbr": "PHI",
-        "score": 103
-      },
-      "lines": [
-        {
-          "player_id": "4596528",
-          "name": "Lawson Lovering",
-          "team": "MEM",
-          "minutes": 14.0,
-          "points": 2,
-          "rebounds": 3,
-          "assists": 1,
-          "plus_minus": -3,
-          "efficiency": 2
-        },
-        {
-          "player_id": "4873090",
-          "name": "Labaron Philon Jr.",
-          "team": "PHI",
-          "minutes": 4.0,
-          "points": 0,
-          "rebounds": 0,
-          "assists": 0,
-          "plus_minus": -8,
-          "efficiency": 0
-        }
-      ]
-    },
-    {
-      "game_id": "401910074",
-      "date": "2026-12-01",
-      "season_type": "regular",
-      "away": {
-        "abbr": "MIN",
-        "score": 113
-      },
-      "home": {
-        "abbr": "POR",
-        "score": 104
-      },
-      "lines": []
-    },
-    {
-      "game_id": "401910071",
-      "date": "2026-12-01",
-      "season_type": "regular",
-      "away": {
-        "abbr": "NY",
-        "score": 117
-      },
-      "home": {
-        "abbr": "CHI",
-        "score": 123
-      },
-      "lines": []
-    },
-    {
-      "game_id": "401910073",
-      "date": "2026-12-01",
-      "season_type": "regular",
-      "away": {
-        "abbr": "LAC",
-        "score": 104
-      },
-      "home": {
-        "abbr": "PHX",
-        "score": 94
-      },
-      "lines": [
-        {
-          "player_id": "5254165",
-          "name": "Keaton Wagler",
-          "team": "LAC",
-          "minutes": 15.0,
-          "points": 9,
-          "rebounds": 2,
-          "assists": 1,
-          "plus_minus": -1,
-          "efficiency": 9
-        },
-        {
-          "player_id": "5075626",
-          "name": "Baba Miller",
-          "team": "LAC",
-          "minutes": 12.0,
-          "points": 0,
-          "rebounds": 2,
-          "assists": 1,
-          "plus_minus": 1,
-          "efficiency": 1
-        }
-      ]
-    },
-    {
-      "game_id": "401910072",
-      "date": "2026-12-01",
-      "season_type": "regular",
-      "away": {
-        "abbr": "TOR",
-        "score": 114
-      },
-      "home": {
-        "abbr": "HOU",
-        "score": 119
-      },
-      "lines": [
-        {
-          "player_id": "5149115",
-          "name": "Allen Graves",
-          "team": "TOR",
-          "minutes": 29.0,
-          "points": 12,
-          "rebounds": 7,
-          "assists": 0,
-          "plus_minus": -1,
-          "efficiency": 15
-        }
-      ]
-    },
-    {
-      "game_id": "401910067",
-      "date": "2026-11-30",
-      "season_type": "regular",
-      "away": {
-        "abbr": "NO",
-        "score": 113
-      },
-      "home": {
-        "abbr": "SAC",
-        "score": 105
-      },
-      "lines": [
-        {
-          "player_id": "5142620",
-          "name": "Darius Acuff Jr.",
-          "team": "SAC",
-          "minutes": 40.0,
-          "points": 32,
-          "rebounds": 2,
-          "assists": 7,
-          "plus_minus": -9,
-          "efficiency": 30
-        },
-        {
-          "player_id": "5106058",
-          "name": "Emanuel Sharp",
-          "team": "SAC",
-          "minutes": 12.0,
-          "points": 6,
-          "rebounds": 0,
-          "assists": 0,
-          "plus_minus": 0,
-          "efficiency": 7
-        }
-      ]
-    },
-    {
-      "game_id": "401910066",
-      "date": "2026-11-30",
-      "season_type": "regular",
-      "away": {
-        "abbr": "SA",
-        "score": 125
-      },
-      "home": {
-        "abbr": "MIL",
-        "score": 132
-      },
-      "lines": [
-        {
-          "player_id": "5082206",
-          "name": "Brayden Burries",
-          "team": "MIL",
-          "minutes": 15.0,
-          "points": 7,
-          "rebounds": 5,
-          "assists": 3,
-          "plus_minus": 4,
-          "efficiency": 11
-        },
-        {
-          "player_id": "5164559",
-          "name": "Nate Ament",
-          "team": "MIL",
-          "minutes": 16.0,
-          "points": 0,
-          "rebounds": 2,
-          "assists": 1,
-          "plus_minus": 9,
-          "efficiency": 3
-        },
-        {
-          "player_id": "5105809",
-          "name": "Tarris Reed Jr.",
-          "team": "SA",
-          "minutes": 9.0,
-          "points": 0,
-          "rebounds": 3,
-          "assists": 0,
-          "plus_minus": -6,
-          "efficiency": 3
-        },
-        {
-          "player_id": "5107968",
-          "name": "Ja'Kobi Gillespie",
-          "team": "SA",
-          "minutes": 3.0,
-          "points": 0,
-          "rebounds": 0,
-          "assists": 0,
-          "plus_minus": -6,
-          "efficiency": -1
-        }
-      ]
-    },
-    {
-      "game_id": "401910065",
-      "date": "2026-11-30",
-      "season_type": "regular",
-      "away": {
-        "abbr": "BOS",
-        "score": 125
-      },
-      "home": {
-        "abbr": "DAL",
-        "score": 101
-      },
-      "lines": [
-        {
-          "player_id": "4873153",
-          "name": "Morez Johnson Jr.",
-          "team": "DAL",
-          "minutes": 23.0,
-          "points": 8,
-          "rebounds": 4,
-          "assists": 2,
-          "plus_minus": -1,
-          "efficiency": 10
-        }
-      ]
-    },
-    {
-      "game_id": "401910064",
-      "date": "2026-11-30",
-      "season_type": "regular",
-      "away": {
-        "abbr": "LAL",
-        "score": 105
-      },
-      "home": {
-        "abbr": "HOU",
-        "score": 110
-      },
-      "lines": []
     }
   ],
   "totals": {
-    "games": 378,
+    "games": 389,
     "games_by_type": {
-      "regular": 311,
+      "regular": 322,
       "preseason": 67
     },
     "players": 662,
-    "shots": 66595,
+    "shots": 68531,
     "weeks": 10
   }
 }
