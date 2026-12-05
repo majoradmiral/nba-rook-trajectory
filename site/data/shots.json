@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-04T21:04:04+00:00",
+  "generated_at": "2026-12-05T20:46:22+00:00",
   "season_year": 2027,
   "season_label": "2026-27",
   "scope": "rookies",
   "totals": {
-    "games": 392,
-    "games_with_shots": 350,
+    "games": 394,
+    "games_with_shots": 352,
     "players": 73,
     "players_with_shots": 68,
-    "shots": 5829,
-    "made": 2537,
+    "shots": 5846,
+    "made": 2542,
     "weeks": 10
   },
   "weeks": [
@@ -129,8 +129,8 @@
       "season_types": [
         "regular"
       ],
-      "games": 29,
-      "shots": 373,
+      "games": 31,
+      "shots": 390,
       "players": 28
     }
   ],
@@ -6014,6 +6014,36 @@
       },
       "shots": 18,
       "players": 1
+    },
+    {
+      "game_id": "401909450",
+      "date": "2026-12-04",
+      "season_type": "regular",
+      "away": {
+        "abbr": "PHI",
+        "score": 98
+      },
+      "home": {
+        "abbr": "ATL",
+        "score": 107
+      },
+      "shots": 11,
+      "players": 2
+    },
+    {
+      "game_id": "401909451",
+      "date": "2026-12-04",
+      "season_type": "regular",
+      "away": {
+        "abbr": "SA",
+        "score": 129
+      },
+      "home": {
+        "abbr": "DAL",
+        "score": 122
+      },
+      "shots": 6,
+      "players": 1
     }
   ],
   "players": [
@@ -6486,29 +6516,29 @@
       "position": "G",
       "is_rookie": 1,
       "rank": 15,
-      "games": 26,
-      "minutes": 19.15,
-      "points": 6.65,
-      "rebounds": 2.27,
-      "assists": 3.54,
-      "plus_minus": -0.81,
-      "shots": 154,
-      "made": 67,
+      "games": 27,
+      "minutes": 19.59,
+      "points": 6.56,
+      "rebounds": 2.41,
+      "assists": 3.74,
+      "plus_minus": -0.85,
+      "shots": 161,
+      "made": 69,
       "zones": {
         "rim": {
-          "made": 36,
-          "attempts": 68,
-          "pct": 0.5294
+          "made": 37,
+          "attempts": 73,
+          "pct": 0.5068
         },
         "mid": {
-          "made": 15,
-          "attempts": 37,
-          "pct": 0.4054
+          "made": 16,
+          "attempts": 38,
+          "pct": 0.4211
         },
         "three": {
           "made": 16,
-          "attempts": 49,
-          "pct": 0.3265
+          "attempts": 50,
+          "pct": 0.32
         }
       }
     },
@@ -6579,45 +6609,12 @@
       }
     },
     {
-      "player_id": "4873153",
-      "name": "Morez Johnson Jr.",
-      "team": "DAL",
-      "position": "F",
-      "is_rookie": 1,
-      "rank": 18,
-      "games": 23,
-      "minutes": 16.78,
-      "points": 6.09,
-      "rebounds": 4.57,
-      "assists": 1.43,
-      "plus_minus": -1.09,
-      "shots": 121,
-      "made": 54,
-      "zones": {
-        "rim": {
-          "made": 41,
-          "attempts": 75,
-          "pct": 0.5467
-        },
-        "mid": {
-          "made": 7,
-          "attempts": 19,
-          "pct": 0.3684
-        },
-        "three": {
-          "made": 6,
-          "attempts": 27,
-          "pct": 0.2222
-        }
-      }
-    },
-    {
       "player_id": "4698719",
       "name": "Trevon Brazile",
       "team": "DEN",
       "position": "F",
       "is_rookie": 1,
-      "rank": 19,
+      "rank": 18,
       "games": 25,
       "minutes": 17.52,
       "points": 6.36,
@@ -6641,6 +6638,39 @@
           "made": 19,
           "attempts": 44,
           "pct": 0.4318
+        }
+      }
+    },
+    {
+      "player_id": "4873153",
+      "name": "Morez Johnson Jr.",
+      "team": "DAL",
+      "position": "F",
+      "is_rookie": 1,
+      "rank": 19,
+      "games": 24,
+      "minutes": 16.67,
+      "points": 6.0,
+      "rebounds": 4.46,
+      "assists": 1.42,
+      "plus_minus": -0.67,
+      "shots": 127,
+      "made": 56,
+      "zones": {
+        "rim": {
+          "made": 43,
+          "attempts": 80,
+          "pct": 0.5375
+        },
+        "mid": {
+          "made": 7,
+          "attempts": 19,
+          "pct": 0.3684
+        },
+        "three": {
+          "made": 6,
+          "attempts": 28,
+          "pct": 0.2143
         }
       }
     },
@@ -6750,19 +6780,19 @@
       "position": "F",
       "is_rookie": 1,
       "rank": 23,
-      "games": 25,
-      "minutes": 10.84,
-      "points": 4.44,
-      "rebounds": 2.84,
-      "assists": 1.04,
-      "plus_minus": 2.08,
-      "shots": 82,
-      "made": 40,
+      "games": 26,
+      "minutes": 11.19,
+      "points": 4.35,
+      "rebounds": 2.88,
+      "assists": 1.12,
+      "plus_minus": 2.69,
+      "shots": 86,
+      "made": 41,
       "zones": {
         "rim": {
-          "made": 30,
-          "attempts": 52,
-          "pct": 0.5769
+          "made": 31,
+          "attempts": 55,
+          "pct": 0.5636
         },
         "mid": {
           "made": 0,
@@ -6771,8 +6801,8 @@
         },
         "three": {
           "made": 10,
-          "attempts": 29,
-          "pct": 0.3448
+          "attempts": 30,
+          "pct": 0.3333
         }
       }
     },
@@ -7113,12 +7143,12 @@
       "position": "C",
       "is_rookie": 1,
       "rank": 34,
-      "games": 28,
-      "minutes": 6.25,
-      "points": 1.68,
-      "rebounds": 3.11,
-      "assists": 0.32,
-      "plus_minus": -1.14,
+      "games": 29,
+      "minutes": 6.03,
+      "points": 1.62,
+      "rebounds": 3.0,
+      "assists": 0.31,
+      "plus_minus": -1.1,
       "shots": 32,
       "made": 16,
       "zones": {
@@ -7140,45 +7170,12 @@
       }
     },
     {
-      "player_id": "4873090",
-      "name": "Labaron Philon Jr.",
-      "team": "PHI",
-      "position": "G",
-      "is_rookie": 1,
-      "rank": 35,
-      "games": 27,
-      "minutes": 8.44,
-      "points": 3.26,
-      "rebounds": 0.85,
-      "assists": 1.22,
-      "plus_minus": -3.37,
-      "shots": 90,
-      "made": 34,
-      "zones": {
-        "rim": {
-          "made": 10,
-          "attempts": 24,
-          "pct": 0.4167
-        },
-        "mid": {
-          "made": 12,
-          "attempts": 28,
-          "pct": 0.4286
-        },
-        "three": {
-          "made": 12,
-          "attempts": 38,
-          "pct": 0.3158
-        }
-      }
-    },
-    {
       "player_id": "5176517",
       "name": "Michael Ajayi",
       "team": "CHA",
       "position": "F",
       "is_rookie": 1,
-      "rank": 36,
+      "rank": 35,
       "games": 6,
       "minutes": 7.5,
       "points": 2.0,
@@ -7202,6 +7199,39 @@
           "made": 3,
           "attempts": 7,
           "pct": 0.4286
+        }
+      }
+    },
+    {
+      "player_id": "4873090",
+      "name": "Labaron Philon Jr.",
+      "team": "PHI",
+      "position": "G",
+      "is_rookie": 1,
+      "rank": 36,
+      "games": 28,
+      "minutes": 8.14,
+      "points": 3.14,
+      "rebounds": 0.82,
+      "assists": 1.18,
+      "plus_minus": -3.25,
+      "shots": 90,
+      "made": 34,
+      "zones": {
+        "rim": {
+          "made": 10,
+          "attempts": 24,
+          "pct": 0.4167
+        },
+        "mid": {
+          "made": 12,
+          "attempts": 28,
+          "pct": 0.4286
+        },
+        "three": {
+          "made": 12,
+          "attempts": 38,
+          "pct": 0.3158
         }
       }
     },
@@ -7476,12 +7506,12 @@
       "position": "F",
       "is_rookie": 1,
       "rank": 45,
-      "games": 18,
-      "minutes": 5.17,
-      "points": 2.5,
-      "rebounds": 1.11,
-      "assists": 0.22,
-      "plus_minus": 1.22,
+      "games": 19,
+      "minutes": 4.89,
+      "points": 2.37,
+      "rebounds": 1.05,
+      "assists": 0.21,
+      "plus_minus": 1.16,
       "shots": 28,
       "made": 15,
       "zones": {
@@ -90033,6 +90063,244 @@
       "period": 4,
       "clock": "6:27",
       "description": "Darryn Peterson misses driving floating jump shot"
+    },
+    {
+      "player_id": "5149077",
+      "game_id": "401909450",
+      "date": "2026-12-04",
+      "x": 0.0,
+      "y": 1.0,
+      "made": 0,
+      "three": 0,
+      "distance": 0.6,
+      "type": "layup",
+      "period": 1,
+      "clock": "11:45",
+      "description": "Kingston Flemings misses driving layup"
+    },
+    {
+      "player_id": "5149077",
+      "game_id": "401909450",
+      "date": "2026-12-04",
+      "x": 2.0,
+      "y": 1.0,
+      "made": 1,
+      "three": 0,
+      "distance": 2.1,
+      "type": "layup",
+      "period": 1,
+      "clock": "5:20",
+      "description": "Kingston Flemings makes driving layup"
+    },
+    {
+      "player_id": "5149077",
+      "game_id": "401909450",
+      "date": "2026-12-04",
+      "x": -24.0,
+      "y": 4.0,
+      "made": 0,
+      "three": 1,
+      "distance": 24.1,
+      "type": "jumper",
+      "period": 1,
+      "clock": "4:37",
+      "description": "Kingston Flemings misses 24-foot three point jumper"
+    },
+    {
+      "player_id": "5149077",
+      "game_id": "401909450",
+      "date": "2026-12-04",
+      "x": -11.0,
+      "y": 11.0,
+      "made": 1,
+      "three": 0,
+      "distance": 14.5,
+      "type": "jump shot",
+      "period": 2,
+      "clock": "9:11",
+      "description": "Kingston Flemings makes 15-foot pullup jump shot"
+    },
+    {
+      "player_id": "5149077",
+      "game_id": "401909450",
+      "date": "2026-12-04",
+      "x": 0.0,
+      "y": 1.0,
+      "made": 0,
+      "three": 0,
+      "distance": 0.6,
+      "type": "layup",
+      "period": 2,
+      "clock": "8:06",
+      "description": "Adem Bona blocks Kingston Flemings's driving layup"
+    },
+    {
+      "player_id": "5149077",
+      "game_id": "401909450",
+      "date": "2026-12-04",
+      "x": -2.0,
+      "y": 1.0,
+      "made": 0,
+      "three": 0,
+      "distance": 2.1,
+      "type": "layup",
+      "period": 3,
+      "clock": "7:04",
+      "description": "Kingston Flemings misses driving layup"
+    },
+    {
+      "player_id": "5149077",
+      "game_id": "401909450",
+      "date": "2026-12-04",
+      "x": 4.0,
+      "y": 2.0,
+      "made": 0,
+      "three": 0,
+      "distance": 4.0,
+      "type": "layup",
+      "period": 4,
+      "clock": "9:27",
+      "description": "Adem Bona blocks Kingston Flemings 's 4-foot running layup"
+    },
+    {
+      "player_id": "5106262",
+      "game_id": "401909450",
+      "date": "2026-12-04",
+      "x": 0.0,
+      "y": 1.0,
+      "made": 0,
+      "three": 0,
+      "distance": 0.6,
+      "type": "layup",
+      "period": 1,
+      "clock": "1:48",
+      "description": "Zuby Ejiofor misses layup"
+    },
+    {
+      "player_id": "5106262",
+      "game_id": "401909450",
+      "date": "2026-12-04",
+      "x": 0.0,
+      "y": 2.0,
+      "made": 0,
+      "three": 0,
+      "distance": 0.4,
+      "type": "dunk",
+      "period": 3,
+      "clock": "1:34",
+      "description": "Joel Embiid blocks Zuby Ejiofor 's 1-foot dunk"
+    },
+    {
+      "player_id": "5106262",
+      "game_id": "401909450",
+      "date": "2026-12-04",
+      "x": 16.0,
+      "y": 20.0,
+      "made": 0,
+      "three": 1,
+      "distance": 24.4,
+      "type": "jumper",
+      "period": 3,
+      "clock": "45.1",
+      "description": "Zuby Ejiofor misses 25-foot three point jumper"
+    },
+    {
+      "player_id": "5106262",
+      "game_id": "401909450",
+      "date": "2026-12-04",
+      "x": 0.0,
+      "y": 7.0,
+      "made": 1,
+      "three": 0,
+      "distance": 5.4,
+      "type": "floater",
+      "period": 4,
+      "clock": "9:57",
+      "description": "Zuby Ejiofor makes 6-foot driving floating jump shot (Aaron Wiggins assists)"
+    },
+    {
+      "player_id": "4873153",
+      "game_id": "401909451",
+      "date": "2026-12-04",
+      "x": 4.0,
+      "y": 1.0,
+      "made": 0,
+      "three": 0,
+      "distance": 4.0,
+      "type": "jump shot",
+      "period": 1,
+      "clock": "9.0",
+      "description": "Julian Champagnie blocks Morez Johnson Jr. 's 4-foot turnaround jump shot"
+    },
+    {
+      "player_id": "4873153",
+      "game_id": "401909451",
+      "date": "2026-12-04",
+      "x": -2.0,
+      "y": 5.0,
+      "made": 0,
+      "three": 0,
+      "distance": 4.0,
+      "type": "hook shot",
+      "period": 2,
+      "clock": "6:34",
+      "description": "Morez Johnson Jr. misses 4-foot hook shot"
+    },
+    {
+      "player_id": "4873153",
+      "game_id": "401909451",
+      "date": "2026-12-04",
+      "x": 1.0,
+      "y": 1.0,
+      "made": 1,
+      "three": 0,
+      "distance": 1.1,
+      "type": "layup",
+      "period": 2,
+      "clock": "5:29",
+      "description": "Morez Johnson Jr. makes layup (Santi Aldama assists)"
+    },
+    {
+      "player_id": "4873153",
+      "game_id": "401909451",
+      "date": "2026-12-04",
+      "x": -16.0,
+      "y": 20.0,
+      "made": 0,
+      "three": 1,
+      "distance": 24.4,
+      "type": "jumper",
+      "period": 2,
+      "clock": "32.8",
+      "description": "Morez Johnson Jr. misses 25-foot three point jumper"
+    },
+    {
+      "player_id": "4873153",
+      "game_id": "401909451",
+      "date": "2026-12-04",
+      "x": 2.0,
+      "y": 2.0,
+      "made": 1,
+      "three": 0,
+      "distance": 2.0,
+      "type": "layup",
+      "period": 4,
+      "clock": "9:48",
+      "description": "Morez Johnson Jr. makes running layup (P.J. Washington assists)"
+    },
+    {
+      "player_id": "4873153",
+      "game_id": "401909451",
+      "date": "2026-12-04",
+      "x": 1.0,
+      "y": 4.0,
+      "made": 0,
+      "three": 0,
+      "distance": 2.6,
+      "type": "hook shot",
+      "period": 4,
+      "clock": "7:58",
+      "description": "Morez Johnson Jr. misses 3-foot hook shot"
     }
   ]
 }
