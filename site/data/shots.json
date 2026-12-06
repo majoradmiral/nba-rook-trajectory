@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T20:46:22+00:00",
+  "generated_at": "2026-12-06T20:46:56+00:00",
   "season_year": 2027,
   "season_label": "2026-27",
   "scope": "rookies",
   "totals": {
-    "games": 394,
+    "games": 396,
     "games_with_shots": 352,
     "players": 73,
     "players_with_shots": 68,
@@ -129,7 +129,7 @@
       "season_types": [
         "regular"
       ],
-      "games": 31,
+      "games": 33,
       "shots": 390,
       "players": 28
     }
@@ -6044,6 +6044,36 @@
       },
       "shots": 6,
       "players": 1
+    },
+    {
+      "game_id": "401909452",
+      "date": "2026-12-05",
+      "season_type": "regular",
+      "away": {
+        "abbr": "BOS",
+        "score": 117
+      },
+      "home": {
+        "abbr": "DET",
+        "score": 103
+      },
+      "shots": 0,
+      "players": 0
+    },
+    {
+      "game_id": "401909453",
+      "date": "2026-12-05",
+      "season_type": "regular",
+      "away": {
+        "abbr": "MEM",
+        "score": 102
+      },
+      "home": {
+        "abbr": "POR",
+        "score": 88
+      },
+      "shots": 0,
+      "players": 0
     }
   ],
   "players": [
@@ -7275,11 +7305,11 @@
       "position": "G",
       "is_rookie": 1,
       "rank": 38,
-      "games": 14,
-      "minutes": 5.29,
-      "points": 3.71,
-      "rebounds": 0.29,
-      "assists": 0.93,
+      "games": 15,
+      "minutes": 4.93,
+      "points": 3.47,
+      "rebounds": 0.27,
+      "assists": 0.87,
       "plus_minus": 0.07,
       "shots": 40,
       "made": 20,
@@ -7308,12 +7338,12 @@
       "position": "F",
       "is_rookie": 1,
       "rank": 39,
-      "games": 24,
-      "minutes": 5.62,
-      "points": 2.17,
-      "rebounds": 2.04,
-      "assists": 0.25,
-      "plus_minus": -2.33,
+      "games": 25,
+      "minutes": 5.4,
+      "points": 2.08,
+      "rebounds": 1.96,
+      "assists": 0.24,
+      "plus_minus": -2.24,
       "shots": 57,
       "made": 23,
       "zones": {
@@ -8061,45 +8091,12 @@
       }
     },
     {
-      "player_id": "4596528",
-      "name": "Lawson Lovering",
-      "team": "MEM",
-      "position": "C",
-      "is_rookie": 1,
-      "rank": 62,
-      "games": 9,
-      "minutes": 5.78,
-      "points": 0.78,
-      "rebounds": 1.0,
-      "assists": 0.22,
-      "plus_minus": -0.67,
-      "shots": 7,
-      "made": 3,
-      "zones": {
-        "rim": {
-          "made": 2,
-          "attempts": 6,
-          "pct": 0.3333
-        },
-        "mid": {
-          "made": 1,
-          "attempts": 1,
-          "pct": 1.0
-        },
-        "three": {
-          "made": 0,
-          "attempts": 0,
-          "pct": 0.0
-        }
-      }
-    },
-    {
       "player_id": "5061585",
       "name": "Isaiah Evans",
       "team": "MIN",
       "position": "F",
       "is_rookie": 1,
-      "rank": 63,
+      "rank": 62,
       "games": 29,
       "minutes": 3.62,
       "points": 1.45,
@@ -8123,6 +8120,39 @@
           "made": 9,
           "attempts": 32,
           "pct": 0.2812
+        }
+      }
+    },
+    {
+      "player_id": "4596528",
+      "name": "Lawson Lovering",
+      "team": "MEM",
+      "position": "C",
+      "is_rookie": 1,
+      "rank": 63,
+      "games": 10,
+      "minutes": 5.4,
+      "points": 0.7,
+      "rebounds": 1.0,
+      "assists": 0.2,
+      "plus_minus": -0.9,
+      "shots": 7,
+      "made": 3,
+      "zones": {
+        "rim": {
+          "made": 2,
+          "attempts": 6,
+          "pct": 0.3333
+        },
+        "mid": {
+          "made": 1,
+          "attempts": 1,
+          "pct": 1.0
+        },
+        "three": {
+          "made": 0,
+          "attempts": 0,
+          "pct": 0.0
         }
       }
     },
