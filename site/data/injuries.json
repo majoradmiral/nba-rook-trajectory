@@ -1,174 +1,21 @@
 {
-  "generated_at": "2026-12-06T20:46:57+00:00",
+  "generated_at": "2026-12-08T02:25:27+00:00",
   "season_year": 2027,
   "season_label": "2026-27",
   "window_days": 21,
-  "window_start": "2026-11-15",
-  "window_end": "2026-12-05",
+  "window_start": "2026-11-16",
+  "window_end": "2026-12-06",
   "source": "ESPN injuries feed + ESPN box scores",
   "source_error": null,
   "efficiency_formula": "PTS + REB + AST + STL + BLK \u2212 missed FG \u2212 missed FT \u2212 TOV",
   "eff_delta_note": "Team EFF while absent minus team EFF while active. Negative means the team was worse without the player; positive means it was better.",
   "totals": {
-    "players": 15,
-    "reported_injuries": 7,
+    "players": 14,
+    "reported_injuries": 6,
     "active_out": 4,
-    "missed_games": 92
+    "missed_games": 81
   },
   "players": [
-    {
-      "player_id": "5279129",
-      "name": "Sergio de Larrea",
-      "team": "DAL",
-      "position": "F",
-      "injury": {
-        "player_id": "5279129",
-        "name": "Sergio de Larrea",
-        "team": "DAL",
-        "status": "Out",
-        "status_abbr": "OUT",
-        "body_part": "Knee",
-        "category": "Lower body",
-        "detail": "Strain",
-        "side": "Right",
-        "comment": "De Larrea (knee) is out for Friday's game against the Suns.",
-        "report_date": "2026-11-26",
-        "return_date": "2026-12-14"
-      },
-      "history": [
-        {
-          "status": "Out",
-          "body_part": "Knee",
-          "category": "Lower body",
-          "report_date": "2026-11-26",
-          "return_date": "2026-12-14"
-        }
-      ],
-      "availability": {
-        "team_games": 9,
-        "games_played": 0,
-        "games_missed": 9,
-        "pct": 0.0
-      },
-      "efficiency": {
-        "player_eff": null,
-        "team_with": null,
-        "team_without": 130.11,
-        "delta": null,
-        "plus_minus": null
-      },
-      "recent_games": [
-        {
-          "game_id": "401909451",
-          "date": "2026-12-04",
-          "opponent": "SA",
-          "venue": "vs",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": "Out"
-        },
-        {
-          "game_id": "401910079",
-          "date": "2026-12-02",
-          "opponent": "ORL",
-          "venue": "vs",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": "Out"
-        },
-        {
-          "game_id": "401910065",
-          "date": "2026-11-30",
-          "opponent": "BOS",
-          "venue": "vs",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": "Out"
-        },
-        {
-          "game_id": "401909332",
-          "date": "2026-11-27",
-          "opponent": "PHX",
-          "venue": "@",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": "Out"
-        },
-        {
-          "game_id": "401909316",
-          "date": "2026-11-24",
-          "opponent": "DEN",
-          "venue": "@",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
-        },
-        {
-          "game_id": "401910033",
-          "date": "2026-11-22",
-          "opponent": "UTAH",
-          "venue": "@",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
-        },
-        {
-          "game_id": "401910025",
-          "date": "2026-11-21",
-          "opponent": "LAC",
-          "venue": "vs",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
-        },
-        {
-          "game_id": "401910016",
-          "date": "2026-11-18",
-          "opponent": "GS",
-          "venue": "vs",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
-        },
-        {
-          "game_id": "401909989",
-          "date": "2026-11-15",
-          "opponent": "BOS",
-          "venue": "@",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
-        }
-      ],
-      "streaks": [
-        {
-          "start": "2026-11-15",
-          "end": "2026-12-04",
-          "games": 9,
-          "cause": "Knee",
-          "category": "Lower body",
-          "status": "Out"
-        }
-      ]
-    },
     {
       "player_id": "5095151",
       "name": "Caleb Wilson",
@@ -318,6 +165,148 @@
           "games": 9,
           "cause": "Hand",
           "category": "Upper body",
+          "status": "Out"
+        }
+      ]
+    },
+    {
+      "player_id": "5279129",
+      "name": "Sergio de Larrea",
+      "team": "DAL",
+      "position": "F",
+      "injury": {
+        "player_id": "5279129",
+        "name": "Sergio de Larrea",
+        "team": "DAL",
+        "status": "Out",
+        "status_abbr": "OUT",
+        "body_part": "Knee",
+        "category": "Lower body",
+        "detail": "Strain",
+        "side": "Right",
+        "comment": "De Larrea (knee) is out for Friday's game against the Suns.",
+        "report_date": "2026-11-26",
+        "return_date": "2026-12-14"
+      },
+      "history": [
+        {
+          "status": "Out",
+          "body_part": "Knee",
+          "category": "Lower body",
+          "report_date": "2026-11-26",
+          "return_date": "2026-12-14"
+        }
+      ],
+      "availability": {
+        "team_games": 8,
+        "games_played": 0,
+        "games_missed": 8,
+        "pct": 0.0
+      },
+      "efficiency": {
+        "player_eff": null,
+        "team_with": null,
+        "team_without": 133.62,
+        "delta": null,
+        "plus_minus": null
+      },
+      "recent_games": [
+        {
+          "game_id": "401909451",
+          "date": "2026-12-04",
+          "opponent": "SA",
+          "venue": "vs",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": "Out"
+        },
+        {
+          "game_id": "401910079",
+          "date": "2026-12-02",
+          "opponent": "ORL",
+          "venue": "vs",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": "Out"
+        },
+        {
+          "game_id": "401910065",
+          "date": "2026-11-30",
+          "opponent": "BOS",
+          "venue": "vs",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": "Out"
+        },
+        {
+          "game_id": "401909332",
+          "date": "2026-11-27",
+          "opponent": "PHX",
+          "venue": "@",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": "Out"
+        },
+        {
+          "game_id": "401909316",
+          "date": "2026-11-24",
+          "opponent": "DEN",
+          "venue": "@",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": ""
+        },
+        {
+          "game_id": "401910033",
+          "date": "2026-11-22",
+          "opponent": "UTAH",
+          "venue": "@",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": ""
+        },
+        {
+          "game_id": "401910025",
+          "date": "2026-11-21",
+          "opponent": "LAC",
+          "venue": "vs",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": ""
+        },
+        {
+          "game_id": "401910016",
+          "date": "2026-11-18",
+          "opponent": "GS",
+          "venue": "vs",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": ""
+        }
+      ],
+      "streaks": [
+        {
+          "start": "2026-11-18",
+          "end": "2026-12-04",
+          "games": 8,
+          "cause": "Knee",
+          "category": "Lower body",
           "status": "Out"
         }
       ]
@@ -526,19 +515,30 @@
         }
       ],
       "availability": {
-        "team_games": 8,
+        "team_games": 9,
         "games_played": 4,
-        "games_missed": 4,
-        "pct": 50.0
+        "games_missed": 5,
+        "pct": 44.4
       },
       "efficiency": {
         "player_eff": 8.0,
         "team_with": 140.75,
-        "team_without": 119.0,
-        "delta": -21.75,
+        "team_without": 116.0,
+        "delta": -24.75,
         "plus_minus": 1.0
       },
       "recent_games": [
+        {
+          "game_id": "401937098",
+          "date": "2026-12-06",
+          "opponent": "ORL",
+          "venue": "vs",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": "Out"
+        },
         {
           "game_id": "401910087",
           "date": "2026-12-03",
@@ -631,175 +631,11 @@
       "streaks": [
         {
           "start": "2026-11-25",
-          "end": "2026-12-03",
-          "games": 4,
+          "end": "2026-12-06",
+          "games": 5,
           "cause": "Foot",
           "category": "Lower body",
           "status": "Out"
-        }
-      ]
-    },
-    {
-      "player_id": "4683730",
-      "name": "Jaden Akins",
-      "team": "NY",
-      "position": "G",
-      "injury": {
-        "player_id": "4683730",
-        "name": "Jaden Akins",
-        "team": "NY",
-        "status": "Day-To-Day",
-        "status_abbr": "GTD",
-        "body_part": "Ankle",
-        "category": "Lower body",
-        "detail": "",
-        "side": "Right",
-        "comment": "",
-        "report_date": "2026-12-05",
-        "return_date": "2026-12-06"
-      },
-      "history": [
-        {
-          "status": "Day-To-Day",
-          "body_part": "Ankle",
-          "category": "Lower body",
-          "report_date": "2026-12-05",
-          "return_date": "2026-12-06"
-        }
-      ],
-      "availability": {
-        "team_games": 10,
-        "games_played": 0,
-        "games_missed": 10,
-        "pct": 0.0
-      },
-      "efficiency": {
-        "player_eff": null,
-        "team_with": null,
-        "team_without": 128.3,
-        "delta": null,
-        "plus_minus": null
-      },
-      "recent_games": [
-        {
-          "game_id": "401910080",
-          "date": "2026-12-02",
-          "opponent": "MIL",
-          "venue": "@",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
-        },
-        {
-          "game_id": "401910071",
-          "date": "2026-12-01",
-          "opponent": "CHI",
-          "venue": "@",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
-        },
-        {
-          "game_id": "401910056",
-          "date": "2026-11-29",
-          "opponent": "ATL",
-          "venue": "vs",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
-        },
-        {
-          "game_id": "401909326",
-          "date": "2026-11-27",
-          "opponent": "MIA",
-          "venue": "vs",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
-        },
-        {
-          "game_id": "401909319",
-          "date": "2026-11-25",
-          "opponent": "CLE",
-          "venue": "vs",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
-        },
-        {
-          "game_id": "401910034",
-          "date": "2026-11-22",
-          "opponent": "IND",
-          "venue": "vs",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
-        },
-        {
-          "game_id": "401910024",
-          "date": "2026-11-21",
-          "opponent": "POR",
-          "venue": "vs",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
-        },
-        {
-          "game_id": "401910021",
-          "date": "2026-11-19",
-          "opponent": "MIN",
-          "venue": "@",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
-        },
-        {
-          "game_id": "401910002",
-          "date": "2026-11-17",
-          "opponent": "TOR",
-          "venue": "@",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
-        },
-        {
-          "game_id": "401909990",
-          "date": "2026-11-15",
-          "opponent": "TOR",
-          "venue": "@",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
-        }
-      ],
-      "streaks": [
-        {
-          "start": "2026-11-15",
-          "end": "2026-12-02",
-          "games": 10,
-          "cause": "Unreported absence",
-          "category": "Unreported absence",
-          "status": "Unreported"
         }
       ]
     },
@@ -840,11 +676,22 @@
       "efficiency": {
         "player_eff": null,
         "team_with": null,
-        "team_without": 125.0,
+        "team_without": 126.0,
         "delta": null,
         "plus_minus": null
       },
       "recent_games": [
+        {
+          "game_id": "401937099",
+          "date": "2026-12-06",
+          "opponent": "NY",
+          "venue": "@",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": "Suspension"
+        },
         {
           "game_id": "401910086",
           "date": "2026-12-03",
@@ -932,23 +779,12 @@
           "efficiency": 0.0,
           "plus_minus": 0,
           "injury_status": ""
-        },
-        {
-          "game_id": "401909991",
-          "date": "2026-11-15",
-          "opponent": "HOU",
-          "venue": "vs",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
         }
       ],
       "streaks": [
         {
-          "start": "2026-11-15",
-          "end": "2026-12-03",
+          "start": "2026-11-16",
+          "end": "2026-12-06",
           "games": 9,
           "cause": "Suspension",
           "category": "Illness",
@@ -1096,19 +932,30 @@
       "injury": null,
       "history": [],
       "availability": {
-        "team_games": 9,
+        "team_games": 10,
         "games_played": 2,
-        "games_missed": 7,
-        "pct": 22.2
+        "games_missed": 8,
+        "pct": 20.0
       },
       "efficiency": {
         "player_eff": -0.5,
         "team_with": 110.0,
-        "team_without": 134.14,
-        "delta": 24.14,
+        "team_without": 136.38,
+        "delta": 26.38,
         "plus_minus": -0.5
       },
       "recent_games": [
+        {
+          "game_id": "401937102",
+          "date": "2026-12-06",
+          "opponent": "SAC",
+          "venue": "vs",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": ""
+        },
         {
           "game_id": "401910077",
           "date": "2026-12-02",
@@ -1220,8 +1067,8 @@
         },
         {
           "start": "2026-12-02",
-          "end": "2026-12-02",
-          "games": 1,
+          "end": "2026-12-06",
+          "games": 2,
           "cause": "Unreported absence",
           "category": "Unreported absence",
           "status": "Unreported"
@@ -1244,11 +1091,22 @@
       "efficiency": {
         "player_eff": 7.0,
         "team_with": 122.33,
-        "team_without": 133.33,
-        "delta": 11.0,
+        "team_without": 131.67,
+        "delta": 9.34,
         "plus_minus": 0.33
       },
       "recent_games": [
+        {
+          "game_id": "401937101",
+          "date": "2026-12-06",
+          "opponent": "LAL",
+          "venue": "vs",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": ""
+        },
         {
           "game_id": "401910082",
           "date": "2026-12-02",
@@ -1336,24 +1194,13 @@
           "efficiency": 0.0,
           "plus_minus": 0,
           "injury_status": ""
-        },
-        {
-          "game_id": "401909993",
-          "date": "2026-11-15",
-          "opponent": "SAC",
-          "venue": "@",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
         }
       ],
       "streaks": [
         {
-          "start": "2026-11-15",
+          "start": "2026-11-18",
           "end": "2026-11-20",
-          "games": 3,
+          "games": 2,
           "cause": "Unreported absence",
           "category": "Unreported absence",
           "status": "Unreported"
@@ -1368,8 +1215,8 @@
         },
         {
           "start": "2026-11-30",
-          "end": "2026-12-02",
-          "games": 2,
+          "end": "2026-12-06",
+          "games": 3,
           "cause": "Unreported absence",
           "category": "Unreported absence",
           "status": "Unreported"
@@ -1390,13 +1237,24 @@
         "pct": 44.4
       },
       "efficiency": {
-        "player_eff": 24.5,
-        "team_with": 139.0,
+        "player_eff": 23.0,
+        "team_with": 136.5,
         "team_without": 122.2,
-        "delta": -16.8,
-        "plus_minus": 7.5
+        "delta": -14.3,
+        "plus_minus": 1.75
       },
       "recent_games": [
+        {
+          "game_id": "401937101",
+          "date": "2026-12-06",
+          "opponent": "LAL",
+          "venue": "vs",
+          "played": true,
+          "minutes": 26.0,
+          "efficiency": 19.0,
+          "plus_minus": -15,
+          "injury_status": ""
+        },
         {
           "game_id": "401910082",
           "date": "2026-12-02",
@@ -1484,17 +1342,6 @@
           "efficiency": 20.0,
           "plus_minus": 11,
           "injury_status": ""
-        },
-        {
-          "game_id": "401909993",
-          "date": "2026-11-15",
-          "opponent": "SAC",
-          "venue": "@",
-          "played": true,
-          "minutes": 26.0,
-          "efficiency": 25.0,
-          "plus_minus": 8,
-          "injury_status": ""
         }
       ],
       "streaks": [
@@ -1502,135 +1349,6 @@
           "start": "2026-11-22",
           "end": "2026-11-30",
           "games": 5,
-          "cause": "Unreported absence",
-          "category": "Unreported absence",
-          "status": "Unreported"
-        }
-      ]
-    },
-    {
-      "player_id": "5281370",
-      "name": "Hannes Steinbach",
-      "team": "CHA",
-      "position": "F",
-      "injury": null,
-      "history": [],
-      "availability": {
-        "team_games": 8,
-        "games_played": 3,
-        "games_missed": 5,
-        "pct": 37.5
-      },
-      "efficiency": {
-        "player_eff": 9.67,
-        "team_with": 121.33,
-        "team_without": 117.6,
-        "delta": -3.73,
-        "plus_minus": -6.67
-      },
-      "recent_games": [
-        {
-          "game_id": "401910078",
-          "date": "2026-12-02",
-          "opponent": "BOS",
-          "venue": "@",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
-        },
-        {
-          "game_id": "401910061",
-          "date": "2026-11-30",
-          "opponent": "WSH",
-          "venue": "vs",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
-        },
-        {
-          "game_id": "401910047",
-          "date": "2026-11-28",
-          "opponent": "BKN",
-          "venue": "vs",
-          "played": true,
-          "minutes": 17.0,
-          "efficiency": 20.0,
-          "plus_minus": -13,
-          "injury_status": ""
-        },
-        {
-          "game_id": "401909318",
-          "date": "2026-11-25",
-          "opponent": "CHI",
-          "venue": "vs",
-          "played": true,
-          "minutes": 8.0,
-          "efficiency": 6.0,
-          "plus_minus": -5,
-          "injury_status": ""
-        },
-        {
-          "game_id": "401910036",
-          "date": "2026-11-23",
-          "opponent": "MEM",
-          "venue": "vs",
-          "played": true,
-          "minutes": 4.0,
-          "efficiency": 3.0,
-          "plus_minus": -2,
-          "injury_status": ""
-        },
-        {
-          "game_id": "401909305",
-          "date": "2026-11-20",
-          "opponent": "ATL",
-          "venue": "@",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
-        },
-        {
-          "game_id": "401910005",
-          "date": "2026-11-17",
-          "opponent": "LAL",
-          "venue": "@",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
-        },
-        {
-          "game_id": "401909987",
-          "date": "2026-11-15",
-          "opponent": "LAC",
-          "venue": "@",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
-        }
-      ],
-      "streaks": [
-        {
-          "start": "2026-11-15",
-          "end": "2026-11-20",
-          "games": 3,
-          "cause": "Unreported absence",
-          "category": "Unreported absence",
-          "status": "Unreported"
-        },
-        {
-          "start": "2026-11-30",
-          "end": "2026-12-02",
-          "games": 2,
           "cause": "Unreported absence",
           "category": "Unreported absence",
           "status": "Unreported"
@@ -1770,6 +1488,124 @@
       ]
     },
     {
+      "player_id": "5281370",
+      "name": "Hannes Steinbach",
+      "team": "CHA",
+      "position": "F",
+      "injury": null,
+      "history": [],
+      "availability": {
+        "team_games": 7,
+        "games_played": 3,
+        "games_missed": 4,
+        "pct": 42.9
+      },
+      "efficiency": {
+        "player_eff": 9.67,
+        "team_with": 121.33,
+        "team_without": 118.75,
+        "delta": -2.58,
+        "plus_minus": -6.67
+      },
+      "recent_games": [
+        {
+          "game_id": "401910078",
+          "date": "2026-12-02",
+          "opponent": "BOS",
+          "venue": "@",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": ""
+        },
+        {
+          "game_id": "401910061",
+          "date": "2026-11-30",
+          "opponent": "WSH",
+          "venue": "vs",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": ""
+        },
+        {
+          "game_id": "401910047",
+          "date": "2026-11-28",
+          "opponent": "BKN",
+          "venue": "vs",
+          "played": true,
+          "minutes": 17.0,
+          "efficiency": 20.0,
+          "plus_minus": -13,
+          "injury_status": ""
+        },
+        {
+          "game_id": "401909318",
+          "date": "2026-11-25",
+          "opponent": "CHI",
+          "venue": "vs",
+          "played": true,
+          "minutes": 8.0,
+          "efficiency": 6.0,
+          "plus_minus": -5,
+          "injury_status": ""
+        },
+        {
+          "game_id": "401910036",
+          "date": "2026-11-23",
+          "opponent": "MEM",
+          "venue": "vs",
+          "played": true,
+          "minutes": 4.0,
+          "efficiency": 3.0,
+          "plus_minus": -2,
+          "injury_status": ""
+        },
+        {
+          "game_id": "401909305",
+          "date": "2026-11-20",
+          "opponent": "ATL",
+          "venue": "@",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": ""
+        },
+        {
+          "game_id": "401910005",
+          "date": "2026-11-17",
+          "opponent": "LAL",
+          "venue": "@",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": ""
+        }
+      ],
+      "streaks": [
+        {
+          "start": "2026-11-17",
+          "end": "2026-11-20",
+          "games": 2,
+          "cause": "Unreported absence",
+          "category": "Unreported absence",
+          "status": "Unreported"
+        },
+        {
+          "start": "2026-11-30",
+          "end": "2026-12-02",
+          "games": 2,
+          "cause": "Unreported absence",
+          "category": "Unreported absence",
+          "status": "Unreported"
+        }
+      ]
+    },
+    {
       "player_id": "5105854",
       "name": "Braden Smith",
       "team": "IND",
@@ -1777,16 +1613,16 @@
       "injury": null,
       "history": [],
       "availability": {
-        "team_games": 9,
+        "team_games": 8,
         "games_played": 6,
-        "games_missed": 3,
-        "pct": 66.7
+        "games_missed": 2,
+        "pct": 75.0
       },
       "efficiency": {
         "player_eff": 9.67,
         "team_with": 131.5,
-        "team_without": 138.67,
-        "delta": 7.17,
+        "team_without": 134.0,
+        "delta": 2.5,
         "plus_minus": -0.5
       },
       "recent_games": [
@@ -1877,28 +1713,9 @@
           "efficiency": 16.0,
           "plus_minus": 6,
           "injury_status": ""
-        },
-        {
-          "game_id": "401909985",
-          "date": "2026-11-15",
-          "opponent": "PHI",
-          "venue": "@",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
         }
       ],
       "streaks": [
-        {
-          "start": "2026-11-15",
-          "end": "2026-11-15",
-          "games": 1,
-          "cause": "Unreported absence",
-          "category": "Unreported absence",
-          "status": "Unreported"
-        },
         {
           "start": "2026-11-28",
           "end": "2026-12-01",
@@ -1917,16 +1734,16 @@
       "injury": null,
       "history": [],
       "availability": {
-        "team_games": 9,
+        "team_games": 8,
         "games_played": 6,
-        "games_missed": 3,
-        "pct": 66.7
+        "games_missed": 2,
+        "pct": 75.0
       },
       "efficiency": {
         "player_eff": 8.5,
         "team_with": 127.17,
-        "team_without": 135.33,
-        "delta": 8.16,
+        "team_without": 138.0,
+        "delta": 10.83,
         "plus_minus": -5.33
       },
       "recent_games": [
@@ -2017,24 +1834,13 @@
           "efficiency": 0.0,
           "plus_minus": 0,
           "injury_status": ""
-        },
-        {
-          "game_id": "401909992",
-          "date": "2026-11-15",
-          "opponent": "MIL",
-          "venue": "@",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
         }
       ],
       "streaks": [
         {
-          "start": "2026-11-15",
+          "start": "2026-11-18",
           "end": "2026-11-20",
-          "games": 3,
+          "games": 2,
           "cause": "Unreported absence",
           "category": "Unreported absence",
           "status": "Unreported"
@@ -2056,33 +1862,44 @@
         "category": "Illness",
         "detail": "",
         "side": "",
-        "comment": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.",
-        "report_date": "2026-12-06",
-        "return_date": "2026-12-06"
+        "comment": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+        "report_date": "2026-12-07",
+        "return_date": "2026-12-10"
       },
       "history": [
         {
           "status": "Day-To-Day",
           "body_part": "Illness",
           "category": "Illness",
-          "report_date": "2026-12-06",
-          "return_date": "2026-12-06"
+          "report_date": "2026-12-07",
+          "return_date": "2026-12-10"
         }
       ],
       "availability": {
-        "team_games": 8,
+        "team_games": 9,
         "games_played": 8,
-        "games_missed": 0,
-        "pct": 100.0
+        "games_missed": 1,
+        "pct": 88.9
       },
       "efficiency": {
         "player_eff": 10.5,
         "team_with": 129.88,
-        "team_without": null,
-        "delta": null,
+        "team_without": 104.0,
+        "delta": -25.88,
         "plus_minus": 0.62
       },
       "recent_games": [
+        {
+          "game_id": "401937098",
+          "date": "2026-12-06",
+          "opponent": "ORL",
+          "venue": "vs",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": ""
+        },
         {
           "game_id": "401910087",
           "date": "2026-12-03",
@@ -2172,7 +1989,16 @@
           "injury_status": ""
         }
       ],
-      "streaks": []
+      "streaks": [
+        {
+          "start": "2026-12-06",
+          "end": "2026-12-06",
+          "games": 1,
+          "cause": "Unreported absence",
+          "category": "Unreported absence",
+          "status": "Unreported"
+        }
+      ]
     }
   ]
 }
