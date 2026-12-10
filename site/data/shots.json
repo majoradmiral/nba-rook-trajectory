@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-08T23:40:57+00:00",
+  "generated_at": "2026-12-10T03:26:08+00:00",
   "season_year": 2027,
   "season_label": "2026-27",
   "scope": "rookies",
   "totals": {
-    "games": 407,
-    "games_with_shots": 362,
+    "games": 409,
+    "games_with_shots": 364,
     "players": 73,
     "players_with_shots": 68,
-    "shots": 5995,
-    "made": 2606,
+    "shots": 6005,
+    "made": 2607,
     "weeks": 11
   },
   "weeks": [
@@ -141,9 +141,9 @@
       "season_types": [
         "regular"
       ],
-      "games": 4,
-      "shots": 50,
-      "players": 9
+      "games": 6,
+      "shots": 60,
+      "players": 12
     }
   ],
   "games": [
@@ -6251,6 +6251,36 @@
       },
       "shots": 14,
       "players": 2
+    },
+    {
+      "game_id": "401937079",
+      "date": "2026-12-08",
+      "season_type": "regular",
+      "away": {
+        "abbr": "BOS",
+        "score": 111
+      },
+      "home": {
+        "abbr": "ATL",
+        "score": 97
+      },
+      "shots": 7,
+      "players": 2
+    },
+    {
+      "game_id": "401937080",
+      "date": "2026-12-08",
+      "season_type": "regular",
+      "away": {
+        "abbr": "SA",
+        "score": 109
+      },
+      "home": {
+        "abbr": "MEM",
+        "score": 91
+      },
+      "shots": 3,
+      "players": 1
     }
   ],
   "players": [
@@ -6723,19 +6753,19 @@
       "position": "G",
       "is_rookie": 1,
       "rank": 15,
-      "games": 27,
-      "minutes": 19.59,
-      "points": 6.56,
-      "rebounds": 2.41,
-      "assists": 3.74,
-      "plus_minus": -0.85,
-      "shots": 161,
-      "made": 69,
+      "games": 28,
+      "minutes": 19.79,
+      "points": 6.5,
+      "rebounds": 2.32,
+      "assists": 3.71,
+      "plus_minus": -1.36,
+      "shots": 166,
+      "made": 70,
       "zones": {
         "rim": {
           "made": 37,
-          "attempts": 73,
-          "pct": 0.5068
+          "attempts": 74,
+          "pct": 0.5
         },
         "mid": {
           "made": 16,
@@ -6743,9 +6773,9 @@
           "pct": 0.4211
         },
         "three": {
-          "made": 16,
-          "attempts": 50,
-          "pct": 0.32
+          "made": 17,
+          "attempts": 54,
+          "pct": 0.3148
         }
       }
     },
@@ -6987,13 +7017,13 @@
       "position": "F",
       "is_rookie": 1,
       "rank": 23,
-      "games": 26,
+      "games": 27,
       "minutes": 11.19,
-      "points": 4.35,
-      "rebounds": 2.88,
-      "assists": 1.12,
-      "plus_minus": 2.69,
-      "shots": 86,
+      "points": 4.22,
+      "rebounds": 2.81,
+      "assists": 1.07,
+      "plus_minus": 2.3,
+      "shots": 88,
       "made": 41,
       "zones": {
         "rim": {
@@ -7003,13 +7033,13 @@
         },
         "mid": {
           "made": 0,
-          "attempts": 1,
+          "attempts": 2,
           "pct": 0.0
         },
         "three": {
           "made": 10,
-          "attempts": 30,
-          "pct": 0.3333
+          "attempts": 31,
+          "pct": 0.3226
         }
       }
     },
@@ -7350,19 +7380,19 @@
       "position": "C",
       "is_rookie": 1,
       "rank": 34,
-      "games": 29,
-      "minutes": 6.03,
-      "points": 1.62,
-      "rebounds": 3.0,
-      "assists": 0.31,
-      "plus_minus": -1.1,
-      "shots": 32,
+      "games": 30,
+      "minutes": 6.2,
+      "points": 1.57,
+      "rebounds": 3.1,
+      "assists": 0.3,
+      "plus_minus": -1.03,
+      "shots": 35,
       "made": 16,
       "zones": {
         "rim": {
           "made": 14,
-          "attempts": 25,
-          "pct": 0.56
+          "attempts": 28,
+          "pct": 0.5
         },
         "mid": {
           "made": 2,
@@ -7542,45 +7572,12 @@
       }
     },
     {
-      "player_id": "5142621",
-      "name": "Chris Cenac Jr.",
-      "team": "BOS",
-      "position": "F",
-      "is_rookie": 1,
-      "rank": 40,
-      "games": 25,
-      "minutes": 5.4,
-      "points": 2.08,
-      "rebounds": 1.96,
-      "assists": 0.24,
-      "plus_minus": -2.24,
-      "shots": 57,
-      "made": 23,
-      "zones": {
-        "rim": {
-          "made": 20,
-          "attempts": 29,
-          "pct": 0.6897
-        },
-        "mid": {
-          "made": 1,
-          "attempts": 9,
-          "pct": 0.1111
-        },
-        "three": {
-          "made": 2,
-          "attempts": 19,
-          "pct": 0.1053
-        }
-      }
-    },
-    {
       "player_id": "4565698",
       "name": "Bryce Hopkins",
       "team": "DEN",
       "position": "F",
       "is_rookie": 1,
-      "rank": 41,
+      "rank": 40,
       "games": 19,
       "minutes": 9.74,
       "points": 3.16,
@@ -7613,7 +7610,7 @@
       "team": "LAL",
       "position": "F",
       "is_rookie": 1,
-      "rank": 42,
+      "rank": 41,
       "games": 2,
       "minutes": 8.0,
       "points": 1.0,
@@ -7646,7 +7643,7 @@
       "team": "SA",
       "position": "F",
       "is_rookie": 1,
-      "rank": 43,
+      "rank": 42,
       "games": 7,
       "minutes": 7.14,
       "points": 3.29,
@@ -7679,7 +7676,7 @@
       "team": "WSH",
       "position": "F",
       "is_rookie": 1,
-      "rank": 44,
+      "rank": 43,
       "games": 11,
       "minutes": 5.73,
       "points": 2.0,
@@ -7703,6 +7700,39 @@
           "made": 1,
           "attempts": 2,
           "pct": 0.5
+        }
+      }
+    },
+    {
+      "player_id": "5142621",
+      "name": "Chris Cenac Jr.",
+      "team": "BOS",
+      "position": "F",
+      "is_rookie": 1,
+      "rank": 44,
+      "games": 26,
+      "minutes": 5.19,
+      "points": 2.0,
+      "rebounds": 1.88,
+      "assists": 0.23,
+      "plus_minus": -2.15,
+      "shots": 57,
+      "made": 23,
+      "zones": {
+        "rim": {
+          "made": 20,
+          "attempts": 29,
+          "pct": 0.6897
+        },
+        "mid": {
+          "made": 1,
+          "attempts": 9,
+          "pct": 0.1111
+        },
+        "three": {
+          "made": 2,
+          "attempts": 19,
+          "pct": 0.1053
         }
       }
     },
@@ -92594,6 +92624,146 @@
       "period": 4,
       "clock": "1:51",
       "description": "Yaxel Lendeborg makes tip shot"
+    },
+    {
+      "player_id": "5149077",
+      "game_id": "401937079",
+      "date": "2026-12-08",
+      "x": -14.0,
+      "y": 21.0,
+      "made": 1,
+      "three": 1,
+      "distance": 23.9,
+      "type": "shot",
+      "period": 1,
+      "clock": "8:34",
+      "description": "Kingston Flemings makes 24-foot three pointer (Onyeka Okongwu assists)"
+    },
+    {
+      "player_id": "5149077",
+      "game_id": "401937079",
+      "date": "2026-12-08",
+      "x": -19.0,
+      "y": 16.0,
+      "made": 0,
+      "three": 1,
+      "distance": 23.9,
+      "type": "jumper",
+      "period": 1,
+      "clock": "4:55",
+      "description": "Kingston Flemings misses 24-foot three point jumper"
+    },
+    {
+      "player_id": "5149077",
+      "game_id": "401937079",
+      "date": "2026-12-08",
+      "x": 0.0,
+      "y": 1.0,
+      "made": 0,
+      "three": 0,
+      "distance": 0.6,
+      "type": "shot",
+      "period": 3,
+      "clock": "5:42",
+      "description": "Kingston Flemings misses two point shot"
+    },
+    {
+      "player_id": "5149077",
+      "game_id": "401937079",
+      "date": "2026-12-08",
+      "x": -10.0,
+      "y": 23.0,
+      "made": 0,
+      "three": 1,
+      "distance": 23.6,
+      "type": "jumper",
+      "period": 4,
+      "clock": "10:53",
+      "description": "Kingston Flemings misses 25-foot three point jumper"
+    },
+    {
+      "player_id": "5149077",
+      "game_id": "401937079",
+      "date": "2026-12-08",
+      "x": 2.0,
+      "y": 25.0,
+      "made": 0,
+      "three": 1,
+      "distance": 23.5,
+      "type": "shot",
+      "period": 4,
+      "clock": "10:13",
+      "description": "Kingston Flemings misses 25-foot three point step back jumpshot"
+    },
+    {
+      "player_id": "5106262",
+      "game_id": "401937079",
+      "date": "2026-12-08",
+      "x": -2.0,
+      "y": 15.0,
+      "made": 0,
+      "three": 0,
+      "distance": 13.6,
+      "type": "jumper",
+      "period": 1,
+      "clock": "4:15",
+      "description": "Zuby Ejiofor misses 15-foot jumper"
+    },
+    {
+      "player_id": "5106262",
+      "game_id": "401937079",
+      "date": "2026-12-08",
+      "x": -23.0,
+      "y": 2.0,
+      "made": 0,
+      "three": 1,
+      "distance": 23.0,
+      "type": "jumper",
+      "period": 4,
+      "clock": "11:04",
+      "description": "Zuby Ejiofor misses 23-foot three point jumper"
+    },
+    {
+      "player_id": "5105809",
+      "game_id": "401937080",
+      "date": "2026-12-08",
+      "x": -6.0,
+      "y": 1.0,
+      "made": 0,
+      "three": 0,
+      "distance": 6.0,
+      "type": "bank shot",
+      "period": 1,
+      "clock": "4:42",
+      "description": "Tarris Reed Jr. misses 5-foot jump bank shot"
+    },
+    {
+      "player_id": "5105809",
+      "game_id": "401937080",
+      "date": "2026-12-08",
+      "x": -3.0,
+      "y": 2.0,
+      "made": 0,
+      "three": 0,
+      "distance": 3.0,
+      "type": "layup",
+      "period": 2,
+      "clock": "6:47",
+      "description": "Tarris Reed Jr. misses layup"
+    },
+    {
+      "player_id": "5105809",
+      "game_id": "401937080",
+      "date": "2026-12-08",
+      "x": 3.0,
+      "y": 8.0,
+      "made": 0,
+      "three": 0,
+      "distance": 7.1,
+      "type": "floater",
+      "period": 4,
+      "clock": "1:02",
+      "description": "Tarris Reed Jr. misses driving floating jump shot"
     }
   ]
 }

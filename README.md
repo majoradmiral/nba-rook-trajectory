@@ -16,7 +16,7 @@ shot charts spotlight the same rookie class.
 Auto-refreshed on every `python -m src.timeline` run — no manual editing.
 
 <!-- TOP_PERFORMERS:START -->
-_Updated 2026-12-08 · unofficial ROTY candidate ranking · 2026-27 regular season through 2026-12-07 · ranked by impact score · min 10 MPG_
+_Updated 2026-12-10 · unofficial ROTY candidate ranking · 2026-27 regular season through 2026-12-08 · ranked by impact score · min 10 MPG_
 
 | Rank | Rookie | Team | GP | MPG | PPG | RPG | APG | SPG | BPG | EFF | FG% | 3P% | Impact |
 |------|--------|------|----|-----|-----|-----|-----|-----|-----|-----|-----|-----|--------|
@@ -40,7 +40,7 @@ deep-bench minutes the main ranking can't judge yet. Players already shown
 above are skipped, and the table refreshes with the same command.
 
 <!-- LIMITED_SAMPLE:START -->
-_Updated 2026-12-08 · 2026-27 regular season through 2026-12-07 · small sample · under 3 GP or under 10 MPG_
+_Updated 2026-12-10 · 2026-27 regular season through 2026-12-08 · small sample · under 3 GP or under 10 MPG_
 
 | Rank | Rookie | Team | GP | MPG | PPG | RPG | APG | SPG | BPG | EFF | FG% | 3P% | Impact |
 |------|--------|------|----|-----|-----|-----|-----|-----|-----|-----|-----|-----|--------|
@@ -52,7 +52,7 @@ _Updated 2026-12-08 · 2026-27 regular season through 2026-12-07 · small sample
 | 6 | Tobe Awaka | CHI | 9 | 4.4 | 0.9 | 2.3 | 0.3 | 0.1 | 0.3 | 3.2 | 75.0% | — | 4.9 |
 | 7 | Bryce Hopkins | DEN | 14 | 8.6 | 2.9 | 1.3 | 0.2 | 0.1 | 0.0 | 2.9 | 51.7% | 33.3% | 4.6 |
 | 8 | Labaron Philon Jr. | PHI | 24 | 5.4 | 2.1 | 0.6 | 0.6 | 0.1 | 0.0 | 1.8 | 41.2% | 30.0% | 3.7 |
-| 9 | Tarris Reed Jr. | SA | 24 | 3.8 | 1.0 | 1.7 | 0.2 | 0.1 | 0.2 | 2.3 | 52.9% | 0.0% | 3.5 |
+| 9 | Tarris Reed Jr. | SA | 25 | 4.0 | 1.0 | 1.9 | 0.2 | 0.1 | 0.2 | 2.3 | 45.0% | 0.0% | 3.5 |
 | 10 | Dailyn Swain | CHI | 14 | 4.7 | 1.9 | 0.6 | 0.6 | 0.2 | 0.0 | 1.9 | 50.0% | 37.5% | 3.3 |
 <!-- LIMITED_SAMPLE:END -->
 

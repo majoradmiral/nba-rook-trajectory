@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08T23:40:58+00:00",
+  "generated_at": "2026-12-10T03:26:09+00:00",
   "season_year": 2027,
   "season_label": "2026-27",
   "window_days": 21,
-  "window_start": "2026-11-17",
-  "window_end": "2026-12-07",
+  "window_start": "2026-11-18",
+  "window_end": "2026-12-08",
   "source": "ESPN injuries feed + ESPN box scores",
   "source_error": null,
   "efficiency_formula": "PTS + REB + AST + STL + BLK \u2212 missed FG \u2212 missed FT \u2212 TOV",
@@ -16,6 +16,181 @@
     "missed_games": 89
   },
   "players": [
+    {
+      "player_id": "5041935",
+      "name": "Cameron Boozer",
+      "team": "MEM",
+      "position": "F",
+      "injury": {
+        "player_id": "5041935",
+        "name": "Cameron Boozer",
+        "team": "MEM",
+        "status": "Out",
+        "status_abbr": "OUT",
+        "body_part": "Ankle",
+        "category": "Lower body",
+        "detail": "Sprain",
+        "side": "Right",
+        "comment": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",
+        "report_date": "2026-11-23",
+        "return_date": "2026-12-21"
+      },
+      "history": [
+        {
+          "status": "Out",
+          "body_part": "Ankle",
+          "category": "Lower body",
+          "report_date": "2026-11-23",
+          "return_date": "2026-12-21"
+        }
+      ],
+      "availability": {
+        "team_games": 11,
+        "games_played": 2,
+        "games_missed": 9,
+        "pct": 18.2
+      },
+      "efficiency": {
+        "player_eff": 28.0,
+        "team_with": 152.0,
+        "team_without": 114.78,
+        "delta": -37.22,
+        "plus_minus": 11.5
+      },
+      "recent_games": [
+        {
+          "game_id": "401937080",
+          "date": "2026-12-08",
+          "opponent": "SA",
+          "venue": "vs",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": "Out"
+        },
+        {
+          "game_id": "401909453",
+          "date": "2026-12-05",
+          "opponent": "POR",
+          "venue": "@",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": "Out"
+        },
+        {
+          "game_id": "401910076",
+          "date": "2026-12-02",
+          "opponent": "DET",
+          "venue": "@",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": "Out"
+        },
+        {
+          "game_id": "401910069",
+          "date": "2026-12-01",
+          "opponent": "PHI",
+          "venue": "@",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": "Out"
+        },
+        {
+          "game_id": "401910051",
+          "date": "2026-11-29",
+          "opponent": "LAL",
+          "venue": "vs",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": "Out"
+        },
+        {
+          "game_id": "401909331",
+          "date": "2026-11-27",
+          "opponent": "MIN",
+          "venue": "@",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": "Out"
+        },
+        {
+          "game_id": "401909321",
+          "date": "2026-11-25",
+          "opponent": "LAC",
+          "venue": "vs",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": "Out"
+        },
+        {
+          "game_id": "401910036",
+          "date": "2026-11-23",
+          "opponent": "CHA",
+          "venue": "@",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": "Out"
+        },
+        {
+          "game_id": "401910026",
+          "date": "2026-11-21",
+          "opponent": "MIN",
+          "venue": "@",
+          "played": false,
+          "minutes": 0.0,
+          "efficiency": 0.0,
+          "plus_minus": 0,
+          "injury_status": ""
+        },
+        {
+          "game_id": "401910019",
+          "date": "2026-11-19",
+          "opponent": "GS",
+          "venue": "vs",
+          "played": true,
+          "minutes": 27.0,
+          "efficiency": 25.0,
+          "plus_minus": 16,
+          "injury_status": ""
+        },
+        {
+          "game_id": "401910007",
+          "date": "2026-11-18",
+          "opponent": "CLE",
+          "venue": "@",
+          "played": true,
+          "minutes": 28.0,
+          "efficiency": 31.0,
+          "plus_minus": 7,
+          "injury_status": ""
+        }
+      ],
+      "streaks": [
+        {
+          "start": "2026-11-21",
+          "end": "2026-12-08",
+          "games": 9,
+          "cause": "Ankle",
+          "category": "Lower body",
+          "status": "Out"
+        }
+      ]
+    },
     {
       "player_id": "5095151",
       "name": "Caleb Wilson",
@@ -306,170 +481,6 @@
           "end": "2026-12-04",
           "games": 8,
           "cause": "Knee",
-          "category": "Lower body",
-          "status": "Out"
-        }
-      ]
-    },
-    {
-      "player_id": "5041935",
-      "name": "Cameron Boozer",
-      "team": "MEM",
-      "position": "F",
-      "injury": {
-        "player_id": "5041935",
-        "name": "Cameron Boozer",
-        "team": "MEM",
-        "status": "Out",
-        "status_abbr": "OUT",
-        "body_part": "Ankle",
-        "category": "Lower body",
-        "detail": "Sprain",
-        "side": "Right",
-        "comment": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",
-        "report_date": "2026-11-23",
-        "return_date": "2026-12-21"
-      },
-      "history": [
-        {
-          "status": "Out",
-          "body_part": "Ankle",
-          "category": "Lower body",
-          "report_date": "2026-11-23",
-          "return_date": "2026-12-21"
-        }
-      ],
-      "availability": {
-        "team_games": 10,
-        "games_played": 2,
-        "games_missed": 8,
-        "pct": 20.0
-      },
-      "efficiency": {
-        "player_eff": 28.0,
-        "team_with": 152.0,
-        "team_without": 117.25,
-        "delta": -34.75,
-        "plus_minus": 11.5
-      },
-      "recent_games": [
-        {
-          "game_id": "401909453",
-          "date": "2026-12-05",
-          "opponent": "POR",
-          "venue": "@",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": "Out"
-        },
-        {
-          "game_id": "401910076",
-          "date": "2026-12-02",
-          "opponent": "DET",
-          "venue": "@",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": "Out"
-        },
-        {
-          "game_id": "401910069",
-          "date": "2026-12-01",
-          "opponent": "PHI",
-          "venue": "@",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": "Out"
-        },
-        {
-          "game_id": "401910051",
-          "date": "2026-11-29",
-          "opponent": "LAL",
-          "venue": "vs",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": "Out"
-        },
-        {
-          "game_id": "401909331",
-          "date": "2026-11-27",
-          "opponent": "MIN",
-          "venue": "@",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": "Out"
-        },
-        {
-          "game_id": "401909321",
-          "date": "2026-11-25",
-          "opponent": "LAC",
-          "venue": "vs",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": "Out"
-        },
-        {
-          "game_id": "401910036",
-          "date": "2026-11-23",
-          "opponent": "CHA",
-          "venue": "@",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": "Out"
-        },
-        {
-          "game_id": "401910026",
-          "date": "2026-11-21",
-          "opponent": "MIN",
-          "venue": "@",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
-        },
-        {
-          "game_id": "401910019",
-          "date": "2026-11-19",
-          "opponent": "GS",
-          "venue": "vs",
-          "played": true,
-          "minutes": 27.0,
-          "efficiency": 25.0,
-          "plus_minus": 16,
-          "injury_status": ""
-        },
-        {
-          "game_id": "401910007",
-          "date": "2026-11-18",
-          "opponent": "CLE",
-          "venue": "@",
-          "played": true,
-          "minutes": 28.0,
-          "efficiency": 31.0,
-          "plus_minus": 7,
-          "injury_status": ""
-        }
-      ],
-      "streaks": [
-        {
-          "start": "2026-11-21",
-          "end": "2026-12-05",
-          "games": 8,
-          "cause": "Ankle",
           "category": "Lower body",
           "status": "Out"
         }
@@ -1591,16 +1602,16 @@
       "injury": null,
       "history": [],
       "availability": {
-        "team_games": 8,
+        "team_games": 7,
         "games_played": 3,
-        "games_missed": 5,
-        "pct": 37.5
+        "games_missed": 4,
+        "pct": 42.9
       },
       "efficiency": {
         "player_eff": 9.67,
         "team_with": 121.33,
-        "team_without": 116.6,
-        "delta": -4.73,
+        "team_without": 112.75,
+        "delta": -8.58,
         "plus_minus": -6.67
       },
       "recent_games": [
@@ -1680,24 +1691,13 @@
           "efficiency": 0.0,
           "plus_minus": 0,
           "injury_status": ""
-        },
-        {
-          "game_id": "401910005",
-          "date": "2026-11-17",
-          "opponent": "LAL",
-          "venue": "@",
-          "played": false,
-          "minutes": 0.0,
-          "efficiency": 0.0,
-          "plus_minus": 0,
-          "injury_status": ""
         }
       ],
       "streaks": [
         {
-          "start": "2026-11-17",
+          "start": "2026-11-20",
           "end": "2026-11-20",
-          "games": 2,
+          "games": 1,
           "cause": "Unreported absence",
           "category": "Unreported absence",
           "status": "Unreported"
@@ -1852,19 +1852,30 @@
       "injury": null,
       "history": [],
       "availability": {
-        "team_games": 8,
-        "games_played": 6,
+        "team_games": 9,
+        "games_played": 7,
         "games_missed": 2,
-        "pct": 75.0
+        "pct": 77.8
       },
       "efficiency": {
-        "player_eff": 8.5,
-        "team_with": 127.17,
+        "player_eff": 7.71,
+        "team_with": 123.0,
         "team_without": 138.0,
-        "delta": 10.83,
-        "plus_minus": -5.33
+        "delta": 15.0,
+        "plus_minus": -6.71
       },
       "recent_games": [
+        {
+          "game_id": "401937079",
+          "date": "2026-12-08",
+          "opponent": "BOS",
+          "venue": "vs",
+          "played": true,
+          "minutes": 25.0,
+          "efficiency": 3.0,
+          "plus_minus": -15,
+          "injury_status": ""
+        },
         {
           "game_id": "401909450",
           "date": "2026-12-04",
@@ -1980,8 +1991,8 @@
         "category": "Illness",
         "detail": "",
         "side": "",
-        "comment": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
-        "report_date": "2026-12-07",
+        "comment": "Thomas (illness) is questionable for Thursday's game in Miami.",
+        "report_date": "2026-12-09",
         "return_date": "2026-12-10"
       },
       "history": [
@@ -1989,7 +2000,7 @@
           "status": "Day-To-Day",
           "body_part": "Illness",
           "category": "Illness",
-          "report_date": "2026-12-07",
+          "report_date": "2026-12-09",
           "return_date": "2026-12-10"
         }
       ],
