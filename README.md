@@ -16,7 +16,7 @@ shot charts spotlight the same rookie class.
 Auto-refreshed on every `python -m src.timeline` run — no manual editing.
 
 <!-- TOP_PERFORMERS:START -->
-_Updated 2026-12-13 · unofficial ROTY candidate ranking · 2026-27 regular season through 2026-12-12 · ranked by impact score · min 10 MPG_
+_Updated 2026-12-14 · unofficial ROTY candidate ranking · 2026-27 regular season through 2026-12-13 · ranked by impact score · min 10 MPG_
 
 | Rank | Rookie | Team | GP | MPG | PPG | RPG | APG | SPG | BPG | EFF | FG% | 3P% | Impact |
 |------|--------|------|----|-----|-----|-----|-----|-----|-----|-----|-----|-----|--------|
@@ -25,10 +25,10 @@ _Updated 2026-12-13 · unofficial ROTY candidate ranking · 2026-27 regular seas
 | 3 | Yaxel Lendeborg | GS | 24 | 32.0 | 19.5 | 7.5 | 4.0 | 1.1 | 0.8 | 20.7 | 47.2% | 35.8% | 35.1 |
 | 4 | Caleb Wilson | CHI | 10 | 30.7 | 18.9 | 6.2 | 1.9 | 1.8 | 0.9 | 16.5 | 42.0% | 32.4% | 31.9 |
 | 5 | AJ Dybantsa | WSH | 21 | 34.5 | 17.1 | 7.7 | 2.9 | 1.0 | 0.5 | 17.2 | 42.6% | 27.3% | 31.3 |
-| 6 | Darryn Peterson | UTAH | 25 | 31.3 | 16.4 | 4.2 | 4.0 | 1.2 | 0.9 | 15.9 | 41.6% | 31.6% | 29.7 |
+| 6 | Darryn Peterson | UTAH | 26 | 31.4 | 16.2 | 4.1 | 4.0 | 1.2 | 0.8 | 15.5 | 41.1% | 30.8% | 29.2 |
 | 7 | Brayden Burries | MIL | 26 | 23.4 | 11.7 | 5.6 | 2.7 | 1.0 | 0.2 | 13.8 | 44.7% | 31.5% | 23.2 |
-| 8 | Mikel Brown Jr. | BKN | 19 | 25.2 | 13.6 | 2.0 | 3.7 | 0.7 | 0.1 | 10.9 | 40.8% | 38.3% | 21.1 |
-| 9 | Aday Mara | OKC | 24 | 18.0 | 8.2 | 6.1 | 1.5 | 0.1 | 1.2 | 12.8 | 62.3% | 100.0% | 19.1 |
+| 8 | Mikel Brown Jr. | BKN | 20 | 25.4 | 13.8 | 2.1 | 3.8 | 0.7 | 0.1 | 11.0 | 40.4% | 38.1% | 21.4 |
+| 9 | Aday Mara | OKC | 25 | 18.6 | 8.5 | 6.4 | 1.6 | 0.1 | 1.3 | 13.4 | 61.9% | 100.0% | 20.1 |
 | 10 | Keaton Wagler | LAC | 23 | 20.9 | 11.2 | 3.4 | 2.5 | 0.6 | 0.1 | 10.1 | 33.7% | 32.3% | 18.7 |
 <!-- TOP_PERFORMERS:END -->
 
@@ -40,7 +40,7 @@ deep-bench minutes the main ranking can't judge yet. Players already shown
 above are skipped, and the table refreshes with the same command.
 
 <!-- LIMITED_SAMPLE:START -->
-_Updated 2026-12-13 · 2026-27 regular season through 2026-12-12 · small sample · under 3 GP or under 10 MPG_
+_Updated 2026-12-14 · 2026-27 regular season through 2026-12-13 · small sample · under 3 GP or under 10 MPG_
 
 | Rank | Rookie | Team | GP | MPG | PPG | RPG | APG | SPG | BPG | EFF | FG% | 3P% | Impact |
 |------|--------|------|----|-----|-----|-----|-----|-----|-----|-----|-----|-----|--------|
@@ -52,8 +52,8 @@ _Updated 2026-12-13 · 2026-27 regular season through 2026-12-12 · small sample
 | 6 | Tobe Awaka | CHI | 9 | 4.4 | 0.9 | 2.3 | 0.3 | 0.1 | 0.3 | 3.2 | 75.0% | — | 4.9 |
 | 7 | Bryce Hopkins | DEN | 14 | 8.6 | 2.9 | 1.3 | 0.2 | 0.1 | 0.0 | 2.9 | 51.7% | 33.3% | 4.6 |
 | 8 | Labaron Philon Jr. | PHI | 26 | 5.5 | 2.4 | 0.6 | 0.6 | 0.1 | 0.1 | 2.1 | 44.6% | 28.6% | 4.0 |
-| 9 | Tarris Reed Jr. | SA | 26 | 4.2 | 1.0 | 1.9 | 0.2 | 0.1 | 0.2 | 2.2 | 45.0% | 0.0% | 3.4 |
-| 10 | Dailyn Swain | CHI | 14 | 4.7 | 1.9 | 0.6 | 0.6 | 0.2 | 0.0 | 1.9 | 50.0% | 37.5% | 3.3 |
+| 9 | Ebuka Okorie | DET | 13 | 4.3 | 2.2 | 0.3 | 0.5 | 0.2 | 0.0 | 1.5 | 40.0% | 0.0% | 3.5 |
+| 10 | Tarris Reed Jr. | SA | 26 | 4.2 | 1.0 | 1.9 | 0.2 | 0.1 | 0.2 | 2.2 | 45.0% | 0.0% | 3.4 |
 <!-- LIMITED_SAMPLE:END -->
 
 ## Quick Start
