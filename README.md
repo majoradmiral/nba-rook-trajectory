@@ -16,7 +16,7 @@ shot charts spotlight the same rookie class.
 Auto-refreshed on every `python -m src.timeline` run — no manual editing.
 
 <!-- TOP_PERFORMERS:START -->
-_Updated 2026-12-15 · unofficial ROTY candidate ranking · 2026-27 regular season through 2026-12-14 · ranked by impact score · min 10 MPG_
+_Updated 2026-12-16 · unofficial ROTY candidate ranking · 2026-27 regular season through 2026-12-15 · ranked by impact score · min 10 MPG_
 
 | Rank | Rookie | Team | GP | MPG | PPG | RPG | APG | SPG | BPG | EFF | FG% | 3P% | Impact |
 |------|--------|------|----|-----|-----|-----|-----|-----|-----|-----|-----|-----|--------|
@@ -40,15 +40,15 @@ deep-bench minutes the main ranking can't judge yet. Players already shown
 above are skipped, and the table refreshes with the same command.
 
 <!-- LIMITED_SAMPLE:START -->
-_Updated 2026-12-15 · 2026-27 regular season through 2026-12-14 · small sample · under 3 GP or under 10 MPG_
+_Updated 2026-12-16 · 2026-27 regular season through 2026-12-15 · small sample · under 3 GP or under 10 MPG_
 
 | Rank | Rookie | Team | GP | MPG | PPG | RPG | APG | SPG | BPG | EFF | FG% | 3P% | Impact |
 |------|--------|------|----|-----|-----|-----|-----|-----|-----|-----|-----|-----|--------|
-| 1 | Norchad Omier | CLE | 13 | 9.0 | 2.5 | 3.5 | 0.9 | 0.4 | 0.2 | 6.3 | 54.2% | 28.6% | 8.8 |
+| 1 | Norchad Omier | CLE | 14 | 9.4 | 2.6 | 3.6 | 0.9 | 0.4 | 0.1 | 6.3 | 51.9% | 28.6% | 8.9 |
 | 2 | Jaylin Sellers | CHI | 11 | 8.6 | 4.4 | 0.5 | 1.4 | 0.6 | 0.1 | 4.5 | 41.0% | 42.3% | 8.2 |
 | 3 | Graham Ike | GS | 17 | 7.5 | 3.4 | 1.9 | 0.8 | 0.3 | 0.4 | 4.7 | 44.4% | 45.5% | 7.7 |
 | 4 | Baba Miller | LAC | 24 | 6.5 | 3.2 | 1.5 | 0.6 | 0.3 | 0.4 | 4.2 | 57.5% | 40.0% | 6.6 |
-| 5 | Ja'Kobi Gillespie | SA | 9 | 5.9 | 2.8 | 0.4 | 0.7 | 0.7 | 0.1 | 3.4 | 47.4% | 46.7% | 5.8 |
+| 5 | Ja'Kobi Gillespie | SA | 10 | 6.4 | 2.5 | 0.5 | 0.8 | 0.6 | 0.1 | 3.2 | 42.9% | 43.8% | 5.6 |
 | 6 | Hannes Steinbach | CHA | 17 | 5.4 | 1.8 | 2.1 | 0.3 | 0.1 | 0.2 | 3.2 | 52.0% | — | 4.9 |
 | 7 | Tobe Awaka | CHI | 9 | 4.4 | 0.9 | 2.3 | 0.3 | 0.1 | 0.3 | 3.2 | 75.0% | — | 4.9 |
 | 8 | Bryce Hopkins | DEN | 14 | 8.6 | 2.9 | 1.3 | 0.2 | 0.1 | 0.0 | 2.9 | 51.7% | 33.3% | 4.6 |

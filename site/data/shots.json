@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-15T10:13:15+00:00",
+  "generated_at": "2026-12-16T06:02:11+00:00",
   "season_year": 2027,
   "season_label": "2026-27",
   "scope": "rookies",
   "totals": {
-    "games": 448,
-    "games_with_shots": 399,
+    "games": 449,
+    "games_with_shots": 400,
     "players": 73,
     "players_with_shots": 69,
-    "shots": 6542,
-    "made": 2858,
+    "shots": 6560,
+    "made": 2867,
     "weeks": 12
   },
   "weeks": [
@@ -153,9 +153,9 @@
       "season_types": [
         "regular"
       ],
-      "games": 11,
-      "shots": 130,
-      "players": 17
+      "games": 12,
+      "shots": 148,
+      "players": 21
     }
   ],
   "games": [
@@ -6878,6 +6878,21 @@
       },
       "shots": 0,
       "players": 0
+    },
+    {
+      "game_id": "401910115",
+      "date": "2026-12-15",
+      "season_type": "regular",
+      "away": {
+        "abbr": "SA",
+        "score": 117
+      },
+      "home": {
+        "abbr": "CLE",
+        "score": 113
+      },
+      "shots": 18,
+      "players": 4
     }
   ],
   "players": [
@@ -7218,29 +7233,29 @@
       "position": "G",
       "is_rookie": 1,
       "rank": 11,
-      "games": 25,
-      "minutes": 20.32,
-      "points": 10.8,
-      "rebounds": 2.32,
-      "assists": 1.6,
-      "plus_minus": -0.08,
-      "shots": 228,
-      "made": 107,
+      "games": 26,
+      "minutes": 20.19,
+      "points": 10.88,
+      "rebounds": 2.31,
+      "assists": 1.58,
+      "plus_minus": -0.38,
+      "shots": 237,
+      "made": 112,
       "zones": {
         "rim": {
-          "made": 42,
-          "attempts": 75,
-          "pct": 0.56
+          "made": 45,
+          "attempts": 79,
+          "pct": 0.5696
         },
         "mid": {
           "made": 18,
-          "attempts": 37,
-          "pct": 0.4865
+          "attempts": 38,
+          "pct": 0.4737
         },
         "three": {
-          "made": 47,
-          "attempts": 116,
-          "pct": 0.4052
+          "made": 49,
+          "attempts": 120,
+          "pct": 0.4083
         }
       }
     },
@@ -7641,45 +7656,12 @@
       }
     },
     {
-      "player_id": "5107968",
-      "name": "Ja'Kobi Gillespie",
-      "team": "SA",
-      "position": "G",
-      "is_rookie": 1,
-      "rank": 24,
-      "games": 14,
-      "minutes": 8.79,
-      "points": 6.07,
-      "rebounds": 0.79,
-      "assists": 1.29,
-      "plus_minus": 1.07,
-      "shots": 60,
-      "made": 29,
-      "zones": {
-        "rim": {
-          "made": 9,
-          "attempts": 18,
-          "pct": 0.5
-        },
-        "mid": {
-          "made": 1,
-          "attempts": 3,
-          "pct": 0.3333
-        },
-        "three": {
-          "made": 19,
-          "attempts": 39,
-          "pct": 0.4872
-        }
-      }
-    },
-    {
       "player_id": "5105854",
       "name": "Braden Smith",
       "team": "IND",
       "position": "G",
       "is_rookie": 1,
-      "rank": 25,
+      "rank": 24,
       "games": 24,
       "minutes": 12.5,
       "points": 3.29,
@@ -7703,6 +7685,39 @@
           "made": 9,
           "attempts": 29,
           "pct": 0.3103
+        }
+      }
+    },
+    {
+      "player_id": "5107968",
+      "name": "Ja'Kobi Gillespie",
+      "team": "SA",
+      "position": "G",
+      "is_rookie": 1,
+      "rank": 25,
+      "games": 15,
+      "minutes": 8.93,
+      "points": 5.67,
+      "rebounds": 0.8,
+      "assists": 1.33,
+      "plus_minus": 1.07,
+      "shots": 62,
+      "made": 29,
+      "zones": {
+        "rim": {
+          "made": 9,
+          "attempts": 18,
+          "pct": 0.5
+        },
+        "mid": {
+          "made": 1,
+          "attempts": 4,
+          "pct": 0.25
+        },
+        "three": {
+          "made": 19,
+          "attempts": 40,
+          "pct": 0.475
         }
       }
     },
@@ -7746,19 +7761,19 @@
       "position": "C",
       "is_rookie": 1,
       "rank": 27,
-      "games": 19,
-      "minutes": 8.68,
-      "points": 2.32,
-      "rebounds": 3.37,
-      "assists": 1.05,
-      "plus_minus": 1.42,
-      "shots": 38,
-      "made": 16,
+      "games": 20,
+      "minutes": 9.0,
+      "points": 2.4,
+      "rebounds": 3.45,
+      "assists": 1.0,
+      "plus_minus": 1.2,
+      "shots": 41,
+      "made": 17,
       "zones": {
         "rim": {
-          "made": 12,
-          "attempts": 27,
-          "pct": 0.4444
+          "made": 13,
+          "attempts": 30,
+          "pct": 0.4333
         },
         "mid": {
           "made": 1,
@@ -8070,12 +8085,45 @@
       }
     },
     {
+      "player_id": "5105809",
+      "name": "Tarris Reed Jr.",
+      "team": "SA",
+      "position": "C",
+      "is_rookie": 1,
+      "rank": 37,
+      "games": 33,
+      "minutes": 6.55,
+      "points": 1.67,
+      "rebounds": 3.03,
+      "assists": 0.27,
+      "plus_minus": -1.33,
+      "shots": 40,
+      "made": 19,
+      "zones": {
+        "rim": {
+          "made": 16,
+          "attempts": 32,
+          "pct": 0.5
+        },
+        "mid": {
+          "made": 3,
+          "attempts": 7,
+          "pct": 0.4286
+        },
+        "three": {
+          "made": 0,
+          "attempts": 1,
+          "pct": 0.0
+        }
+      }
+    },
+    {
       "player_id": "5105555",
       "name": "Tobe Awaka",
       "team": "CHI",
       "position": "F",
       "is_rookie": 1,
-      "rank": 37,
+      "rank": 38,
       "games": 14,
       "minutes": 6.07,
       "points": 1.57,
@@ -8099,39 +8147,6 @@
           "made": 1,
           "attempts": 1,
           "pct": 1.0
-        }
-      }
-    },
-    {
-      "player_id": "5105809",
-      "name": "Tarris Reed Jr.",
-      "team": "SA",
-      "position": "C",
-      "is_rookie": 1,
-      "rank": 38,
-      "games": 32,
-      "minutes": 6.19,
-      "points": 1.47,
-      "rebounds": 3.0,
-      "assists": 0.28,
-      "plus_minus": -1.66,
-      "shots": 36,
-      "made": 16,
-      "zones": {
-        "rim": {
-          "made": 14,
-          "attempts": 29,
-          "pct": 0.4828
-        },
-        "mid": {
-          "made": 2,
-          "attempts": 6,
-          "pct": 0.3333
-        },
-        "three": {
-          "made": 0,
-          "attempts": 1,
-          "pct": 0.0
         }
       }
     },
@@ -8301,45 +8316,12 @@
       }
     },
     {
-      "player_id": "5105337",
-      "name": "Maliq Brown",
-      "team": "SA",
-      "position": "F",
-      "is_rookie": 1,
-      "rank": 44,
-      "games": 8,
-      "minutes": 6.25,
-      "points": 2.88,
-      "rebounds": 1.38,
-      "assists": 0.25,
-      "plus_minus": 0.88,
-      "shots": 12,
-      "made": 8,
-      "zones": {
-        "rim": {
-          "made": 4,
-          "attempts": 4,
-          "pct": 1.0
-        },
-        "mid": {
-          "made": 0,
-          "attempts": 0,
-          "pct": 0.0
-        },
-        "three": {
-          "made": 4,
-          "attempts": 8,
-          "pct": 0.5
-        }
-      }
-    },
-    {
       "player_id": "4683860",
       "name": "Quadir Copeland",
       "team": "HOU",
       "position": "G",
       "is_rookie": 1,
-      "rank": 45,
+      "rank": 44,
       "games": 3,
       "minutes": 9.0,
       "points": 2.0,
@@ -8372,7 +8354,7 @@
       "team": "DAL",
       "position": "F",
       "is_rookie": 1,
-      "rank": 46,
+      "rank": 45,
       "games": 20,
       "minutes": 4.65,
       "points": 2.25,
@@ -8396,6 +8378,39 @@
           "made": 1,
           "attempts": 7,
           "pct": 0.1429
+        }
+      }
+    },
+    {
+      "player_id": "5105337",
+      "name": "Maliq Brown",
+      "team": "SA",
+      "position": "F",
+      "is_rookie": 1,
+      "rank": 46,
+      "games": 9,
+      "minutes": 5.56,
+      "points": 2.56,
+      "rebounds": 1.22,
+      "assists": 0.22,
+      "plus_minus": 0.78,
+      "shots": 12,
+      "made": 8,
+      "zones": {
+        "rim": {
+          "made": 4,
+          "attempts": 4,
+          "pct": 1.0
+        },
+        "mid": {
+          "made": 0,
+          "attempts": 0,
+          "pct": 0.0
+        },
+        "three": {
+          "made": 4,
+          "attempts": 8,
+          "pct": 0.5
         }
       }
     },
@@ -100879,6 +100894,258 @@
       "period": 2,
       "clock": "10:13",
       "description": "Darryn Peterson misses 25-foot three point pullup jump shot"
+    },
+    {
+      "player_id": "5107968",
+      "game_id": "401910115",
+      "date": "2026-12-15",
+      "x": -24.0,
+      "y": -1.0,
+      "made": 0,
+      "three": 1,
+      "distance": 24.1,
+      "type": "jumper",
+      "period": 2,
+      "clock": "8:15",
+      "description": "Ja'Kobi Gillespie misses 24-foot three point jumper"
+    },
+    {
+      "player_id": "5107968",
+      "game_id": "401910115",
+      "date": "2026-12-15",
+      "x": 9.0,
+      "y": 2.0,
+      "made": 0,
+      "three": 0,
+      "distance": 9.0,
+      "type": "shot",
+      "period": 3,
+      "clock": "4:48",
+      "description": "Ja'Kobi Gillespie misses two point shot"
+    },
+    {
+      "player_id": "5041951",
+      "game_id": "401910115",
+      "date": "2026-12-15",
+      "x": 3.0,
+      "y": 11.0,
+      "made": 0,
+      "three": 0,
+      "distance": 9.9,
+      "type": "floater",
+      "period": 1,
+      "clock": "6:05",
+      "description": "Meleek Thomas misses driving floating jump shot"
+    },
+    {
+      "player_id": "5041951",
+      "game_id": "401910115",
+      "date": "2026-12-15",
+      "x": 0.0,
+      "y": 1.0,
+      "made": 1,
+      "three": 0,
+      "distance": 0.6,
+      "type": "shot",
+      "period": 1,
+      "clock": "5:26",
+      "description": "Meleek Thomas makes 1-foot two point shot (Sam Merrill assists)"
+    },
+    {
+      "player_id": "5041951",
+      "game_id": "401910115",
+      "date": "2026-12-15",
+      "x": 0.0,
+      "y": 1.0,
+      "made": 1,
+      "three": 0,
+      "distance": 0.6,
+      "type": "shot",
+      "period": 1,
+      "clock": "3:28",
+      "description": "Meleek Thomas makes two point shot"
+    },
+    {
+      "player_id": "5041951",
+      "game_id": "401910115",
+      "date": "2026-12-15",
+      "x": 4.0,
+      "y": 4.0,
+      "made": 0,
+      "three": 0,
+      "distance": 4.7,
+      "type": "shot",
+      "period": 1,
+      "clock": "1:08",
+      "description": "Meleek Thomas misses two point shot"
+    },
+    {
+      "player_id": "5041951",
+      "game_id": "401910115",
+      "date": "2026-12-15",
+      "x": -22.0,
+      "y": 13.0,
+      "made": 1,
+      "three": 1,
+      "distance": 24.8,
+      "type": "jumper",
+      "period": 1,
+      "clock": "2.9",
+      "description": "Meleek Thomas makes 25-foot three point jumper (Evan Mobley assists)"
+    },
+    {
+      "player_id": "5041951",
+      "game_id": "401910115",
+      "date": "2026-12-15",
+      "x": -5.0,
+      "y": 5.0,
+      "made": 1,
+      "three": 0,
+      "distance": 6.1,
+      "type": "floater",
+      "period": 3,
+      "clock": "4:26",
+      "description": "Meleek Thomas makes 7-foot driving floating jump shot (Jarrett Allen assists)"
+    },
+    {
+      "player_id": "5041951",
+      "game_id": "401910115",
+      "date": "2026-12-15",
+      "x": 24.0,
+      "y": -2.0,
+      "made": 1,
+      "three": 1,
+      "distance": 24.3,
+      "type": "jumper",
+      "period": 3,
+      "clock": "2:28",
+      "description": "Meleek Thomas makes 23-foot three point jumper (Donovan Mitchell assists)"
+    },
+    {
+      "player_id": "5041951",
+      "game_id": "401910115",
+      "date": "2026-12-15",
+      "x": 22.0,
+      "y": 14.0,
+      "made": 0,
+      "three": 1,
+      "distance": 25.3,
+      "type": "jumper",
+      "period": 3,
+      "clock": "43.7",
+      "description": "Meleek Thomas misses 25-foot three point jumper"
+    },
+    {
+      "player_id": "5041951",
+      "game_id": "401910115",
+      "date": "2026-12-15",
+      "x": -23.0,
+      "y": -1.0,
+      "made": 0,
+      "three": 1,
+      "distance": 23.1,
+      "type": "jumper",
+      "period": 3,
+      "clock": "7.9",
+      "description": "Meleek Thomas misses 23-foot three point jumper"
+    },
+    {
+      "player_id": "4702134",
+      "game_id": "401910115",
+      "date": "2026-12-15",
+      "x": 1.0,
+      "y": 1.0,
+      "made": 1,
+      "three": 0,
+      "distance": 1.1,
+      "type": "layup",
+      "period": 2,
+      "clock": "8:03",
+      "description": "Norchad Omier makes 1-foot layup (Evan Mobley assists)"
+    },
+    {
+      "player_id": "4702134",
+      "game_id": "401910115",
+      "date": "2026-12-15",
+      "x": 0.0,
+      "y": 0.0,
+      "made": 0,
+      "three": 0,
+      "distance": 1.6,
+      "type": "tip-in",
+      "period": 2,
+      "clock": "4:07",
+      "description": "Norchad Omier misses tip shot"
+    },
+    {
+      "player_id": "4702134",
+      "game_id": "401910115",
+      "date": "2026-12-15",
+      "x": -1.0,
+      "y": 1.0,
+      "made": 0,
+      "three": 0,
+      "distance": 1.1,
+      "type": "layup",
+      "period": 4,
+      "clock": "8:08",
+      "description": "Norchad Omier misses layup"
+    },
+    {
+      "player_id": "5105809",
+      "game_id": "401910115",
+      "date": "2026-12-15",
+      "x": 6.0,
+      "y": 7.0,
+      "made": 1,
+      "three": 0,
+      "distance": 8.1,
+      "type": "floater",
+      "period": 1,
+      "clock": "1:42",
+      "description": "Tarris Reed Jr. makes 9-foot floating jump shot (Jordan McLaughlin assists)"
+    },
+    {
+      "player_id": "5105809",
+      "game_id": "401910115",
+      "date": "2026-12-15",
+      "x": 1.0,
+      "y": 1.0,
+      "made": 1,
+      "three": 0,
+      "distance": 1.1,
+      "type": "dunk",
+      "period": 2,
+      "clock": "5:23",
+      "description": "Tarris Reed Jr. makes driving dunk"
+    },
+    {
+      "player_id": "5105809",
+      "game_id": "401910115",
+      "date": "2026-12-15",
+      "x": 2.0,
+      "y": 3.0,
+      "made": 1,
+      "three": 0,
+      "distance": 2.5,
+      "type": "layup",
+      "period": 2,
+      "clock": "2:34",
+      "description": "Tarris Reed Jr. makes layup (Carter Bryant assists)"
+    },
+    {
+      "player_id": "5105809",
+      "game_id": "401910115",
+      "date": "2026-12-15",
+      "x": 2.0,
+      "y": 4.0,
+      "made": 0,
+      "three": 0,
+      "distance": 3.1,
+      "type": "shot",
+      "period": 3,
+      "clock": "4:04",
+      "description": "Tarris Reed Jr. misses two point shot"
     }
   ]
 }
