@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:02:09+00:00",
+  "generated_at": "2026-12-16T21:17:40+00:00",
   "season_year": 2027,
   "season_label": "2026-27",
   "featured_per_week": 3,
@@ -16245,7 +16245,7 @@
       "season_types": [
         "regular"
       ],
-      "games": 12,
+      "games": 13,
       "featured": [
         {
           "rank": 1,
@@ -16742,6 +16742,32 @@
   ],
   "recent_games": [
     {
+      "game_id": "401910116",
+      "date": "2026-12-15",
+      "season_type": "regular",
+      "away": {
+        "abbr": "DEN",
+        "score": 120
+      },
+      "home": {
+        "abbr": "POR",
+        "score": 111
+      },
+      "lines": [
+        {
+          "player_id": "4698719",
+          "name": "Trevon Brazile",
+          "team": "DEN",
+          "minutes": 21.0,
+          "points": 2,
+          "rebounds": 5,
+          "assists": 0,
+          "plus_minus": 4,
+          "efficiency": 5
+        }
+      ]
+    },
+    {
       "game_id": "401910115",
       "date": "2026-12-15",
       "season_type": "regular",
@@ -16799,6 +16825,20 @@
           "efficiency": 1
         }
       ]
+    },
+    {
+      "game_id": "401910114",
+      "date": "2026-12-14",
+      "season_type": "regular",
+      "away": {
+        "abbr": "NO",
+        "score": 103
+      },
+      "home": {
+        "abbr": "LAL",
+        "score": 111
+      },
+      "lines": []
     },
     {
       "game_id": "401910108",
@@ -16997,18 +17037,30 @@
       ]
     },
     {
-      "game_id": "401910114",
+      "game_id": "401910113",
       "date": "2026-12-14",
       "season_type": "regular",
       "away": {
-        "abbr": "NO",
-        "score": 103
+        "abbr": "MIN",
+        "score": 119
       },
       "home": {
-        "abbr": "LAL",
-        "score": 111
+        "abbr": "UTAH",
+        "score": 115
       },
-      "lines": []
+      "lines": [
+        {
+          "player_id": "5041955",
+          "name": "Darryn Peterson",
+          "team": "UTAH",
+          "minutes": 10.0,
+          "points": 1,
+          "rebounds": 1,
+          "assists": 2,
+          "plus_minus": -5,
+          "efficiency": 2
+        }
+      ]
     },
     {
       "game_id": "401910109",
@@ -17108,68 +17160,16 @@
           "efficiency": 6
         }
       ]
-    },
-    {
-      "game_id": "401910113",
-      "date": "2026-12-14",
-      "season_type": "regular",
-      "away": {
-        "abbr": "MIN",
-        "score": 119
-      },
-      "home": {
-        "abbr": "UTAH",
-        "score": 115
-      },
-      "lines": [
-        {
-          "player_id": "5041955",
-          "name": "Darryn Peterson",
-          "team": "UTAH",
-          "minutes": 10.0,
-          "points": 1,
-          "rebounds": 1,
-          "assists": 2,
-          "plus_minus": -5,
-          "efficiency": 2
-        }
-      ]
-    },
-    {
-      "game_id": "401910110",
-      "date": "2026-12-14",
-      "season_type": "regular",
-      "away": {
-        "abbr": "GS",
-        "score": 129
-      },
-      "home": {
-        "abbr": "MEM",
-        "score": 135
-      },
-      "lines": [
-        {
-          "player_id": "5175737",
-          "name": "Yaxel Lendeborg",
-          "team": "GS",
-          "minutes": 33.0,
-          "points": 12,
-          "rebounds": 8,
-          "assists": 3,
-          "plus_minus": -15,
-          "efficiency": 16
-        }
-      ]
     }
   ],
   "totals": {
-    "games": 449,
+    "games": 450,
     "games_by_type": {
-      "regular": 382,
+      "regular": 383,
       "preseason": 67
     },
     "players": 662,
-    "shots": 78991,
+    "shots": 79151,
     "weeks": 12
   }
 }

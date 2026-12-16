@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-16T06:02:11+00:00",
+  "generated_at": "2026-12-16T21:17:42+00:00",
   "season_year": 2027,
   "season_label": "2026-27",
   "scope": "rookies",
   "totals": {
-    "games": 449,
-    "games_with_shots": 400,
+    "games": 450,
+    "games_with_shots": 401,
     "players": 73,
     "players_with_shots": 69,
-    "shots": 6560,
+    "shots": 6562,
     "made": 2867,
     "weeks": 12
   },
@@ -153,9 +153,9 @@
       "season_types": [
         "regular"
       ],
-      "games": 12,
-      "shots": 148,
-      "players": 21
+      "games": 13,
+      "shots": 150,
+      "players": 22
     }
   ],
   "games": [
@@ -6893,6 +6893,21 @@
       },
       "shots": 18,
       "players": 4
+    },
+    {
+      "game_id": "401910116",
+      "date": "2026-12-15",
+      "season_type": "regular",
+      "away": {
+        "abbr": "DEN",
+        "score": 120
+      },
+      "home": {
+        "abbr": "POR",
+        "score": 111
+      },
+      "shots": 2,
+      "players": 1
     }
   ],
   "players": [
@@ -7431,19 +7446,19 @@
       "position": "F",
       "is_rookie": 1,
       "rank": 17,
-      "games": 28,
-      "minutes": 17.75,
-      "points": 6.71,
-      "rebounds": 4.29,
-      "assists": 0.32,
-      "plus_minus": -1.36,
-      "shots": 119,
+      "games": 29,
+      "minutes": 17.86,
+      "points": 6.55,
+      "rebounds": 4.31,
+      "assists": 0.31,
+      "plus_minus": -1.17,
+      "shots": 121,
       "made": 74,
       "zones": {
         "rim": {
           "made": 51,
-          "attempts": 63,
-          "pct": 0.8095
+          "attempts": 64,
+          "pct": 0.7969
         },
         "mid": {
           "made": 0,
@@ -7452,8 +7467,8 @@
         },
         "three": {
           "made": 23,
-          "attempts": 52,
-          "pct": 0.4423
+          "attempts": 53,
+          "pct": 0.434
         }
       }
     },
@@ -8514,45 +8529,12 @@
       }
     },
     {
-      "player_id": "4065813",
-      "name": "Alpha Diallo",
-      "team": "DEN",
-      "position": "F",
-      "is_rookie": 1,
-      "rank": 50,
-      "games": 24,
-      "minutes": 6.0,
-      "points": 1.38,
-      "rebounds": 0.96,
-      "assists": 0.42,
-      "plus_minus": -0.46,
-      "shots": 34,
-      "made": 12,
-      "zones": {
-        "rim": {
-          "made": 9,
-          "attempts": 14,
-          "pct": 0.6429
-        },
-        "mid": {
-          "made": 0,
-          "attempts": 5,
-          "pct": 0.0
-        },
-        "three": {
-          "made": 3,
-          "attempts": 15,
-          "pct": 0.2
-        }
-      }
-    },
-    {
       "player_id": "4432737",
       "name": "Jaden Bradley",
       "team": "TOR",
       "position": "G",
       "is_rookie": 1,
-      "rank": 51,
+      "rank": 50,
       "games": 27,
       "minutes": 5.41,
       "points": 1.78,
@@ -8576,6 +8558,39 @@
           "made": 1,
           "attempts": 2,
           "pct": 0.5
+        }
+      }
+    },
+    {
+      "player_id": "4065813",
+      "name": "Alpha Diallo",
+      "team": "DEN",
+      "position": "F",
+      "is_rookie": 1,
+      "rank": 51,
+      "games": 25,
+      "minutes": 5.76,
+      "points": 1.32,
+      "rebounds": 0.92,
+      "assists": 0.4,
+      "plus_minus": -0.44,
+      "shots": 34,
+      "made": 12,
+      "zones": {
+        "rim": {
+          "made": 9,
+          "attempts": 14,
+          "pct": 0.6429
+        },
+        "mid": {
+          "made": 0,
+          "attempts": 5,
+          "pct": 0.0
+        },
+        "three": {
+          "made": 3,
+          "attempts": 15,
+          "pct": 0.2
         }
       }
     },
@@ -101146,6 +101161,34 @@
       "period": 3,
       "clock": "4:04",
       "description": "Tarris Reed Jr. misses two point shot"
+    },
+    {
+      "player_id": "4698719",
+      "game_id": "401910116",
+      "date": "2026-12-15",
+      "x": 23.0,
+      "y": 3.0,
+      "made": 0,
+      "three": 1,
+      "distance": 23.0,
+      "type": "jumper",
+      "period": 2,
+      "clock": "4:12",
+      "description": "Trevon Brazile misses 23-foot three point jumper"
+    },
+    {
+      "player_id": "4698719",
+      "game_id": "401910116",
+      "date": "2026-12-15",
+      "x": 0.0,
+      "y": 2.0,
+      "made": 0,
+      "three": 0,
+      "distance": 0.4,
+      "type": "layup",
+      "period": 2,
+      "clock": "3:42",
+      "description": "Trevon Brazile misses layup"
     }
   ]
 }
