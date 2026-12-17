@@ -272,7 +272,7 @@
         return (
           '<button type="button" class="player-row' + (selected ? " is-selected" : "") + '"' +
           ' data-player="' + escapeHtml(player.player_id) + '">' +
-          '<i class="swatch" style="background:' + colorFor(player.player_id) + '"></i>' +
+          PlayerPhotos.html(player.player_id, player.name, 28) +
           '<span class="pr-name">' + escapeHtml(player.name) + "</span>" +
           '<span class="pr-team">' + escapeHtml(player.team || "") + "</span>" +
           '<span class="pr-shots">' + player.shots + "</span>" +
@@ -405,7 +405,11 @@
     el.detailBody.innerHTML =
       '<div class="detail-card">' +
       '<div class="detail-head">' +
-      '<i class="swatch big" style="background:' + colorFor(shot.player_id) + '"></i>' +
+      PlayerPhotos.html(
+        shot.player_id,
+        player ? player.name : shot.player_id,
+        44
+      ) +
       "<div>" +
       '<h3 class="player-name">' + escapeHtml(player ? player.name : shot.player_id) + "</h3>" +
       '<p class="player-team">' + escapeHtml(player ? player.team + " · " + player.position : "") + "</p>" +

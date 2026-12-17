@@ -146,12 +146,15 @@
     return (
       '<article class="card">' +
       '<div class="card-head">' +
+      '<div class="card-player">' +
+      PlayerPhotos.html(player.player_id, player.name, 36) +
       "<div>" +
       '<span class="rank-badge">#' + player.rank + " · " + escapeHtml(player.team || "") + "</span>" +
       '<h3 class="player-name">' + escapeHtml(player.name) + "</h3>" +
       '<p class="player-team">' + escapeHtml(player.position || "") + " · week " + (week.games || 0) + " game(s)" +
       (player.is_rookie ? " · rookie" : "") +
       (player.overall_rank ? " · overall #" + player.overall_rank : "") + "</p>" +
+      "</div>" +
       "</div>" +
       '<div class="stat-strip">' +
       statCell("PPG", one(week.points)) +
@@ -223,6 +226,7 @@
     return (
       "<tr" + (featuredIds.has(row.player_id) ? ' class="is-featured"' : "") + ">" +
       "<td>" + row.rank + "</td>" +
+      '<td class="photo-cell">' + PlayerPhotos.html(row.player_id, row.name, 26) + "</td>" +
       '<td class="player-cell">' + escapeHtml(row.name) + "</td>" +
       '<td class="team-cell">' + escapeHtml(row.team) + "</td>" +
       '<td class="num">' + row.games + "</td>" +
