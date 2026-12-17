@@ -29,6 +29,12 @@ from typing import Iterable, Optional
 import pandas as pd
 
 from src.config import ROOT
+from src.analysis.efficiency import (
+    BOX_EFFICIENCY_FORMULA,
+    IMPACT_SCORE_FORMULA,
+    box_efficiency,
+    impact_score,
+)
 from src.season_tracker import DB_PATH, load_games, load_player_stats, load_shots
 
 logger = logging.getLogger(__name__)
@@ -63,8 +69,8 @@ _STAT_COLUMNS = [
 
 PERFORMANCE_SCORE_NOTE = "impact score"
 ROTY_RANKING_NOTE = "unofficial ROTY candidate ranking · impact score"
-PERFORMANCE_SCORE_FORMULA = "PTS + 1.2×REB + 1.5×AST + 2×STL + 2×BLK − TOV"
-EFFICIENCY_FORMULA = "PTS + REB + AST + STL + BLK − missed FG − missed FT − TOV"
+PERFORMANCE_SCORE_FORMULA = IMPACT_SCORE_FORMULA
+EFFICIENCY_FORMULA = BOX_EFFICIENCY_FORMULA
 
 
 # ── Helpers ──────────────────────────────────────────────────────────────────
@@ -119,15 +125,17 @@ def aggregate_stats(stats: pd.DataFrame) -> pd.DataFrame:
     agg["steals_per_game"] = (agg["total_steals"] / games).fillna(0).astype(float).round(2)
     agg["blocks_per_game"] = (agg["total_blocks"] / games).fillna(0).astype(float).round(2)
     agg["plus_minus_per_game"] = (agg["plus_minus"] / games).fillna(0).astype(float).round(2)
-    agg["efficiency_per_game"] = (
-        agg["total_points"]
-        + agg["total_rebounds"]
-        + agg["total_assists"]
-        + agg["total_steals"]
-        + agg["total_blocks"]
-        - (agg["field_goals_attempted"] - agg["field_goals_made"])
-        - (agg["free_throws_attempted"] - agg["free_throws_made"])
-        - agg["total_turnovers"]
+    agg["efficiency_per_game"] = box_efficiency(
+        agg["total_points"],
+        agg["total_rebounds"],
+        agg["total_assists"],
+        agg["total_steals"],
+        agg["total_blocks"],
+        agg["field_goals_made"],
+        agg["field_goals_attempted"],
+        agg["free_throws_made"],
+        agg["free_throws_attempted"],
+        agg["total_turnovers"],
     ).div(games).fillna(0).astype(float).round(2)
     agg["field_goal_pct"] = [
         _safe_rate(m, a) for m, a in zip(agg["field_goals_made"], agg["field_goals_attempted"])
@@ -138,13 +146,13 @@ def aggregate_stats(stats: pd.DataFrame) -> pd.DataFrame:
     agg["free_throw_pct"] = [
         _safe_rate(m, a) for m, a in zip(agg["free_throws_made"], agg["free_throws_attempted"])
     ]
-    agg["performance_score"] = (
-        agg["points_per_game"]
-        + 1.2 * agg["rebounds_per_game"]
-        + 1.5 * agg["assists_per_game"]
-        + 2.0 * agg["steals_per_game"]
-        + 2.0 * agg["blocks_per_game"]
-        - agg["turnovers_per_game"]
+    agg["performance_score"] = impact_score(
+        agg["points_per_game"],
+        agg["rebounds_per_game"],
+        agg["assists_per_game"],
+        agg["steals_per_game"],
+        agg["blocks_per_game"],
+        agg["turnovers_per_game"],
     ).round(2)
 
     return agg[_STAT_COLUMNS].reset_index(drop=True)
@@ -549,14 +557,18 @@ def build_timeline(
                     "assists": int(line_row.assists),
                     "plus_minus": int(line_row.plus_minus),
                     "efficiency": int(
-                        line_row.points
-                        + line_row.rebounds
-                        + line_row.assists
-                        + line_row.steals
-                        + line_row.blocks
-                        - (line_row.field_goals_attempted - line_row.field_goals_made)
-                        - (line_row.free_throws_attempted - line_row.free_throws_made)
-                        - line_row.turnovers
+                        box_efficiency(
+                            line_row.points,
+                            line_row.rebounds,
+                            line_row.assists,
+                            line_row.steals,
+                            line_row.blocks,
+                            line_row.field_goals_made,
+                            line_row.field_goals_attempted,
+                            line_row.free_throws_made,
+                            line_row.free_throws_attempted,
+                            line_row.turnovers,
+                        )
                     ),
                 }
             )

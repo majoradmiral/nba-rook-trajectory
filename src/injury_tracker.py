@@ -34,6 +34,7 @@ import pandas as pd
 import requests
 
 from src.config import ROOT
+from src.analysis.efficiency import BOX_EFFICIENCY_FORMULA, box_efficiency
 from src.espn_client import BASE_URL
 from src.season_tracker import DB_PATH, load_games, load_player_stats
 
@@ -68,7 +69,7 @@ _CATEGORY_PATTERNS: tuple[tuple[str, tuple[str, ...]], ...] = (
 )
 
 _COMPETITIVE_TYPES = ("regular", "playoffs")
-EFFICIENCY_FORMULA = "PTS + REB + AST + STL + BLK − missed FG − missed FT − TOV"
+EFFICIENCY_FORMULA = BOX_EFFICIENCY_FORMULA
 EFF_DELTA_NOTE = (
     "Team EFF while absent minus team EFF while active. Negative means the "
     "team was worse without the player; positive means it was better."
@@ -104,14 +105,18 @@ def _mean(values: list[float]) -> Optional[float]:
 def efficiency(row: object) -> float:
     """Box-score efficiency for one player-game row."""
     return round(
-        _number(getattr(row, "points", 0))
-        + _number(getattr(row, "rebounds", 0))
-        + _number(getattr(row, "assists", 0))
-        + _number(getattr(row, "steals", 0))
-        + _number(getattr(row, "blocks", 0))
-        - (_number(getattr(row, "field_goals_attempted", 0)) - _number(getattr(row, "field_goals_made", 0)))
-        - (_number(getattr(row, "free_throws_attempted", 0)) - _number(getattr(row, "free_throws_made", 0)))
-        - _number(getattr(row, "turnovers", 0)),
+        box_efficiency(
+            _number(getattr(row, "points", 0)),
+            _number(getattr(row, "rebounds", 0)),
+            _number(getattr(row, "assists", 0)),
+            _number(getattr(row, "steals", 0)),
+            _number(getattr(row, "blocks", 0)),
+            _number(getattr(row, "field_goals_made", 0)),
+            _number(getattr(row, "field_goals_attempted", 0)),
+            _number(getattr(row, "free_throws_made", 0)),
+            _number(getattr(row, "free_throws_attempted", 0)),
+            _number(getattr(row, "turnovers", 0)),
+        ),
         2,
     )
 

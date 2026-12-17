@@ -2,9 +2,8 @@
 
 Rewrites the block between the ``<!-- TOP_PERFORMERS:START -->`` and
 ``<!-- TOP_PERFORMERS:END -->`` markers with the best-performing rookies,
-ranked by a per-game impact score:
-
-    PTS + 1.2*REB + 1.5*AST + 2*STL + 2*BLK - TOV
+ranked by the canonical per-game impact score in
+:mod:`src.analysis.efficiency`.
 
 Regular season and playoff games are used once they exist; preseason totals are
 the fallback before opening night. Everything outside the markers is left
@@ -26,6 +25,7 @@ from typing import Iterable, Optional
 import pandas as pd
 
 from src.config import ROOT
+from src.analysis.efficiency import box_efficiency, impact_score
 from src.preseason_db import DB_PATH, load_preseason_rookie_totals
 
 logger = logging.getLogger(__name__)
@@ -83,13 +83,13 @@ def _add_performance_score(frame: pd.DataFrame) -> pd.DataFrame:
         games = frame["games_played"].replace(0, pd.NA)
         frame["plus_minus_per_game"] = (frame["plus_minus"] / games).fillna(0).astype(float)
 
-    frame["performance_score"] = (
-        frame["points_per_game"]
-        + 1.2 * frame["rebounds_per_game"]
-        + 1.5 * frame["assists_per_game"]
-        + 2.0 * frame["steals_per_game"]
-        + 2.0 * frame["blocks_per_game"]
-        - frame["turnovers_per_game"]
+    frame["performance_score"] = impact_score(
+        frame["points_per_game"],
+        frame["rebounds_per_game"],
+        frame["assists_per_game"],
+        frame["steals_per_game"],
+        frame["blocks_per_game"],
+        frame["turnovers_per_game"],
     ).round(2)
     efficiency_components = {
         "points": ("total_points", "points"),
@@ -107,21 +107,17 @@ def _add_performance_score(frame: pd.DataFrame) -> pd.DataFrame:
         name: _per_game(frame, columns, f"{name}_per_game")
         for name, columns in efficiency_components.items()
     }
-    frame["efficiency_per_game"] = (
-        per_game_components["points"]
-        + per_game_components["rebounds"]
-        + per_game_components["assists"]
-        + per_game_components["steals"]
-        + per_game_components["blocks"]
-        - (
-            per_game_components["field_goals_attempted"]
-            - per_game_components["field_goals_made"]
-        )
-        - (
-            per_game_components["free_throws_attempted"]
-            - per_game_components["free_throws_made"]
-        )
-        - per_game_components["turnovers"]
+    frame["efficiency_per_game"] = box_efficiency(
+        per_game_components["points"],
+        per_game_components["rebounds"],
+        per_game_components["assists"],
+        per_game_components["steals"],
+        per_game_components["blocks"],
+        per_game_components["field_goals_made"],
+        per_game_components["field_goals_attempted"],
+        per_game_components["free_throws_made"],
+        per_game_components["free_throws_attempted"],
+        per_game_components["turnovers"],
     ).round(2)
     return frame
 

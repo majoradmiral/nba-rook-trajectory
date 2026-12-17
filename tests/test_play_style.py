@@ -47,8 +47,8 @@ class TestComputePlayStyle:
         result = compute_play_style(draft_sample)
         row = result.iloc[0]
         expected = (
-            row["rookie_ppg"] + row["rookie_rpg"] + row["rookie_apg"]
-            + row["rookie_spg"] + row["rookie_bpg"] - row["rookie_tpg"]
+            row["rookie_ppg"] + 1.2 * row["rookie_rpg"] + 1.5 * row["rookie_apg"]
+            + 2.0 * row["rookie_spg"] + 2.0 * row["rookie_bpg"] - row["rookie_tpg"]
         )
         assert abs(row["efficiency_index"] - expected) < 1e-6
 
