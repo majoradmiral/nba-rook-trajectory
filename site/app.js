@@ -65,6 +65,15 @@
     const number = Number(value);
     return (number > 0 ? "+" : "") + number.toFixed(1);
   };
+  const featuredColors = ["#53d3a6", "#7aa8ff", "#ffb86b", "#d69cff", "#ff7a90"];
+  const colorFor = (playerId) => {
+    const text = String(playerId == null ? "" : playerId);
+    let hash = 0;
+    for (let i = 0; i < text.length; i += 1) {
+      hash = ((hash * 31) + text.charCodeAt(i)) >>> 0;
+    }
+    return featuredColors[hash % featuredColors.length];
+  };
 
   /* ── Rendering ─────────────────────────────────────────────────────────── */
 
@@ -123,9 +132,10 @@
     const made = (zone && zone.made) || 0;
     const ratio = attempts ? (made / attempts) * 100 : 0;
     return (
-      '<div class="zone"><span>' + label + "</span>" +
-      '<span class="zone-track"><span class="zone-fill" style="width:' + ratio.toFixed(0) + '%"></span></span>' +
-      '<span class="zone-val">' + made + "/" + attempts + "</span></div>"
+      '<div class="zone" aria-label="' + label + ': ' + made + ' made of ' + attempts + ' attempts, ' + ratio.toFixed(1) + '%">' +
+      '<span class="zone-label">' + label + "</span>" +
+      '<span class="zone-track" aria-hidden="true"><span class="zone-fill" style="width:' + ratio.toFixed(0) + '%"></span></span>' +
+      '<span class="zone-val"><strong>' + made + "/" + attempts + '</strong><span>' + ratio.toFixed(1) + '%</span></span></div>'
     );
   }
 
@@ -165,9 +175,10 @@
       "</div>" +
       '<div class="court-wrap">' + chart + "</div>" +
       '<div class="zone-bar">' +
-      zoneRow("Rim", player.zones && player.zones.rim) +
+      '<div class="zone-heading"><span>Shot zones</span><span>FG% <span aria-hidden="true">·</span> made / attempts</span></div>' +
+      zoneRow("At rim", player.zones && player.zones.rim) +
       zoneRow("Mid-range", player.zones && player.zones.mid) +
-      zoneRow("Three", player.zones && player.zones.three) +
+      zoneRow("3-point", player.zones && player.zones.three) +
       "</div>" +
       '<div class="card-foot">' +
       "<span>Season " + one(season.points) + " PPG · " + one(season.rebounds) + " RPG · " +
