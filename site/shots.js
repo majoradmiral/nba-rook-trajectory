@@ -26,6 +26,8 @@
     pinned: null,
     lastSeen: null,
     rendered: false,
+    comparing: false,
+    comparedPlayers: [],
   };
 
   let courtChart = null;
@@ -43,6 +45,7 @@
     playersList: document.getElementById("players-list"),
     search: document.getElementById("player-search"),
     clearPlayer: document.getElementById("clear-player"),
+    compareMode: document.getElementById("compare-mode-btn"),
     scopeStats: document.getElementById("scope-stats"),
     rail: document.getElementById("week-rail"),
     weekNote: document.getElementById("week-note"),
@@ -55,6 +58,9 @@
     refresh: document.getElementById("refresh-btn"),
     copyShot: document.getElementById("copy-shot-btn"),
     pinShot: document.getElementById("pin-shot-btn"),
+    profile: document.getElementById("player-profile"),
+    profileTitle: document.getElementById("profile-title"),
+    profileNote: document.getElementById("profile-note"),
     viewButtons: document.querySelectorAll('[data-view]'),
   };
 
@@ -65,6 +71,13 @@
 
   const one = (value) => (value == null ? "—" : Number(value).toFixed(1));
   const pct = (value) => (value == null ? "—" : (Number(value) * 100).toFixed(1) + "%");
+  const ordinal = (value) => {
+    const rank = Math.round(Number(value));
+    const suffix = rank % 100 >= 11 && rank % 100 <= 13
+      ? "th"
+      : rank % 10 === 1 ? "st" : rank % 10 === 2 ? "nd" : rank % 10 === 3 ? "rd" : "th";
+    return rank + suffix;
+  };
   const plusMinus = (value) => {
     if (value == null) return "—";
     const number = Number(value);
@@ -175,7 +188,7 @@
     let made = 0;
     list.forEach((shot) => {
       const distance = Number(shot.distance);
-      if (shot.three || distance >= 22) zones.three += 1;
+      if (shot.three) zones.three += 1;
       else if (distance <= 8) zones.rim += 1;
       else zones.mid += 1;
       if (shot.made) made += 1;
@@ -249,7 +262,6 @@
   function renderPlayers() {
     const needle = state.search.trim().toLowerCase();
     const list = players()
-      .filter((player) => player.shots > 0)
       .filter((player) => {
         if (!needle) return true;
         return (
@@ -266,17 +278,19 @@
 
     el.playersList.innerHTML = list
       .map((player) => {
-        const selected = state.player === player.player_id;
+        const selected = state.comparedPlayers.indexOf(player.player_id) !== -1 ||
+          state.player === player.player_id;
         const made = player.made;
         const ratio = player.shots ? (made / player.shots) * 100 : 0;
         return (
           '<button type="button" class="player-row' + (selected ? " is-selected" : "") + '"' +
+          ' aria-pressed="' + String(selected) + '"' +
           ' data-player="' + escapeHtml(player.player_id) + '">' +
           PlayerPhotos.html(player.player_id, player.name, 28) +
           '<span class="pr-name">' + escapeHtml(player.name) + "</span>" +
           '<span class="pr-team">' + escapeHtml(player.team || "") + "</span>" +
           '<span class="pr-shots">' + player.shots + "</span>" +
-          '<span class="pr-pct">' + ratio.toFixed(0) + "%</span>" +
+          '<span class="pr-pct">' + (player.shots ? ratio.toFixed(0) + "%" : "—") + "</span>" +
           "</button>"
         );
       })
@@ -284,6 +298,157 @@
 
     const selected = el.playersList.querySelector(".player-row.is-selected");
     if (selected && selected.scrollIntoView) selected.scrollIntoView({ block: "nearest" });
+  }
+
+  function formatMetric(metric) {
+    if (metric.value == null) return "—";
+    return metric.format === "percent" ? pct(metric.value) : one(metric.value);
+  }
+
+  function metricStatus(metric) {
+    if (metric.status === "limited_sample") {
+      return "Limited sample · " + metric.sample_count + "/" + metric.minimum_sample + " " + metric.sample_unit;
+    }
+    if (metric.status === "insufficient_peers") {
+      return "Insufficient position peers · " + metric.peer_count + "/" + metric.minimum_peers;
+    }
+    return metric.status.replace("_", " ") + " · " + ordinal(metric.percentile) + " percentile" +
+      (metric.higher_is_better ? "" : " · lower is better");
+  }
+
+  function metricClass(metric) {
+    return metric.status === "strength" || metric.status === "weakness" || metric.status === "typical"
+      ? " " + metric.status
+      : " is-unrated";
+  }
+
+  function renderMetric(metric, includeLabel) {
+    const score = Number.isFinite(Number(metric.percentile))
+      ? Math.max(0, Math.min(100, Number(metric.percentile)))
+      : 0;
+    return (
+      '<div class="profile-metric' + metricClass(metric) + '">' +
+      (includeLabel ? '<div class="profile-metric-head"><span>' + escapeHtml(metric.label) + "</span>" : "") +
+      (includeLabel ? '<strong>' + formatMetric(metric) + "</strong></div>" : '<strong>' + formatMetric(metric) + "</strong>") +
+      '<div class="profile-track" aria-hidden="true"><span style="width:' + score.toFixed(1) + '%"></span></div>' +
+      '<div class="profile-metric-foot"><span>' + escapeHtml(metricStatus(metric)) + "</span></div>" +
+      "</div>"
+    );
+  }
+
+  function groupMetrics(metrics) {
+    const groups = new Map();
+    metrics.forEach((metric) => {
+      if (!groups.has(metric.category)) groups.set(metric.category, []);
+      groups.get(metric.category).push(metric);
+    });
+    return groups;
+  }
+
+  function renderPlayerProfile(player, compareHint) {
+    const metrics = player.metric_ratings || [];
+    const strengths = metrics
+      .filter((metric) => metric.status === "strength")
+      .sort((a, b) => b.percentile - a.percentile)
+      .slice(0, 3);
+    const weaknesses = metrics
+      .filter((metric) => metric.status === "weakness")
+      .sort((a, b) => a.percentile - b.percentile)
+      .slice(0, 3);
+    const categories = Array.from(groupMetrics(metrics).entries())
+      .map(([category, group]) =>
+        '<section class="profile-category"><h4>' + escapeHtml(category) + "</h4>" +
+        group.map((metric) => renderMetric(metric, true)).join("") + "</section>"
+      )
+      .join("");
+
+    el.profileTitle.textContent = "Player profile";
+    el.profileNote.textContent =
+      player.position + " · position peers · " + player.games + " games" +
+      (compareHint ? " · select more players to compare (up to 3)" : "");
+    el.profile.innerHTML =
+      '<div class="profile-layout">' +
+      '<div class="profile-overview">' +
+      '<div class="profile-player-head">' +
+      PlayerPhotos.html(player.player_id, player.name, 48) +
+      "<div><h3>" + escapeHtml(player.name) + "</h3><p>" +
+      escapeHtml(player.team || "") + " · " + escapeHtml(player.position || "Position unknown") + "</p></div>" +
+      "</div>" +
+      '<div class="profile-summary">' +
+      statCell("GP", player.games) +
+      statCell("MPG", one(player.minutes)) +
+      statCell("PPG", one(player.points)) +
+      statCell("RPG", one(player.rebounds)) +
+      "</div>" +
+      '<div class="profile-highlights">' +
+      '<section><h4>Strengths</h4>' +
+      (strengths.length
+        ? strengths.map((metric) => '<span class="profile-tag strength">' + escapeHtml(metric.label) + " · " + ordinal(metric.percentile) + "</span>").join("")
+        : '<p class="profile-empty">No qualified strengths yet.</p>') +
+      "</section>" +
+      '<section><h4>Weaknesses</h4>' +
+      (weaknesses.length
+        ? weaknesses.map((metric) => '<span class="profile-tag weakness">' + escapeHtml(metric.label) + " · " + ordinal(metric.percentile) + "</span>").join("")
+        : '<p class="profile-empty">No qualified weaknesses yet.</p>') +
+      "</section>" +
+      "</div>" +
+      '<p class="profile-method">Percentiles compare with same-position rookies; strength ≥75th and weakness ≤25th. Per-game ratings require 10 games; shooting requires 50 attempts and 4 qualified position peers. Turnovers are reverse-scored. Box-score EFF = PTS + REB + AST + STL + BLK − missed FG − missed FT − TO; defense here is steals and blocks, not tracking data. Development* assignment is unavailable in the current NBA-only feed.</p>' +
+      "</div>" +
+      '<div class="profile-breakdown">' + categories + "</div>" +
+      "</div>";
+  }
+
+  function renderPlayerComparison(selectedPlayers) {
+    const metricsByPlayer = selectedPlayers.map((player) => ({
+      player,
+      metrics: new Map((player.metric_ratings || []).map((metric) => [metric.key, metric])),
+    }));
+    const categories = Array.from(groupMetrics(selectedPlayers[0].metric_ratings || []).entries());
+    el.profileTitle.textContent = "Player comparison";
+    el.profileNote.textContent =
+      selectedPlayers.length + " players · each percentile uses that player's position peers";
+    el.profile.innerHTML =
+      '<div class="comparison-grid" style="--comparison-count:' + selectedPlayers.length + '">' +
+      '<div class="comparison-head"><span>Metric</span>' +
+      metricsByPlayer.map(({ player }) =>
+        '<div class="comparison-player">' +
+        PlayerPhotos.html(player.player_id, player.name, 34) +
+        "<span>" + escapeHtml(player.name) + "<small>" + escapeHtml(player.position || "Position unknown") + " · " +
+        player.games + " GP</small></span></div>"
+      ).join("") +
+      "</div>" +
+      categories.map(([category, metrics]) =>
+        '<section class="comparison-category"><h4>' + escapeHtml(category) + "</h4>" +
+        metrics.map((metric) =>
+          '<div class="comparison-row"><strong>' + escapeHtml(metric.label) + "</strong>" +
+          metricsByPlayer.map(({ metrics: playerMetrics }) => {
+            const playerMetric = playerMetrics.get(metric.key);
+            return '<div>' + (playerMetric ? renderMetric(playerMetric, false) : "—") + "</div>";
+          }).join("") +
+          "</div>"
+        ).join("") +
+        "</section>"
+      ).join("") +
+      '<p class="profile-method">Percentiles are position-relative, not directly comparable across different positions. Per-game ratings require 10 games; shooting requires 50 attempts and 4 qualified position peers. Turnovers are reverse-scored; defense here is steals and blocks, not tracking data. Development* assignment is unavailable in the current NBA-only feed.</p>' +
+      "</div>";
+  }
+
+  function renderProfile() {
+    const compared = state.comparedPlayers
+      .map((playerId) => playersById.get(playerId))
+      .filter(Boolean);
+    if (compared.length >= 2) {
+      renderPlayerComparison(compared);
+      return;
+    }
+    const player = playersById.get(state.player || (compared[0] && compared[0].player_id));
+    if (!player) {
+      el.profileTitle.textContent = "Player profile";
+      el.profileNote.textContent = state.comparing ? "Select 2–3 players to compare" : "Select a player or compare up to three";
+      el.profile.innerHTML = '<div class="empty-state">Select a player to inspect strengths, weaknesses, and sample sizes.</div>';
+      return;
+    }
+    renderPlayerProfile(player, state.comparing);
   }
 
   function renderStats(list) {
@@ -461,8 +626,11 @@
         : ago < 3600
           ? Math.round(ago / 60) + " min ago"
           : Math.round(ago / 3600) + " h ago";
-    el.statusText.textContent = "updated " + age;
-    el.statusPill.classList.toggle("is-stale", ago != null && ago > 86400);
+    const through = data.data_through || null;
+    const throughTime = through ? new Date(through + "T23:59:59").getTime() : null;
+    const stale = throughTime != null && Date.now() - throughTime > 3 * 86400000;
+    el.statusText.textContent = through ? "data through " + through : "generated " + age;
+    el.statusPill.classList.toggle("is-stale", stale);
   }
 
   function render() {
@@ -493,12 +661,14 @@
 
     renderViewMode();
     renderSplitToggle();
+    renderCompareMode();
     renderRail();
     renderCourt(list);
     renderPlayers();
     renderStats(list);
     renderGames();
     renderDetail();
+    renderProfile();
     renderStatus();
   }
 
@@ -518,6 +688,15 @@
     el.splitMisses.textContent = "Separate misses: " + (state.splitMisses ? "on" : "off");
   }
 
+  function renderCompareMode() {
+    el.compareMode.setAttribute("aria-pressed", String(state.comparing));
+    el.compareMode.textContent = state.comparing
+      ? "Choose players (" + state.comparedPlayers.length + "/3) · done"
+      : state.comparedPlayers.length
+        ? "Edit comparison (" + state.comparedPlayers.length + "/3)"
+        : "Compare players";
+  }
+
   /* ── State changes ─────────────────────────────────────────────────────── */
 
   function setScope(kind, value) {
@@ -530,7 +709,23 @@
   }
 
   function selectPlayer(playerId) {
+    state.comparedPlayers = [];
     state.player = state.player === playerId ? null : playerId;
+    render();
+    writeUrlState();
+  }
+
+  function toggleComparedPlayer(playerId) {
+    const index = state.comparedPlayers.indexOf(playerId);
+    if (index !== -1) {
+      state.comparedPlayers.splice(index, 1);
+    } else if (state.comparedPlayers.length < 3) {
+      state.comparedPlayers.push(playerId);
+    } else {
+      toast("Compare up to three players at a time");
+      return;
+    }
+    state.player = null;
     render();
     writeUrlState();
   }
@@ -542,10 +737,12 @@
     const week = Number(params.get("week"));
     const game = params.get("game");
     const player = params.get("player");
+    const compare = params.get("compare");
     return {
       week: Number.isFinite(week) && week > 0 ? week : null,
       game: game || null,
       player: player || null,
+      compare: compare ? compare.split(",") : [],
       split: params.get("split") !== "0",
     };
   }
@@ -556,6 +753,9 @@
     if (state.scope.kind === "week") params.set("week", String(state.scope.index));
     if (state.scope.kind === "game") params.set("game", state.scope.gameId);
     if (state.player) params.set("player", state.player);
+    if (state.comparedPlayers.length) {
+      params.set("compare", state.comparedPlayers.join(","));
+    }
     params.set("split", state.splitMisses ? "1" : "0");
     const query = params.toString();
     window.history.replaceState(
@@ -605,6 +805,10 @@
   el.playersList.addEventListener("click", (event) => {
     const row = event.target.closest("[data-player]");
     if (!row) return;
+    if (state.comparing) {
+      toggleComparedPlayer(row.dataset.player);
+      return;
+    }
     selectPlayer(row.dataset.player);
   });
 
@@ -615,7 +819,16 @@
 
   el.clearPlayer.addEventListener("click", () => {
     state.player = null;
+    state.comparedPlayers = [];
+    state.comparing = false;
     state.pinned = null;
+    render();
+    writeUrlState();
+  });
+
+  el.compareMode.addEventListener("click", () => {
+    state.comparing = !state.comparing;
+    if (state.comparing) state.player = null;
     render();
     writeUrlState();
   });
@@ -666,6 +879,8 @@
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape") {
       state.player = null;
+      state.comparedPlayers = [];
+      state.comparing = false;
       state.pinned = null;
       state.view = "court";
       render();
@@ -752,6 +967,10 @@
     if (requested.player && playersById.has(requested.player)) {
       state.player = requested.player;
     }
+    state.comparedPlayers = requested.compare
+      .filter((playerId) => playersById.has(playerId))
+      .slice(0, 3);
+    state.comparing = false;
     render();
     writeUrlState();
     setInterval(() => loadData(true), POLL_MS);

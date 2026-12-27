@@ -86,6 +86,15 @@ def _safe_rate(numerator: float, denominator: float) -> float:
     return round(numerator / denominator, 4)
 
 
+def classify_shot_zone(is_three: int, distance: float) -> str:
+    """Classify a shot using its scoring value and distance from the rim."""
+    if is_three == 1:
+        return "three"
+    if distance <= RIM_FEET:
+        return "rim"
+    return "mid"
+
+
 def aggregate_stats(stats: pd.DataFrame) -> pd.DataFrame:
     """Aggregate player-game rows into per-player totals and per-game rates."""
     if stats.empty:
@@ -192,12 +201,7 @@ def _zone_counts(shots: pd.DataFrame) -> dict:
 
     for shot in shots.itertuples(index=False):
         distance = float(shot.distance)
-        if getattr(shot, "is_three", 0) or distance >= MID_RANGE_FEET:
-            key = "three"
-        elif distance <= RIM_FEET:
-            key = "rim"
-        else:
-            key = "mid"
+        key = classify_shot_zone(getattr(shot, "is_three", 0), distance)
         zones[key][1] += 1
         if shot.made:
             zones[key][0] += 1
@@ -497,6 +501,10 @@ def build_timeline(
                 "label": _label_for_week(start, end),
                 "season_types": types,
                 "games": int(len(week_games)),
+                "rankings": [
+                    {"name": row.player_name, "rank": int(row.rank)}
+                    for row in leaderboard.itertuples(index=False)
+                ],
                 "featured": players,
                 "headline": [player["name"] for player in players],
             }

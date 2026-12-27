@@ -323,8 +323,11 @@
     const generated = data.generated_at ? new Date(data.generated_at) : null;
     const ago = generated ? Math.max(0, Math.round((Date.now() - generated.getTime()) / 1000)) : null;
     const age = ago == null ? "unknown" : ago < 60 ? "just now" : ago < 3600 ? Math.round(ago / 60) + " min ago" : Math.round(ago / 3600) + " h ago";
-    el.statusText.textContent = "updated " + age;
-    el.statusPill.classList.toggle("is-stale", ago != null && ago > 86400);
+    const through = data.data_through || null;
+    const throughTime = through ? new Date(through + "T23:59:59").getTime() : null;
+    const stale = throughTime != null && Date.now() - throughTime > 3 * 86400000;
+    el.statusText.textContent = through ? "data through " + through : "generated " + age;
+    el.statusPill.classList.toggle("is-stale", stale);
   }
 
   function render() {

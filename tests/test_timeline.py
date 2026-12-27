@@ -125,6 +125,24 @@ def test_aggregate_stats_computes_rates():
     assert row["efficiency_per_game"] == 21.0
 
 
+def test_zone_counts_keeps_long_two_point_shots_out_of_three_point_zone():
+    shots = pd.DataFrame([
+        _shot_row(
+            "g1", "2026-10-20", "p1", "Alpha Rookie",
+            distance=22.5, is_three=0,
+        ),
+        _shot_row(
+            "g1", "2026-10-20", "p1", "Alpha Rookie",
+            distance=24.0, is_three=1,
+        ),
+    ])
+
+    zones = timeline._zone_counts(shots)
+
+    assert zones["mid"]["attempts"] == 1
+    assert zones["three"]["attempts"] == 1
+
+
 def test_rank_players_orders_by_plus_minus_per_game():
     games, stats, _ = sample_frames()
     ranked = timeline.rank_players(timeline.aggregate_stats(stats), rookies_only=True)
@@ -174,6 +192,20 @@ def test_build_timeline_groups_weeks_and_features_three_players():
     assert payload["leaderboard"][0]["efficiency"] == 21.0
     assert payload["recent_games"][1]["lines"][0]["efficiency"] == 19
     assert payload["efficiency_formula"] == timeline.EFFICIENCY_FORMULA
+
+
+def test_build_timeline_exports_all_weekly_ranks_for_comparison_charts():
+    games, stats, shots = sample_frames()
+
+    payload = timeline.build_timeline(games, stats, shots, per_week=1)
+    first_week = payload["weeks"][0]
+
+    assert len(first_week["featured"]) == 1
+    assert [row["name"] for row in first_week["rankings"]] == [
+        "Alpha Rookie",
+        "Beta Rookie",
+    ]
+    assert [row["rank"] for row in first_week["rankings"]] == [1, 2]
     assert payload["data_through"] == "2026-10-27"
     assert payload["ranking_note"] == timeline.ROTY_RANKING_NOTE
     assert payload["recent_games"][0]["game_id"] == "g3"

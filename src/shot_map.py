@@ -27,10 +27,9 @@ import pandas as pd
 from src.config import ROOT
 from src.season_tracker import DB_PATH, load_games, load_player_stats, load_shots
 from src.timeline import (
-    MID_RANGE_FEET,
-    RIM_FEET,
     RIM_OFFSET,
     aggregate_stats,
+    classify_shot_zone,
     rank_players,
     week_start,
 )
@@ -41,6 +40,25 @@ SITE_DIR = ROOT / "site"
 DATA_DIR = SITE_DIR / "data"
 
 SHOT_MAP_JS_NAME = "shots.js"
+MIN_RATING_GAMES = 10
+MIN_SHOOTING_ATTEMPTS = 50
+MIN_POSITION_PEERS = 4
+
+_PROFILE_METRICS = (
+    ("points", "Points", "Scoring", "points", "number", "games", MIN_RATING_GAMES, True),
+    ("efficiency", "Box-score EFF", "Scoring", "efficiency", "number", "games", MIN_RATING_GAMES, True),
+    ("rebounds", "Rebounds", "Rebounding", "rebounds", "number", "games", MIN_RATING_GAMES, True),
+    ("assists", "Assists", "Playmaking", "assists", "number", "games", MIN_RATING_GAMES, True),
+    ("turnovers", "Turnovers", "Ball security", "turnovers", "number", "games", MIN_RATING_GAMES, False),
+    ("steals", "Steals", "Defense", "steals", "number", "games", MIN_RATING_GAMES, True),
+    ("blocks", "Blocks", "Defense", "blocks", "number", "games", MIN_RATING_GAMES, True),
+    ("field_goal_pct", "FG%", "Shooting", "field_goal_pct", "percent", "field_goal_attempts", MIN_SHOOTING_ATTEMPTS, True),
+    ("three_point_pct", "3P%", "Shooting", "three_point_pct", "percent", "three_point_attempts", MIN_SHOOTING_ATTEMPTS, True),
+    ("free_throw_pct", "FT%", "Shooting", "free_throw_pct", "percent", "free_throw_attempts", MIN_SHOOTING_ATTEMPTS, True),
+    ("rim_pct", "At-rim FG%", "Shot zones", "rim_pct", "percent", "rim_attempts", MIN_SHOOTING_ATTEMPTS, True),
+    ("mid_pct", "Mid-range FG%", "Shot zones", "mid_pct", "percent", "mid_attempts", MIN_SHOOTING_ATTEMPTS, True),
+    ("three_zone_pct", "Three-point FG%", "Shot zones", "three_zone_pct", "percent", "three_attempts", MIN_SHOOTING_ATTEMPTS, True),
+)
 
 
 # ── Helpers ──────────────────────────────────────────────────────────────────
@@ -62,12 +80,7 @@ def _zone_counts(shots: pd.DataFrame) -> dict:
 
     for shot in shots.itertuples(index=False):
         distance = float(shot.distance)
-        if getattr(shot, "is_three", 0) or distance >= MID_RANGE_FEET:
-            key = "three"
-        elif distance <= RIM_FEET:
-            key = "rim"
-        else:
-            key = "mid"
+        key = classify_shot_zone(getattr(shot, "is_three", 0), distance)
         zones[key][1] += 1
         if shot.made:
             zones[key][0] += 1
@@ -88,6 +101,88 @@ def _week_label(start: date, end: date) -> str:
     return f"{start.strftime('%b %d')} – {end.strftime('%b %d, %Y')}"
 
 
+def _metric_value(player: dict, key: str) -> Optional[float]:
+    if key in {"rim_pct", "mid_pct", "three_zone_pct"}:
+        zone = {"rim_pct": "rim", "mid_pct": "mid", "three_zone_pct": "three"}[key]
+        value = player["zones"][zone]["pct"]
+    else:
+        value = player.get(key)
+    return float(value) if value is not None else None
+
+
+def _metric_sample(player: dict, key: str) -> int:
+    if key in {"rim_attempts", "mid_attempts", "three_attempts"}:
+        zone = {"rim_attempts": "rim", "mid_attempts": "mid", "three_attempts": "three"}[key]
+        return int(player["zones"][zone]["attempts"])
+    return int(player.get(key, 0))
+
+
+def _add_metric_ratings(players: list[dict], rookies_only: bool) -> None:
+    """Attach position-peer percentiles and sample qualification to each player."""
+    cohort = [
+        player for player in players
+        if not rookies_only or player["is_rookie"] == 1
+    ]
+
+    for player in players:
+        ratings = []
+        for key, label, category, value_key, format_type, sample_key, minimum, higher_is_better in _PROFILE_METRICS:
+            value = _metric_value(player, value_key)
+            sample_count = _metric_sample(player, sample_key)
+            peers = [
+                peer
+                for peer in cohort
+                if peer["position"] == player["position"]
+                and _metric_sample(peer, sample_key) >= minimum
+                and _metric_value(peer, value_key) is not None
+            ]
+
+            percentile = None
+            if sample_count < minimum:
+                status = "limited_sample"
+            elif len(peers) < MIN_POSITION_PEERS:
+                status = "insufficient_peers"
+            else:
+                if value is None:
+                    status = "insufficient_peers"
+                else:
+                    better = sum(
+                        1
+                        for peer in peers
+                        if (
+                            _metric_value(peer, value_key) < value
+                            if higher_is_better
+                            else _metric_value(peer, value_key) > value
+                        )
+                    )
+                    tied = sum(1 for peer in peers if _metric_value(peer, value_key) == value)
+                    percentile = round((better + tied / 2) / len(peers) * 100, 1)
+                    status = (
+                        "strength" if percentile >= 75
+                        else "weakness" if percentile <= 25
+                        else "typical"
+                    )
+
+            ratings.append(
+                {
+                    "key": key,
+                    "label": label,
+                    "category": category,
+                    "value": value,
+                    "format": format_type,
+                    "sample_count": sample_count,
+                    "sample_unit": "games" if sample_key == "games" else "attempts",
+                    "minimum_sample": minimum,
+                    "peer_count": len(peers),
+                    "minimum_peers": MIN_POSITION_PEERS,
+                    "percentile": percentile,
+                    "status": status,
+                    "higher_is_better": higher_is_better,
+                }
+            )
+        player["metric_ratings"] = ratings
+
+
 # ── Builder ──────────────────────────────────────────────────────────────────
 
 def build_shot_map(
@@ -103,6 +198,7 @@ def build_shot_map(
         "generated_at": generated_at.replace(microsecond=0).isoformat(),
         "season_year": int(games["season_year"].max()) if not games.empty else None,
         "season_label": "",
+        "data_through": None,
         "scope": "rookies" if rookies_only else "all",
         "totals": {},
         "weeks": [],
@@ -110,7 +206,7 @@ def build_shot_map(
         "players": [],
         "shots": [],
     }
-    if games.empty or stats.empty or shots.empty:
+    if games.empty or stats.empty:
         return payload
 
     season_year = payload["season_year"]
@@ -122,6 +218,7 @@ def build_shot_map(
     games["game_date"] = pd.to_datetime(games["game_date"]).dt.date
     stats["game_date"] = pd.to_datetime(stats["game_date"]).dt.date
     shots["game_date"] = pd.to_datetime(shots["game_date"]).dt.date
+    payload["data_through"] = max(stats["game_date"]).isoformat()
 
     # Distances are measured from the rim centre, not the baseline.
     if not shots.empty:
@@ -200,11 +297,21 @@ def build_shot_map(
     # ── Players ─────────────────────────────────────────────────────────────
     player_stats = aggregate_stats(stats[stats["player_id"].astype(str).isin(tracked_ids)])
     leaderboard = rank_players(player_stats, rookies_only=False, min_games=1)
+    attempt_totals = (
+        stats.assign(player_id=stats["player_id"].astype(str))
+        .groupby("player_id", as_index=True)
+        .agg(
+            field_goal_attempts=("field_goals_attempted", "sum"),
+            three_point_attempts=("three_pointers_attempted", "sum"),
+            free_throw_attempts=("free_throws_attempted", "sum"),
+        )
+    )
 
     player_rows = []
     for row in leaderboard.itertuples(index=False):
         player_id = str(row.player_id)
         player_shots = shots[shots["player_id"].astype(str) == player_id]
+        attempts = attempt_totals.loc[player_id]
         player_rows.append(
             {
                 "player_id": player_id,
@@ -218,12 +325,23 @@ def build_shot_map(
                 "points": float(row.points_per_game),
                 "rebounds": float(row.rebounds_per_game),
                 "assists": float(row.assists_per_game),
+                "turnovers": float(row.turnovers_per_game),
+                "steals": float(row.steals_per_game),
+                "blocks": float(row.blocks_per_game),
+                "efficiency": float(row.efficiency_per_game),
                 "plus_minus": float(row.plus_minus_per_game),
+                "field_goal_pct": float(row.field_goal_pct),
+                "three_point_pct": float(row.three_point_pct),
+                "free_throw_pct": float(row.free_throw_pct),
+                "field_goal_attempts": int(attempts["field_goal_attempts"]),
+                "three_point_attempts": int(attempts["three_point_attempts"]),
+                "free_throw_attempts": int(attempts["free_throw_attempts"]),
                 "shots": int(len(player_shots)),
                 "made": int(player_shots["made"].sum()) if not player_shots.empty else 0,
                 "zones": _zone_counts(player_shots),
             }
         )
+    _add_metric_ratings(player_rows, rookies_only=rookies_only)
     payload["players"] = player_rows
 
     # ── Shots ───────────────────────────────────────────────────────────────

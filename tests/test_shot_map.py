@@ -37,6 +37,7 @@ def test_build_shot_map_totals_and_lines():
     totals = payload["totals"]
     assert payload["season_year"] == 2027
     assert payload["season_label"] == "2026-27"
+    assert payload["data_through"] == "2026-10-27"
     assert totals["games"] == 3
     assert totals["games_with_shots"] == 2
     assert totals["players"] == 2
@@ -71,6 +72,76 @@ def test_build_shot_map_shot_rows_carry_ownership():
     assert shot["three"] == 0
 
 
+def test_zone_counts_keeps_long_two_point_shots_out_of_three_point_zone():
+    shots = pd.DataFrame([
+        {
+            "distance": 22.5,
+            "is_three": 0,
+            "made": 1,
+        },
+        {
+            "distance": 24.0,
+            "is_three": 1,
+            "made": 0,
+        },
+    ])
+
+    zones = shot_map._zone_counts(shots)
+
+    assert zones["mid"]["attempts"] == 1
+    assert zones["three"]["attempts"] == 1
+
+
+def test_metric_ratings_use_position_peers_and_preserve_sample_warnings():
+    players = []
+    for index, (games, points, turnovers, fg_attempts) in enumerate([
+        (12, 20.0, 1.0, 60),
+        (12, 15.0, 2.0, 60),
+        (12, 10.0, 3.0, 60),
+        (12, 5.0, 4.0, 49),
+        (9, 30.0, 0.5, 60),
+    ]):
+        players.append(
+            {
+                "player_id": f"p{index}",
+                "position": "G",
+                "is_rookie": 1,
+                "games": games,
+                "points": points,
+                "turnovers": turnovers,
+                "efficiency": points,
+                "rebounds": 4.0,
+                "assists": 3.0,
+                "steals": 1.0,
+                "blocks": 0.5,
+                "field_goal_pct": points / 40,
+                "three_point_pct": 0.35,
+                "free_throw_pct": 0.8,
+                "field_goal_attempts": fg_attempts,
+                "three_point_attempts": 60,
+                "free_throw_attempts": 60,
+                "zones": {
+                    "rim": {"attempts": 60, "pct": 0.6},
+                    "mid": {"attempts": 60, "pct": 0.4},
+                    "three": {"attempts": 60, "pct": 0.35},
+                },
+            }
+        )
+
+    shot_map._add_metric_ratings(players, rookies_only=True)
+    ratings = {rating["key"]: rating for rating in players[0]["metric_ratings"]}
+    limited_player_ratings = {
+        rating["key"]: rating for rating in players[4]["metric_ratings"]
+    }
+
+    assert ratings["points"]["status"] == "strength"
+    assert ratings["points"]["percentile"] == 87.5
+    assert ratings["turnovers"]["status"] == "strength"
+    assert ratings["field_goal_pct"]["peer_count"] == 4
+    assert limited_player_ratings["points"]["status"] == "limited_sample"
+    assert limited_player_ratings["points"]["percentile"] is None
+
+
 def test_build_shot_map_weeks_and_game_index():
     games, stats, shots = sample_frames()
     payload = shot_map.build_shot_map(games, stats, shots)
@@ -102,6 +173,17 @@ def test_build_shot_map_handles_empty_input():
     assert payload["players"] == []
     assert payload["shots"] == []
     assert payload["totals"] == {}
+
+
+def test_build_shot_map_keeps_player_profiles_when_shots_are_unavailable():
+    games, stats, shots = sample_frames()
+
+    payload = shot_map.build_shot_map(games, stats, shots.iloc[0:0])
+
+    assert {player["player_id"] for player in payload["players"]} == {"p1", "p2"}
+    assert payload["shots"] == []
+    assert payload["totals"]["shots"] == 0
+    assert payload["data_through"] == "2026-10-27"
 
 
 def test_write_shot_map_writes_json_and_js(tmp_path):

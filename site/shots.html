@@ -52,10 +52,6 @@
       </div>
 
       <div class="shotmap-body">
-        <div class="court-wrap" id="court-wrap">
-          <div class="chart-empty">Loading shot data&hellip;</div>
-        </div>
-
         <aside class="players" aria-label="Rookies">
           <div class="players-head">
             <input
@@ -68,8 +64,13 @@
             />
             <button type="button" class="icon-btn" id="clear-player" title="Clear selection" aria-label="Clear selection">&#10005;</button>
           </div>
+          <button type="button" class="lane-toggle compare-mode-btn" id="compare-mode-btn" aria-pressed="false">Compare players</button>
           <div class="players-list" id="players-list"></div>
         </aside>
+
+        <div class="court-wrap" id="court-wrap">
+          <div class="chart-empty">Loading shot data&hellip;</div>
+        </div>
       </div>
 
       <div class="stat-strip" id="scope-stats"></div>
@@ -78,7 +79,17 @@
         <span><i class="dot made"></i>made</span>
         <span><i class="dot missed"></i>missed</span>
         <button type="button" class="lane-toggle" id="split-misses-btn" aria-pressed="true">Separate misses: on</button>
-        <span class="chart-legend-hint">Hover a shot &middot; click to pin &middot; click a rookie to isolate</span>
+        <span class="chart-legend-hint">Hover or tap a shot to inspect &middot; select a shot to pin &middot; choose a rookie to isolate</span>
+      </div>
+    </section>
+
+    <section class="panel profile-panel" aria-label="Player profile and comparison">
+      <div class="panel-head">
+        <h3 id="profile-title">Player profile</h3>
+        <span class="panel-note" id="profile-note">Select a player or compare up to three</span>
+      </div>
+      <div id="player-profile">
+        <div class="empty-state">Select a player to inspect strengths, weaknesses, and sample sizes.</div>
       </div>
     </section>
 

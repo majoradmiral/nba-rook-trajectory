@@ -25,7 +25,7 @@ import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
 from src.season_tracker import DB_PATH, load_games, load_player_stats, load_shots
-from src.timeline import build_timeline
+from src.timeline import RIM_OFFSET, build_timeline, classify_shot_zone
 
 logger = logging.getLogger(__name__)
 
@@ -155,7 +155,8 @@ def bump_chart(
     # Collect per-week rank for each top rookie
     series: dict[str, list] = {name: [] for name in top_names}
     for week in weeks:
-        featured = {p["name"]: p["rank"] for p in week["featured"]}
+        weekly_rows = week.get("rankings", week.get("featured", []))
+        featured = {p["name"]: p["rank"] for p in weekly_rows}
         for name in top_names:
             series[name].append(featured.get(name))
 
@@ -197,28 +198,41 @@ def radar_chart(
     metrics = ["points_per_game", "rebounds_per_game", "assists_per_game",
                "steals_per_game", "blocks_per_game"]
     metric_labels = ["PPG", "RPG", "APG", "SPG", "BPG"]
+    cohort = stats_agg
+    if "is_rookie" in cohort.columns:
+        rookies = cohort[cohort["is_rookie"] == 1]
+        if not rookies.empty:
+            cohort = rookies
+    percentile_frame = cohort[metrics].rank(method="average", pct=True).mul(100).fillna(0)
 
     fig = go.Figure()
     for name in names:
-        row = stats_agg[stats_agg["player_name"] == name]
-        if row.empty:
+        matching = cohort[cohort["player_name"] == name]
+        if matching.empty:
             continue
-        row = row.iloc[0]
-        values = [float(row[m]) for m in metrics]
+        index = matching.index[0]
+        row = matching.iloc[0]
+        raw_values = [float(row[metric]) for metric in metrics]
+        values = percentile_frame.loc[index].tolist()
         fig.add_trace(go.Scatterpolar(
             r=values + [values[0]],
             theta=metric_labels + [metric_labels[0]],
+            customdata=raw_values + [raw_values[0]],
             name=name,
             line=dict(color=_color_for(name), width=3),
             fill="toself",
             opacity=0.25,
+            hovertemplate=(
+                "%{theta}: %{customdata:.1f} per game"
+                "<br>Rookie percentile: %{r:.0f}<extra>%{fullData.name}</extra>"
+            ),
         ))
 
     fig.update_layout(
-        title="Rookie Skill-Profile Comparison (Per Game)",
+        title="Rookie Skill-Profile Percentiles",
         polar=dict(
-            radialaxis=dict(visible=True, range=[0, 12], tickformat=".1f"),
-            angularaxis=dict(direction="clockwise", start=90),
+            radialaxis=dict(visible=True, range=[0, 100], tickvals=[0, 25, 50, 75, 100]),
+            angularaxis=dict(direction="clockwise", rotation=90),
         ),
         width=700, height=650,
         paper_bgcolor="#ffffff",
@@ -237,8 +251,6 @@ def zone_efficiency_chart(
     names: list[str],
 ) -> go.Figure:
     """Grouped bar chart: FG% by zone (rim / mid / three) per rookie."""
-    from src.timeline import RIM_FEET, MID_RANGE_FEET, RIM_OFFSET
-
     zones = []
     for name in names:
         player_shots = shots[shots["player_name"] == name].copy()
@@ -248,11 +260,13 @@ def zone_efficiency_chart(
             player_shots["court_x"].pow(2)
             + (player_shots["court_y"] - RIM_OFFSET).pow(2)
         ).pow(0.5).round(2)
+        player_shots["zone"] = [
+            classify_shot_zone(is_three, distance)
+            for is_three, distance in zip(player_shots["is_three"], player_shots["distance"])
+        ]
 
-        for zone, (lo, hi) in {"Rim": (0, RIM_FEET), "Mid": (RIM_FEET, MID_RANGE_FEET),
-                               "Three": (MID_RANGE_FEET, 999)}.items():
-            z = player_shots[(player_shots["distance"] >= lo) &
-                             (player_shots["distance"] < hi)]
+        for zone, key in {"Rim": "rim", "Mid": "mid", "Three": "three"}.items():
+            z = player_shots[player_shots["zone"] == key]
             made = int(z["made"].sum()) if not z.empty else 0
             att = len(z)
             pct = made / att if att else 0.0
@@ -332,7 +346,8 @@ def build_all(
     logger.info("Wrote %s", path)
 
     # 3. Radar chart
-    fig = radar_chart(agg, top_names)
+    rookie_agg = agg[agg["is_rookie"] == 1]
+    fig = radar_chart(rookie_agg, top_names)
     path = out_dir / "rookie_radar.html"
     fig.write_html(path)
     results["radar"] = path

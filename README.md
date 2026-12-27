@@ -16,20 +16,20 @@ shot charts spotlight the same rookie class.
 Auto-refreshed on every `python -m src.timeline` run — no manual editing.
 
 <!-- TOP_PERFORMERS:START -->
-_Updated 2026-12-13 · unofficial ROTY candidate ranking · 2026-27 regular season through 2026-12-12 · ranked by impact score · min 10 MPG_
+_Updated 2026-12-25 · unofficial ROTY candidate ranking · 2026-27 regular season through 2026-12-23 · ranked by impact score · min 10 MPG_
 
 | Rank | Rookie | Team | GP | MPG | PPG | RPG | APG | SPG | BPG | EFF | FG% | 3P% | Impact |
 |------|--------|------|----|-----|-----|-----|-----|-----|-----|-----|-----|-----|--------|
-| 1 | Darius Acuff Jr. | SAC | 21 | 37.2 | 26.3 | 3.8 | 7.2 | 0.7 | 0.3 | 20.8 | 41.7% | 33.8% | 40.2 |
-| 2 | Yaxel Lendeborg | GS | 23 | 32.1 | 19.8 | 7.7 | 4.1 | 1.1 | 0.8 | 21.2 | 47.2% | 36.1% | 35.7 |
-| 3 | Cameron Boozer | MEM | 16 | 30.8 | 16.6 | 9.2 | 5.3 | 0.8 | 0.8 | 21.4 | 41.7% | 32.2% | 35.6 |
-| 4 | Caleb Wilson | CHI | 9 | 31.7 | 20.4 | 6.3 | 2.1 | 1.9 | 1.0 | 18.6 | 44.0% | 34.4% | 34.3 |
-| 5 | AJ Dybantsa | WSH | 19 | 34.1 | 16.5 | 7.2 | 2.7 | 1.1 | 0.5 | 16.1 | 41.5% | 26.5% | 30.1 |
-| 6 | Darryn Peterson | UTAH | 23 | 31.3 | 16.2 | 4.1 | 4.1 | 1.3 | 0.7 | 15.6 | 41.1% | 31.8% | 29.2 |
-| 7 | Brayden Burries | MIL | 25 | 23.2 | 11.6 | 5.4 | 2.6 | 0.9 | 0.1 | 13.4 | 44.3% | 31.1% | 22.7 |
-| 8 | Mikel Brown Jr. | BKN | 18 | 24.9 | 13.4 | 1.8 | 3.6 | 0.7 | 0.1 | 10.5 | 40.2% | 36.7% | 20.6 |
-| 9 | Aday Mara | OKC | 23 | 18.2 | 8.4 | 6.3 | 1.5 | 0.1 | 1.2 | 13.2 | 63.0% | 100.0% | 19.5 |
-| 10 | Meleek Thomas | CLE | 19 | 21.9 | 11.6 | 2.5 | 1.8 | 1.2 | 0.2 | 10.9 | 47.0% | 43.8% | 18.9 |
+| 1 | Darius Acuff Jr. | SAC | 26 | 36.8 | 25.1 | 3.6 | 7.7 | 0.7 | 0.3 | 19.8 | 40.6% | 32.8% | 39.5 |
+| 2 | Caleb Wilson | CHI | 9 | 31.7 | 20.4 | 6.3 | 2.1 | 1.9 | 1.0 | 18.6 | 44.0% | 34.4% | 34.3 |
+| 3 | Yaxel Lendeborg | GS | 29 | 32.1 | 18.5 | 7.3 | 4.3 | 0.9 | 0.8 | 19.7 | 45.3% | 33.6% | 34.2 |
+| 4 | Cameron Boozer | MEM | 18 | 29.6 | 15.8 | 8.8 | 5.2 | 0.7 | 0.7 | 20.3 | 41.3% | 30.5% | 33.9 |
+| 5 | AJ Dybantsa | WSH | 24 | 34.2 | 16.8 | 7.0 | 3.0 | 1.0 | 0.5 | 16.3 | 41.9% | 28.2% | 30.3 |
+| 6 | Darryn Peterson | UTAH | 24 | 30.4 | 15.6 | 4.0 | 4.0 | 1.2 | 0.7 | 15.0 | 41.0% | 31.5% | 28.2 |
+| 7 | Brayden Burries | MIL | 31 | 24.9 | 12.3 | 5.5 | 2.8 | 1.1 | 0.1 | 13.9 | 43.3% | 30.3% | 24.1 |
+| 8 | Mikel Brown Jr. | BKN | 23 | 26.6 | 14.7 | 2.1 | 3.7 | 0.8 | 0.1 | 11.7 | 40.7% | 38.4% | 22.6 |
+| 9 | Aday Mara | OKC | 28 | 20.0 | 9.8 | 6.3 | 1.9 | 0.3 | 1.4 | 14.9 | 64.4% | 100.0% | 22.2 |
+| 10 | Keaton Wagler | LAC | 24 | 21.9 | 11.5 | 3.5 | 2.4 | 0.6 | 0.1 | 9.6 | 31.7% | 29.0% | 19.1 |
 <!-- TOP_PERFORMERS:END -->
 
 ## Limited Sample
@@ -40,20 +40,20 @@ deep-bench minutes the main ranking can't judge yet. Players already shown
 above are skipped, and the table refreshes with the same command.
 
 <!-- LIMITED_SAMPLE:START -->
-_Updated 2026-12-13 · 2026-27 regular season through 2026-12-12 · small sample · under 3 GP or under 10 MPG_
+_Updated 2026-12-25 · 2026-27 regular season through 2026-12-23 · small sample · under 3 GP or under 10 MPG_
 
 | Rank | Rookie | Team | GP | MPG | PPG | RPG | APG | SPG | BPG | EFF | FG% | 3P% | Impact |
 |------|--------|------|----|-----|-----|-----|-----|-----|-----|-----|-----|-----|--------|
-| 1 | Norchad Omier | CLE | 12 | 9.1 | 2.6 | 3.4 | 0.8 | 0.4 | 0.2 | 6.2 | 52.2% | 28.6% | 8.8 |
-| 2 | Baba Miller | LAC | 20 | 7.1 | 3.5 | 1.6 | 0.7 | 0.3 | 0.5 | 4.7 | 55.6% | 37.5% | 7.3 |
-| 3 | Graham Ike | GS | 16 | 7.2 | 3.1 | 1.9 | 0.8 | 0.2 | 0.3 | 4.2 | 42.9% | 40.0% | 7.2 |
-| 4 | Tobe Awaka | CHI | 8 | 5.0 | 1.0 | 2.6 | 0.4 | 0.2 | 0.4 | 3.8 | 75.0% | — | 5.7 |
-| 5 | Jaylin Sellers | CHI | 9 | 6.6 | 2.8 | 0.1 | 1.1 | 0.4 | 0.0 | 2.0 | 32.0% | 35.3% | 5.0 |
-| 6 | Hannes Steinbach | CHA | 17 | 5.4 | 1.8 | 2.1 | 0.3 | 0.1 | 0.2 | 3.2 | 52.0% | — | 4.9 |
-| 7 | Bryce Hopkins | DEN | 13 | 9.2 | 3.1 | 1.2 | 0.2 | 0.2 | 0.0 | 2.9 | 51.7% | 33.3% | 4.8 |
-| 8 | Labaron Philon Jr. | PHI | 25 | 5.7 | 2.5 | 0.6 | 0.6 | 0.1 | 0.1 | 2.2 | 44.6% | 28.6% | 4.2 |
-| 9 | Dailyn Swain | CHI | 11 | 5.1 | 2.1 | 0.6 | 0.5 | 0.3 | 0.0 | 2.0 | 50.0% | 42.9% | 3.5 |
-| 10 | Tarris Reed Jr. | SA | 24 | 4.0 | 0.8 | 1.8 | 0.1 | 0.1 | 0.1 | 1.8 | 42.1% | 0.0% | 2.9 |
+| 1 | Joshua Jefferson | BKN | 4 | 9.5 | 2.2 | 2.5 | 0.5 | 0.8 | 0.2 | 4.0 | 33.3% | 33.3% | 7.5 |
+| 2 | Nate Bittle | TOR | 9 | 7.6 | 3.4 | 1.3 | 0.4 | 0.2 | 0.7 | 4.4 | 52.2% | 46.7% | 7.0 |
+| 3 | Jaylin Sellers | CHI | 10 | 8.0 | 3.6 | 0.3 | 1.3 | 0.8 | 0.0 | 3.2 | 36.4% | 36.4% | 7.0 |
+| 4 | Norchad Omier | CLE | 17 | 7.6 | 2.2 | 2.8 | 0.6 | 0.3 | 0.1 | 4.8 | 50.0% | 25.0% | 7.0 |
+| 5 | Graham Ike | GS | 21 | 6.6 | 2.6 | 1.6 | 0.9 | 0.3 | 0.2 | 3.8 | 43.5% | 36.4% | 6.5 |
+| 6 | Tobe Awaka | CHI | 9 | 5.2 | 1.6 | 2.6 | 0.3 | 0.2 | 0.4 | 4.3 | 85.7% | — | 6.2 |
+| 7 | Ebuka Okorie | DET | 18 | 7.5 | 4.0 | 0.4 | 0.7 | 0.3 | 0.1 | 2.6 | 38.5% | 15.0% | 5.9 |
+| 8 | Tyler Bilodeau | BKN | 9 | 6.1 | 3.1 | 1.2 | 0.4 | 0.1 | 0.2 | 4.3 | 61.5% | 70.0% | 5.7 |
+| 9 | Hannes Steinbach | CHA | 18 | 5.9 | 2.0 | 2.2 | 0.3 | 0.1 | 0.2 | 3.7 | 55.6% | — | 5.3 |
+| 10 | Sergio de Larrea | DAL | 8 | 7.0 | 2.8 | 1.4 | 0.8 | 0.0 | 0.0 | 3.0 | 47.4% | 60.0% | 5.0 |
 <!-- LIMITED_SAMPLE:END -->
 
 ## Quick Start

@@ -296,25 +296,50 @@ def page_play_style():
 
     styled = compute_play_style(draft_df)
 
-    st.subheader("Style Radar")
+    st.subheader("Play-style metrics (box-score proxies)")
+    st.caption(
+        "These are exploratory proxies, not tracking-based or standard advanced metrics. "
+        "Usage estimate includes draft pick, PPG, and APG; 3P tendency is actually 3P%; "
+        "the interior-scoring proxy is FG% minus 3P%; assist share is APG / (APG + TPG)."
+    )
     style_cols = [
         "overall_pick", "player", "team", "position",
         "usage_rate", "three_point_tendency", "rim_rate_proxy",
         "assist_ratio", "defensive_activity", "efficiency_index",
     ]
-    st.dataframe(styled[style_cols].sort_values("efficiency_index", ascending=False), use_container_width=True)
+    style_table = styled[style_cols].sort_values(
+        "efficiency_index", ascending=False
+    ).rename(
+        columns={
+            "usage_rate": "Usage estimate*",
+            "three_point_tendency": "3P% (accuracy)",
+            "rim_rate_proxy": "Interior scoring proxy*",
+            "assist_ratio": "Assist share proxy*",
+            "defensive_activity": "STL + BLK per game",
+            "efficiency_index": "Weighted impact score*",
+        }
+    )
+    st.dataframe(style_table, use_container_width=True)
 
-    st.subheader("Usage vs Efficiency")
+    st.subheader("Usage estimate vs weighted impact")
     fig = px.scatter(
         styled, x="usage_rate", y="efficiency_index",
         size="rookie_ppg", color="position",
         hover_data=["player", "team", "rookie_ppg"],
+        labels={
+            "usage_rate": "Usage estimate (proxy)",
+            "efficiency_index": "Weighted impact score (custom)",
+        },
     )
     st.plotly_chart(fig, use_container_width=True)
 
 
 def page_defensive():
-    st.header("Defensive Ability vs. Liability — 2026 Draft Class")
+    st.header("Defensive Box-Score Proxy — 2026 Draft Class")
+    st.caption(
+        "Exploratory heuristic based on steals, blocks, defensive rebounds, fouls, and plus/minus; "
+        "it is not a calibrated defensive rating and does not measure positioning or matchup difficulty."
+    )
     try:
         draft_df = load_draft_2026()
     except Exception as exc:
@@ -328,7 +353,7 @@ def page_defensive():
     styled = compute_play_style(draft_df)
 
     # Defensive rating distribution
-    st.subheader("Defensive Rating by Player")
+    st.subheader("Custom defensive proxy by player")
     fig = px.bar(
         styled.sort_values("defensive_rating", ascending=False),
         x="player",
@@ -340,7 +365,7 @@ def page_defensive():
             "Defensive Liability": "#e74c3c",
         },
         hover_data=["team", "position", "defensive_activity", "rookie_ppg"],
-        title="Defensive Rating (2×STL + 2×BLK + 0.5×DREB − 0.5×PF + 0.1×+/-)",
+        title="Custom box-score proxy: 2×STL + 2×BLK + 0.5×DREB − 0.5×PF + 0.1×+/-",
     )
     fig.update_xaxes(tickangle=-45)
     st.plotly_chart(fig, use_container_width=True)
