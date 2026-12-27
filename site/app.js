@@ -11,6 +11,14 @@
   const DATA_URL = "data/timeline.json";
   const POLL_MS = 60000;
   const PLAY_MS = 3200;
+  const TRAJECTORY_METRICS = {
+    points: { label: "PPG", field: "points", baselineZero: true },
+    rebounds: { label: "RPG", field: "rebounds", baselineZero: true },
+    assists: { label: "APG", field: "assists", baselineZero: true },
+    minutes: { label: "MPG", field: "minutes", baselineZero: true },
+    efficiency: { label: "EFF", field: "efficiency" },
+    impact: { label: "Impact", field: "impact" },
+  };
 
   const state = {
     data: null,
@@ -20,7 +28,10 @@
     playing: false,
     playTimer: null,
     lastSeen: null,
+    trajectoryMetric: "points",
+    hiddenTrajectoryPlayers: new Set(),
   };
+  let trajectoryResizeTimer = null;
 
   const el = {
     seasonTitle: document.getElementById("season-title"),
@@ -44,6 +55,9 @@
     next: document.getElementById("next-week"),
     play: document.getElementById("play-btn"),
     refresh: document.getElementById("refresh-btn"),
+    trajectoryMetric: document.getElementById("trajectory-metric"),
+    trajectoryChart: document.getElementById("trajectory-chart"),
+    trajectoryLegend: document.getElementById("trajectory-legend"),
   };
 
   /* ── Court geometry ─────────────────────────────────────────────────────── */
@@ -118,6 +132,132 @@
         el.rail.scrollLeft += activeBounds.right - (railBounds.right - 8);
       }
     }
+  }
+
+  function renderTrajectoryLegend(series) {
+    el.trajectoryLegend.innerHTML = series.map((item, index) => {
+      const visible = !state.hiddenTrajectoryPlayers.has(item.player.player_id);
+      return '<button type="button" class="trajectory-player" data-player="' +
+        escapeHtml(item.player.player_id) + '" aria-pressed="' + String(visible) +
+        '" aria-label="' + (visible ? "Hide " : "Show ") +
+        escapeHtml(item.player.name) + '" style="--series-color:' + item.color + '">' +
+        '<i class="trajectory-swatch" aria-hidden="true"></i><span>' +
+        (index + 1) + ". " + escapeHtml(item.player.name) + "</span></button>";
+    }).join("");
+  }
+
+  function renderTrajectory() {
+    const data = state.data || {};
+    const players = data.trajectory_players || [];
+    const weeks = state.weeks;
+    const metric = TRAJECTORY_METRICS[state.trajectoryMetric] || TRAJECTORY_METRICS.points;
+    if (!players.length || !weeks.length) {
+      el.trajectoryChart.innerHTML =
+        '<div class="chart-empty">Weekly performance data is not available yet.</div>';
+      el.trajectoryLegend.innerHTML = "";
+      return;
+    }
+
+    const series = players.map((player, index) => ({
+      player,
+      color: "hsl(" + ((index * 137.508) % 360).toFixed(1) + " 76% 66%)",
+      values: weeks.map((week) => {
+        const rows = week.weekly_stats || [];
+        const row = rows.find((item) => item.player_id === player.player_id);
+        const value = row && Number(row[metric.field]);
+        return Number.isFinite(value) ? value : null;
+      }),
+    }));
+    const values = series
+      .filter((item) => !state.hiddenTrajectoryPlayers.has(item.player.player_id))
+      .reduce((all, item) => all.concat(item.values.filter((value) => value != null)), []);
+
+    if (!values.length) {
+      el.trajectoryChart.innerHTML =
+        '<div class="chart-empty">All player lines are hidden. Select a player below to show a line.</div>';
+      renderTrajectoryLegend(series);
+      return;
+    }
+
+    const width = Math.max(360, Math.min(960, el.trajectoryChart.clientWidth || 960));
+    const compact = width < 620;
+    const height = compact ? 270 : 320;
+    const margin = compact
+      ? { top: 12, right: 10, bottom: 34, left: 42 }
+      : { top: 14, right: 18, bottom: 40, left: 56 };
+    const plotWidth = width - margin.left - margin.right;
+    const plotHeight = height - margin.top - margin.bottom;
+    let min = Math.min.apply(null, values);
+    let max = Math.max.apply(null, values);
+    const span = max - min || Math.max(Math.abs(max) * 0.1, 1);
+    min = metric.baselineZero ? Math.max(0, min - span * 0.08) : min - span * 0.08;
+    max += span * 0.08;
+    const x = (index) => weeks.length === 1
+      ? margin.left + plotWidth / 2
+      : margin.left + (index / (weeks.length - 1)) * plotWidth;
+    const y = (value) => margin.top + ((max - value) / (max - min)) * plotHeight;
+    const maxXLabels = Math.max(3, Math.floor(plotWidth / (compact ? 48 : 90)));
+    const xLabelStep = Math.max(1, Math.ceil((weeks.length - 1) / maxXLabels));
+    let svg = '<svg class="trajectory-svg" viewBox="0 0 ' + width + " " + height +
+      '" role="group" aria-label="' + metric.label + ' per game for the top ' +
+      players.length + ' rookies by current-season impact">';
+
+    for (let tick = 0; tick <= 4; tick += 1) {
+      const value = max - ((max - min) * tick) / 4;
+      const yPos = y(value);
+      svg += '<line class="trajectory-grid" x1="' + margin.left + '" y1="' + yPos.toFixed(1) +
+        '" x2="' + (width - margin.right) + '" y2="' + yPos.toFixed(1) + '"></line>' +
+        '<text class="trajectory-axis-label trajectory-y-label" x="' + (margin.left - 9) +
+        '" y="' + yPos.toFixed(1) + '">' + value.toFixed(1) + "</text>";
+    }
+
+    if (state.index >= 0 && state.index < weeks.length) {
+      svg += '<line class="trajectory-active-week" x1="' + x(state.index).toFixed(1) +
+        '" y1="' + margin.top + '" x2="' + x(state.index).toFixed(1) +
+        '" y2="' + (height - margin.bottom) + '"></line>';
+    }
+
+    series.forEach((item) => {
+      if (state.hiddenTrajectoryPlayers.has(item.player.player_id)) return;
+      let path = "";
+      let hasPrevious = false;
+      item.values.forEach((value, weekIndex) => {
+        if (value == null) {
+          hasPrevious = false;
+          return;
+        }
+        const xPos = x(weekIndex).toFixed(1);
+        const yPos = y(value).toFixed(1);
+        path += (hasPrevious ? "L" : "M") + xPos + " " + yPos + " ";
+        hasPrevious = true;
+      });
+      svg += '<path class="trajectory-line" d="' + path.trim() + '" stroke="' + item.color +
+        '" aria-hidden="true"></path>';
+      item.values.forEach((value, weekIndex) => {
+        if (value == null) return;
+        const week = weeks[weekIndex];
+        const label = item.player.name + " · Week " + week.index + " · " +
+          value.toFixed(1) + " " + metric.label;
+        svg += '<circle class="trajectory-point" cx="' + x(weekIndex).toFixed(1) +
+          '" cy="' + y(value).toFixed(1) + '" r="' + (weekIndex === state.index ? 5 : 3.5) +
+          '" fill="' + item.color + '" data-player="' + escapeHtml(item.player.player_id) +
+          '" data-value="' + value.toFixed(1) + '" data-week-index="' +
+          weekIndex + '"><title>' + escapeHtml(label + " · " + week.label) +
+          "</title></circle>";
+      });
+    });
+
+    weeks.forEach((week, index) => {
+      if (index % xLabelStep !== 0 && index !== weeks.length - 1) return;
+      svg += '<text class="trajectory-axis-label trajectory-x-label" x="' +
+        x(index).toFixed(1) + '" y="' + (height - 12) +
+        '" tabindex="0" role="button" data-week-index="' + index +
+        '" aria-label="Select Week ' + week.index + ': ' + escapeHtml(week.label) + '">' +
+        "W" + week.index + "</text>";
+    });
+    svg += "</svg>";
+    el.trajectoryChart.innerHTML = svg;
+    renderTrajectoryLegend(series);
   }
 
   function statCell(label, value, tone) {
@@ -222,6 +362,7 @@
     const week = state.weeks[state.index];
     if (!week) {
       el.grid.innerHTML = '<div class="empty-state">No weeks match this filter yet.</div>';
+      renderTrajectory();
       return;
     }
     el.weekLabel.textContent = "Week " + week.index + " · " + week.label;
@@ -230,6 +371,7 @@
       phaseLabel(week) + " · " + week.games + " game" + (week.games === 1 ? "" : "s") +
       " · " + phases + " · " + (week.featured || []).length + " featured";
     el.grid.innerHTML = (week.featured || []).map(renderCard).join("");
+    renderTrajectory();
     bindFeaturedCharts();
   }
 
@@ -370,6 +512,11 @@
         button.classList.toggle("is-active", button.dataset.phase === phase);
       });
     }
+    const metric = params.get("trend");
+    if (metric && TRAJECTORY_METRICS[metric]) {
+      state.trajectoryMetric = metric;
+      el.trajectoryMetric.value = metric;
+    }
     const week = Number(params.get("week"));
     return Number.isFinite(week) && week > 0 ? week : null;
   }
@@ -380,6 +527,7 @@
     const params = new URLSearchParams(window.location.search);
     params.set("phase", state.phase);
     params.set("week", String(week.index));
+    params.set("trend", state.trajectoryMetric);
     window.history.replaceState({}, "", window.location.pathname + "?" + params.toString());
   }
 
@@ -470,6 +618,59 @@
   el.next.addEventListener("click", () => { togglePlay(false); selectWeek(state.index + 1); });
   el.play.addEventListener("click", () => togglePlay());
   el.refresh.addEventListener("click", () => loadData(false));
+  window.addEventListener("resize", () => {
+    if (trajectoryResizeTimer) clearTimeout(trajectoryResizeTimer);
+    trajectoryResizeTimer = setTimeout(() => {
+      if (state.data) renderTrajectory();
+    }, 100);
+  });
+
+  el.trajectoryMetric.addEventListener("change", () => {
+    if (!TRAJECTORY_METRICS[el.trajectoryMetric.value]) return;
+    state.trajectoryMetric = el.trajectoryMetric.value;
+    renderTrajectory();
+    writeUrlState();
+  });
+
+  el.trajectoryChart.addEventListener("click", (event) => {
+    const point = event.target.closest(".trajectory-point, .trajectory-x-label");
+    if (!point) return;
+    const weekIndex = Number(point.dataset.weekIndex);
+    const week = state.weeks[weekIndex];
+    if (point.classList.contains("trajectory-point") && week) {
+      const player = (state.data.trajectory_players || [])
+        .find((item) => item.player_id === point.dataset.player);
+      if (player) {
+        toast(player.name + " · Week " + week.index + " · " +
+          point.dataset.value + " " + TRAJECTORY_METRICS[state.trajectoryMetric].label);
+      }
+    }
+    selectWeek(weekIndex);
+  });
+
+  el.trajectoryChart.addEventListener("keydown", (event) => {
+    if (event.key !== "Enter" && event.key !== " ") return;
+    const point = event.target.closest(".trajectory-x-label");
+    if (!point) return;
+    event.preventDefault();
+    event.stopPropagation();
+    selectWeek(Number(point.dataset.weekIndex));
+  });
+
+  el.trajectoryLegend.addEventListener("click", (event) => {
+    const button = event.target.closest(".trajectory-player");
+    if (!button) return;
+    const playerId = button.dataset.player;
+    if (state.hiddenTrajectoryPlayers.has(playerId)) {
+      state.hiddenTrajectoryPlayers.delete(playerId);
+    } else {
+      state.hiddenTrajectoryPlayers.add(playerId);
+    }
+    renderTrajectory();
+    const updatedButton = Array.from(el.trajectoryLegend.querySelectorAll(".trajectory-player"))
+      .find((item) => item.dataset.player === playerId);
+    if (updatedButton) updatedButton.focus();
+  });
 
   el.games.addEventListener("click", (event) => {
     const btn = event.target.closest(".game-btn");

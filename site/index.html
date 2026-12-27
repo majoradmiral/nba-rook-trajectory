@@ -4,11 +4,11 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Rookie Shot Timeline — NBA 2026-27</title>
-  <meta name="description" content="A weekly timeline of the best-performing rookies with their shot charts on a court fixture." />
+  <meta name="description" content="Track weekly rookie performance trends and explore the leading players' shot charts." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
   <div class="page-glow" aria-hidden="true"></div>
@@ -61,6 +61,28 @@
         </div>
       </div>
       <div class="week-rail" id="week-rail" role="tablist" aria-label="Weeks"></div>
+    </section>
+
+    <section class="panel trajectory-panel" aria-label="Weekly player performance trajectories">
+      <div class="panel-head trajectory-head">
+        <div>
+          <h3>Weekly performance trajectory</h3>
+          <p class="trajectory-caption">Top 15 by current-season impact · weekly per-game averages · gaps mean no games played</p>
+        </div>
+        <label class="trajectory-control" for="trajectory-metric">
+          Metric
+          <select id="trajectory-metric">
+            <option value="points">PPG · points</option>
+            <option value="rebounds">RPG · rebounds</option>
+            <option value="assists">APG · assists</option>
+            <option value="minutes">MPG · minutes</option>
+            <option value="efficiency">EFF · box-score efficiency</option>
+            <option value="impact">Impact · custom score</option>
+          </select>
+        </label>
+      </div>
+      <div class="trajectory-chart" id="trajectory-chart"></div>
+      <div class="trajectory-legend" id="trajectory-legend" aria-label="Toggle players on the chart"></div>
     </section>
 
     <section class="featured" id="featured-grid" aria-label="Featured players"></section>
@@ -150,6 +172,6 @@
   <script src="data/timeline.js"></script>
   <script src="court.js"></script>
   <script src="player-photos.js"></script>
-  <script src="app.js?v=3"></script>
+  <script src="app.js?v=4"></script>
 </body>
 </html>

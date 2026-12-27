@@ -298,6 +298,53 @@ main {
 .week-chip .wk-phase.is-regular { color: var(--accent); border-color: rgba(96, 165, 250, 0.4); }
 .week-chip .wk-phase.is-playoffs { color: var(--gold); border-color: rgba(251, 191, 36, 0.4); }
 
+/* ── Weekly performance trajectory ─────────────────────── */
+
+.trajectory-head { align-items: center; }
+.trajectory-caption { margin: 3px 0 0; color: var(--muted-dim); font-size: 0.68rem; }
+.trajectory-control { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 0.72rem; font-weight: 600; }
+.trajectory-control select {
+  min-width: 172px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: rgba(10, 16, 30, 0.75);
+  color: var(--text);
+  font: inherit;
+  padding: 7px 9px;
+}
+
+.trajectory-chart { min-width: 0; }
+.trajectory-svg { display: block; width: 100%; height: auto; overflow: visible; }
+.trajectory-grid { stroke: rgba(140, 160, 200, 0.12); stroke-width: 1; }
+.trajectory-axis-label { fill: var(--muted-dim); font: 11px Inter, system-ui, sans-serif; }
+.trajectory-y-label { text-anchor: end; dominant-baseline: middle; }
+.trajectory-x-label { text-anchor: middle; cursor: pointer; }
+.trajectory-x-label:focus { fill: var(--text); font-weight: 700; outline: none; }
+.trajectory-line { fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.trajectory-point { cursor: pointer; stroke: var(--bg); stroke-width: 1.5; }
+.trajectory-point:hover,
+.trajectory-point:focus { stroke: #fff; stroke-width: 2.5; outline: none; }
+.trajectory-active-week { stroke: rgba(232, 238, 252, 0.32); stroke-width: 1; stroke-dasharray: 4 5; }
+
+.trajectory-legend { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.trajectory-player {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: rgba(10, 16, 30, 0.5);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.66rem;
+  padding: 5px 9px;
+  cursor: pointer;
+}
+.trajectory-player[aria-pressed="false"] { color: var(--muted-dim); opacity: 0.65; }
+.trajectory-player:hover { border-color: var(--line-strong); }
+.trajectory-swatch { width: 9px; height: 9px; border-radius: 50%; background: var(--series-color); flex: none; }
+
 /* ── Featured players ───────────────────────────────────── */
 
 .featured { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
@@ -1110,6 +1157,10 @@ main {
   .timeline { padding: 14px; }
   .panel { padding: 13px; }
   .chart-legend-hint { margin-left: 0; width: 100%; }
+  .trajectory-head { align-items: flex-start; }
+  .trajectory-control { width: 100%; justify-content: space-between; }
+  .trajectory-control select { flex: 1; min-width: 0; }
+  .trajectory-caption { max-width: 34ch; }
   .shotmap-body { grid-template-areas: "players" "court"; }
   .players-list { max-height: 190px; }
   .chart-panel > .panel-head { flex-direction: column; align-items: flex-start; gap: 2px; }

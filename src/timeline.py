@@ -4,6 +4,8 @@ Every week of the season gets its own slice:
 
 * the leaderboard as it stood at the end of that week (per-game performance
   impact score — the same metric as the README ROTY race),
+* weekly per-game rates for the rookie impact leaders, used to draw player
+  performance trajectories across the season,
 * the top three players of that week,
 * each of their shot attempts on a court fixture, taken from the ESPN shot
   coordinates stored by :mod:`src.season_tracker`.
@@ -397,6 +399,7 @@ def build_timeline(
         "efficiency_formula": EFFICIENCY_FORMULA,
         "data_through": None,
         "leaderboard": [],
+        "trajectory_players": [],
         "limited_sample": [],
         "limited_note": (
             f"under {LIMITED_MIN_GAMES} GP or under {LIMITED_MIN_MINUTES:g} MPG"
@@ -505,6 +508,22 @@ def build_timeline(
                     {"name": row.player_name, "rank": int(row.rank)}
                     for row in leaderboard.itertuples(index=False)
                 ],
+                "weekly_stats": [
+                    {
+                        "player_id": str(row.player_id),
+                        "name": row.player_name,
+                        "team": row.team_abbr,
+                        "games": int(row.games_played),
+                        "minutes": float(row.minutes_per_game),
+                        "points": float(row.points_per_game),
+                        "rebounds": float(row.rebounds_per_game),
+                        "assists": float(row.assists_per_game),
+                        "efficiency": float(row.efficiency_per_game),
+                        "impact": float(row.performance_score),
+                    }
+                    for row in week_stats.itertuples(index=False)
+                    if not rookies_only or int(row.is_rookie) == 1
+                ],
                 "featured": players,
                 "headline": [player["name"] for player in players],
             }
@@ -525,6 +544,15 @@ def build_timeline(
         min_games=min_games,
         min_minutes=MIN_MINUTES,
     )
+    payload["trajectory_players"] = [
+        {
+            "player_id": str(row.player_id),
+            "name": row.player_name,
+            "team": row.team_abbr,
+            "rank": int(row.rank),
+        }
+        for row in final_leaderboard.head(15).itertuples(index=False)
+    ]
 
     leaderboard_rows = _leaderboard_rows(final_leaderboard, leaderboard_size)
     payload["leaderboard"] = leaderboard_rows

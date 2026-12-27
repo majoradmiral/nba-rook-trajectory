@@ -206,6 +206,19 @@ def test_build_timeline_exports_all_weekly_ranks_for_comparison_charts():
         "Beta Rookie",
     ]
     assert [row["rank"] for row in first_week["rankings"]] == [1, 2]
+    assert [row["name"] for row in first_week["weekly_stats"]] == [
+        "Alpha Rookie",
+        "Beta Rookie",
+    ]
+    alpha_week = first_week["weekly_stats"][0]
+    assert alpha_week["player_id"] == "p1"
+    assert alpha_week["games"] == 2
+    assert alpha_week["points"] == 22.0
+    assert alpha_week["impact"] == 34.0
+    assert [row["name"] for row in payload["trajectory_players"]] == [
+        "Alpha Rookie",
+        "Beta Rookie",
+    ]
     assert payload["data_through"] == "2026-10-27"
     assert payload["ranking_note"] == timeline.ROTY_RANKING_NOTE
     assert payload["recent_games"][0]["game_id"] == "g3"
