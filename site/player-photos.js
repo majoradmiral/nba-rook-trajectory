@@ -121,7 +121,7 @@
       return (
         '<img src="' +
         url +
-        '" class="' +
+        '" loading="lazy" decoding="async" class="' +
         cls +
         '" style="width:' +
         size +
@@ -139,7 +139,7 @@
     return (
       '<img src="' +
       fallback +
-      '" class="' +
+      '" loading="lazy" decoding="async" class="' +
       cls +
       '" style="width:' +
       size +

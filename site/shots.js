@@ -258,6 +258,11 @@
       .setShots(mapped)
       .focusPlayer(isolate)
       .pinShot(state.pinned);
+
+    el.courtWrap.classList.remove("is-updating");
+    void el.courtWrap.offsetWidth;
+    el.courtWrap.classList.add("is-updating");
+    window.setTimeout(() => el.courtWrap.classList.remove("is-updating"), 380);
   }
   function renderPlayers() {
     const needle = state.search.trim().toLowerCase();
@@ -434,6 +439,11 @@
   }
 
   function renderProfile() {
+    el.profile.classList.remove("is-updating");
+    void el.profile.offsetWidth;
+    el.profile.classList.add("is-updating");
+    window.setTimeout(() => el.profile.classList.remove("is-updating"), 320);
+
     const compared = state.comparedPlayers
       .map((playerId) => playersById.get(playerId))
       .filter(Boolean);
